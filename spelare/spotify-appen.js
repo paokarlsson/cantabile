@@ -11,7 +11,7 @@
 // (då sparas det bara i den webbläsaren). Ett Client ID är inte hemligt.
 // Att styra appen kräver Spotify Premium.
 
-export const KLIENT_ID = '';
+export const KLIENT_ID = 'a763684c545e4e6b9e6ee5871139cccc';
 
 const BEHORIGHET = 'user-read-playback-state user-modify-playback-state';
 const KONTO = 'karaoke-spotify';             // {klient, access, refresh, utgar}
