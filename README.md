@@ -191,7 +191,8 @@ som sammanhang, så appen går själv vidare till nästa låt och spelaren följ
 med. Väljer du en annan av låtarna i appen byter spelaren också. Finns ingen
 aktiv Spotify väljs mobilen (på mobilen) eller datorn; hittas ingen alls,
 öppna Spotify-appen en gång och tryck spela igen. Ligger texten fel kan den
-flyttas med `[` och `]` – synken sparas för sig för appen och webbspelaren.
+flyttas med synkknappen (se nedan) – synken sparas för sig för appen och
+webbspelaren, eftersom appens position kommer via Spotifys servrar.
 
 Det behövs en egen app hos Spotify, en gång:
 
@@ -210,6 +211,10 @@ Det behövs en egen app hos Spotify, en gång:
 Inloggningen är Authorization Code med PKCE och sker helt i webbläsaren –
 ingen server, ingen hemlighet. Spelaren ber bara om att få läsa och styra
 uppspelningen (`user-read-playback-state`, `user-modify-playback-state`).
+
+Ligger texten inte i takt flyttar synkknappen uppe (klockan) den: ±0,1 och
+±0,5 s, plus om texten kommer efter sången och minus om den kommer före.
+Det fungerar likadant med `[` och `]` på tangentbordet.
 
 På mobilen hålls skärmen tänd medan låten spelar, och ett tryck visar
 knapparna igen när de har tonats bort.

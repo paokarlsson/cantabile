@@ -449,6 +449,7 @@ document.addEventListener('visibilitychange', () => uiSpela());
 /* ---------- källan: webbspelaren eller Spotify-appen ---------- */
 function visaKalla() {
   const app = S.kalla === 'appen';
+  visaSynk();
   $('#spotify-ruta').hidden = app;
   $('#app-ruta').hidden = !app;
   $('#spela').hidden = !app;
@@ -526,11 +527,30 @@ function visaToast(text) {
   clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('synlig'), 1800);
 }
 
+// Synken: [ och ] på tangentbordet, eller knapparna i synkrutan (mobilen).
+// Plus visar texten tidigare. Den sparas för sig för varje källa.
+const synkText = v => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1).replace('.', ',')} s`;
+function visaSynk() {
+  $('#synk-varde').textContent = synkText(synkNu());
+  $('#synk-kalla').textContent = S.kalla === 'appen' ? 'för Spotify-appen' : 'för webbspelaren';
+}
 function justeraSynk(d) {
   const v = S.synk[aktiv().namn] = Math.round((synkNu() + d) * 10) / 10;
-  visaToast(`Synk: ${v > 0 ? '+' : ''}${v.toFixed(1)} s${v > 0 ? ' – texten tidigare' : v < 0 ? ' – texten senare' : ''}`);
+  if ($('#synk-ruta').hidden) visaToast(`Synk: ${synkText(v)}${v > 0 ? ' – texten tidigare' : v < 0 ? ' – texten senare' : ''}`);
+  visaSynk();
   spara();
 }
+function visaSynkRuta(pa) {
+  $('#synk-ruta').hidden = !pa;
+  $('#knapp-synk').classList.toggle('vald', pa);
+  if (pa) visaSynk();
+}
+$('#knapp-synk').addEventListener('click', () => visaSynkRuta($('#synk-ruta').hidden));
+$('#synk-stang').addEventListener('click', () => visaSynkRuta(false));
+$('#synk-ruta').addEventListener('click', e => {
+  const b = e.target.closest('[data-synk]');
+  if (b) justeraSynk(+b.dataset.synk || -synkNu()); // 0 = nollställ
+});
 
 // Gränssnittet tonas bort när man sjunger och inte rör musen.
 let lugnTimer = 0;
@@ -596,7 +616,7 @@ addEventListener('keydown', e => {
   else if (k === 'p' || k === 'P') foregaende();
   else if (k === 'v' || k === 'V') { const v = Object.keys(VARIANTER); S.variant = v[(v.indexOf(S.variant) + 1) % v.length]; byggRulle(); spara(); }
   else if (k === 'l' || k === 'L') visaLatar(!document.body.classList.contains('visa-latar'));
-  else if (k === 'Escape') visaLatar(false);
+  else if (k === 'Escape') { visaLatar(false); visaSynkRuta(false); }
   else if (k === 'f' || k === 'F') helskarm();
   else if (k === ']') justeraSynk(0.1);
   else if (k === '[') justeraSynk(-0.1);
