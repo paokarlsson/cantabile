@@ -12,8 +12,26 @@
 
 <div class="valkommen" id="valkommen" hidden>
   <div class="bildspel" id="bildspel" aria-hidden="true"></div>
-  <h1>Lontano</h1>
-  <p>Välj en låt och sjung med.</p>
+  <div class="start">
+    <div class="start-topp">Cantabile · karaoke</div>
+    <div class="start-mitt">
+      <h1 id="start-artist">Lontano</h1>
+      <p class="ingress">Sjung med i hela albumen. Texten följer sången ord för ord, och varje låt har en egen bild.</p>
+      <div class="start-knappar">
+        <button class="knapp stor primar" id="start-sjung">
+          <svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+          <span>Börja sjunga</span>
+        </button>
+        <button class="knapp stor" id="start-latar">Alla låtar</button>
+      </div>
+    </div>
+    <div class="start-album" id="start-album"></div>
+    <p class="start-fot">
+      Ljudet kommer från Spotify. Logga in på <a href="https://open.spotify.com" target="_blank" rel="noopener">open.spotify.com</a>
+      i samma webbläsare för hela låtar, annars blir det 30 sekunders smakprov.
+      <span class="tangenter"><kbd>V</kbd> byter visning · <kbd>F</kbd> helskärm · <kbd>L</kbd> låtlistan · <kbd>[</kbd> <kbd>]</kbd> synk</span>
+    </p>
+  </div>
 </div>
 
 <div class="smakprov" id="smakprov" hidden>
@@ -36,6 +54,7 @@
     <button data-v="platta" title="Platta (V växlar)">Platta</button>
     <button data-v="puls" title="Puls (V växlar)">Puls</button>
     <button data-v="bild" title="Bild (V växlar)">Bild</button>
+    <button data-v="ren" title="Bara bild, ingen text (V växlar)">Bara bild</button>
   </div>
   <button class="knapp rund" id="knapp-helskarm" title="Helskärm (F)">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>

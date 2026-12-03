@@ -154,13 +154,14 @@ hela `<iframe>`-koden. Alla fyra albumen är kopplade.
 python3 spelare.py             # öppna http://localhost:8765
 ```
 
-Karaoke i webbläsaren. Texten följer sången ord för ord, i tre visningar
-som du växlar mellan (V):
+Karaoke i webbläsaren. Texten följer sången ord för ord, i fyra visningar
+som du växlar mellan (V). Bild är standard:
 
 * **Platta**: hela texten rullar på en färgyta från låtens bild (eller omslaget).
 * **Puls**: en rad i taget, stort och centrerat, och ljuset pulserar på varje ord.
 * **Bild**: låtens bild fyller skärmen och zoomar sakta; texten ligger i
   nedre tredjedelen och tonas bort under instrumentala partier.
+* **Bara bild**: bara låtens bild, ingen text – för att lyssna, eller sjunga utantill.
 
 Låtlistan visar låtbilderna som en bildremsa, och välkomstskärmen tonar
 mellan dem. Där bilderna visas stora står en diskret "AI-genererad bild"
@@ -173,7 +174,7 @@ smakprov på 30 sekunder, och då står det på skärmen. Servern lämnar bara u
 `bibliotek/` och spelarens egna filer, aldrig ljudet i `drive/`.
 
 Tangenter: mellanslag spela/pausa, ←/→ 5 s, N/P nästa/föregående,
-L låtlistan, V Platta/Puls/Bild, F helskärm, `[` och `]` flyttar texten 0,1 s
+L låtlistan, V Platta/Puls/Bild/Bara bild, F helskärm, `[` och `]` flyttar texten 0,1 s
 senare/tidigare om den inte ligger i takt. Klicka på en rad för att hoppa dit.
 
 ## GitHub Pages

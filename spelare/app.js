@@ -14,7 +14,7 @@ const S = {
   latar: [],                       // alla låtar i ordning, med .album
   lat: null,
   R: [],                           // raderna: {t, e, w: [[start, slut, ord], …]}
-  variant: ['puls', 'bild'].includes(lagrat.variant) ? lagrat.variant : 'platta',
+  variant: ['platta', 'puls', 'bild', 'ren'].includes(lagrat.variant) ? lagrat.variant : 'bild', // Bild är standard
   synk: typeof lagrat.synk === 'number' ? lagrat.synk : (lagrat.synk?.spotify || 0), // s; plus = texten tidigare
   motor: null,
 };
@@ -217,6 +217,12 @@ function puls() {
 // Bild: låtens bild fyller skärmen och zoomar sakta. Raden som sjungs och
 // nästa rad ligger i nedre tredjedelen; under långa instrumentala partier
 // tonas texten bort och bara bilden syns (i introt: låtens titel).
+function bakgrundEl() {
+  const b = document.createElement('div'); b.className = 'bakgrund';
+  if (S.lat.bild) b.style.backgroundImage = `url("${S.lat.bild}")`; else b.classList.add('tom');
+  return b;
+}
+
 function bild() {
   let text, nu, nasta, cur = -2;
   const fyll = (plats, i) => {
@@ -226,8 +232,7 @@ function bild() {
   };
   return {
     bygg(rot) {
-      const b = document.createElement('div'); b.className = 'bakgrund';
-      if (S.lat.bild) b.style.backgroundImage = `url("${S.lat.bild}")`; else b.classList.add('tom');
+      const b = bakgrundEl();
       const ton = document.createElement('div'); ton.className = 'ton';
       text = document.createElement('div'); text.className = 'text';
       const kort = document.createElement('div'); kort.className = 'titelkort';
@@ -259,7 +264,18 @@ function bild() {
   };
 }
 
-const VARIANTER = { platta, puls, bild };
+// Bara bild: låtens bild utan någon text – för att bara lyssna, eller sjunga utantill.
+function ren() {
+  return {
+    bygg(rot) {
+      rot.append(bakgrundEl());
+      if (S.lat.bild) rot.append(aiStampel());
+    },
+    satt() {},
+  };
+}
+
+const VARIANTER = { platta, puls, bild, ren };
 
 // En diskret märkning nere till höger där bilderna visas stora.
 function aiStampel() {
@@ -269,7 +285,7 @@ function aiStampel() {
 }
 
 function byggRulle() {
-  rulle.className = `rulle v-${S.variant}`;
+  rulle.className = `rulle v-${S.variant === 'ren' ? 'bild v-ren' : S.variant}`; // ren delar bildens bakgrund
   rulle.innerHTML = '';
   S.motor = null;
   document.querySelectorAll('#variant button').forEach(b => b.classList.toggle('vald', b.dataset.v === S.variant));
@@ -313,6 +329,7 @@ async function valjLat(id, { starta = true, t = 0 } = {}) {
   if (!lat) return;
   S.lat = lat;
   $('#valkommen').hidden = true;
+  document.body.classList.remove('startsida');
   $('#titel').textContent = lat.titel;
   $('#under').textContent = `${lat.album.artist} · ${lat.album.titel}`;
   $('#omslag').src = lat.album.omslag || '';
@@ -492,21 +509,40 @@ function bildspel() {
   setInterval(visa, 8000);
 }
 
+/* ---------- startsidan ---------- */
+function visaStartsida() {
+  $('#start-album').innerHTML = S.album.map(a => `<button class="album-kort" data-id="${h(a.latar[0].id)}">
+      <img src="${h(a.omslag)}" alt="">
+      <div style="min-width:0"><b>${h(a.titel)}</b><span>${a.latar.length} låtar</span></div>
+    </button>`).join('');
+  document.body.classList.add('startsida');
+  $('#valkommen').hidden = false;
+  bildspel();
+}
+// Ett klick är en användargest, så Spotify får börja spela direkt.
+$('#start-sjung').addEventListener('click', () => { if (S.latar[0]) valjLat(S.latar[0].id); });
+$('#start-latar').addEventListener('click', () => visaLatar(true));
+$('#start-album').addEventListener('click', e => {
+  const b = e.target.closest('.album-kort');
+  if (b) valjLat(b.dataset.id);
+});
+
 /* ---------- start ---------- */
 // artister -> album -> låtar (servern skickar bara låtar som finns på Spotify)
 const { artister } = await (await fetch('bibliotek.json')).json();
 S.album = artister.flatMap(ar => ar.album.map(al => ({ ...al, artist: ar.namn })));
 for (const a of S.album) for (const l of a.latar) { l.album = a; S.latar.push(l); }
-$('#valkommen h1').textContent = artister.map(ar => ar.namn).join(' · ') || 'Karaoke';
+$('#start-artist').textContent = artister.map(ar => ar.namn).join(' · ') || 'Karaoke';
 renderaLatar();
 uiSpela();
 byggRulle();
-const fran = new URLSearchParams(location.search).get('lat') || lagrat.senaste?.id;
+const param = new URLSearchParams(location.search);
+const fran = param.get('lat') || lagrat.senaste?.id;
 requestAnimationFrame(slinga);
-if (fran && S.latar.some(l => l.id === fran)) {
+// Startsidan visas första gången (ingen låt sparad) och med ?start; annars
+// fortsätter spelaren där man var.
+if (!param.has('start') && fran && S.latar.some(l => l.id === fran)) {
   await valjLat(fran, { starta: false, t: fran === lagrat.senaste?.id ? lagrat.senaste.t || 0 : 0 });
 } else {
-  $('#valkommen').hidden = false;
-  bildspel();
-  visaLatar(true);
+  visaStartsida();
 }
