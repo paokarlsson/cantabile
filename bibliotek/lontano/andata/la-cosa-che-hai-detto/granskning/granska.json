@@ -1,0 +1,21 @@
+{
+ "luckor": [
+  {
+   "tid": "03:41.66",
+   "bedomning": "trolig",
+   "efter_rad": 54,
+   "forslag": [
+    "È ancora qui"
+   ],
+   "motivering": "Båda lyssningarna hör \"È ancora qui\" upprepat direkt efter rad 54, och lyssningen utan ledtråd hör två upprepningar inom luckan innan rad 56–57 kommer. Det tyder på en extra upprepning av slutraden. Rad 55 är ovanligt lång (7,3 s) och Whisper hörde bara 2 av 3 ord där, vilket också pekar åt samma håll."
+  },
+  {
+   "tid": "04:05.48",
+   "bedomning": "inte sång",
+   "efter_rad": 57,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" kommer drygt 9 sekunder efter sista raden, precis i slutet av filen. Det är en typisk fras som Whisper hittar på i tystnad eller utklingande musik."
+  }
+ ],
+ "svaga_rader": []
+}

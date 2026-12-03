@@ -1,0 +1,59 @@
+[Script Info]
+Title: Periferia
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.72,0:00:23.72,Karaoke,,0,0,0,,{\k100}{\kf116}Non {\kf28}è {\kf12}la {\kf66}città {\kf60}che {\kf88}volevamo
+Dialogue: 0,0:00:22.42,0:00:27.26,Karaoke,,0,0,0,,{\k100}{\kf56}Non {\kf48}è {\kf18}nel {\kf82}programma {\kf40}di {\kf110}nessuno
+Dialogue: 0,0:00:25.96,0:00:30.68,Karaoke,,0,0,0,,{\k100}{\kf120}Usciamo {\kf100}dall'autostrada {\kf42}per {\kf80}sbaglio
+Dialogue: 0,0:00:29.38,0:00:33.64,Karaoke,,0,0,0,,{\k100}{\kf36}E {\kf102}decidiamo {\kf52}di {\kf58}restare {\kf18}un {\kf30}po'
+Dialogue: 0,0:00:32.54,0:00:37.12,Karaoke,,0,0,0,,{\k100}{\kf114}Palazzi {\kf64}grigi, {\kf22}un {\kf128}supermercato
+Dialogue: 0,0:00:35.98,0:00:40.54,Karaoke,,0,0,0,,{\k100}{\kf52}Una {\kf52}chiesa {\kf66}chiusa, {\kf16}un {\kf24}bar {\kf116}aperto
+Dialogue: 0,0:00:39.24,0:00:43.68,Karaoke,,0,0,0,,{\k100}{\kf68}Sedie {\kf16}di {\kf98}plastica {\kf24}sul {\kf108}marciapiede
+Dialogue: 0,0:00:42.42,0:00:47.16,Karaoke,,0,0,0,,{\k100}{\kf54}Un {\kf40}uomo {\kf18}che {\kf66}guarda {\kf72}passare {\kf24}le {\kf70}macchine
+Dialogue: 0,0:00:45.86,0:00:50.40,Karaoke,,0,0,0,,{\k100}{\kf72}Non {\kf22}è {\kf70}bella, {\kf70}non {\kf22}è {\kf68}brutta
+Dialogue: 0,0:00:49.10,0:00:52.10,Karaoke,,0,0,0,,{\k100}{\kf28}È {\kf40}solo {\kf102}vera
+Dialogue: 0,0:00:52.18,0:00:56.74,Karaoke,,0,0,0,,{\k100}{\kf92}Non {\kf22}è {\kf44}quello {\kf36}che {\kf132}cercavamo
+Dialogue: 0,0:00:55.44,0:00:58.14,Karaoke,,0,0,0,,{\k100}{\kf32}Ma {\kf40}siamo {\kf68}qui
+Dialogue: 0,0:00:59.98,0:01:03.12,Karaoke,,0,0,0,,{\k100}{\kf92}Periferia, {\kf92}periferia
+Dialogue: 0,0:01:01.82,0:01:06.32,Karaoke,,0,0,0,,{\k100}{\kf58}Non {\kf46}sei {\kf24}nei {\kf60}libri, {\kf14}non {\kf30}sei {\kf40}nelle {\kf48}foto
+Dialogue: 0,0:01:06.42,0:01:09.56,Karaoke,,0,0,0,,{\k100}{\kf92}Periferia, {\kf92}periferia
+Dialogue: 0,0:01:08.26,0:01:14.92,Karaoke,,0,0,0,,{\k100}{\kf104}Esisti {\kf26}lo {\kf120}stesso, {\kf172}esisti {\kf38}lo {\kf76}stesso
+Dialogue: 0,0:01:19.62,0:01:24.30,Karaoke,,0,0,0,,{\k100}{\kf100}Entriamo {\kf34}nel {\kf52}bar, {\kf76}ordiniamo {\kf76}caffè
+Dialogue: 0,0:01:23.00,0:01:27.56,Karaoke,,0,0,0,,{\k100}{\kf62}Il {\kf98}barista {\kf32}non {\kf18}ci {\kf52}guarda {\kf14}due {\kf50}volte
+Dialogue: 0,0:01:26.50,0:01:31.00,Karaoke,,0,0,0,,{\k100}{\kf10}C'è {\kf14}una {\kf128}televisione {\kf80}accesa {\kf22}nel {\kf66}angolo
+Dialogue: 0,0:01:29.70,0:01:34.74,Karaoke,,0,0,0,,{\k100}{\kf62}Una {\kf90}partita {\kf22}di {\kf60}calcio {\kf22}che {\kf24}non {\kf94}seguiamo
+Dialogue: 0,0:01:33.44,0:01:38.24,Karaoke,,0,0,0,,{\k100}{\kf58}Dario {\kf50}parla {\kf16}con {\kf36}una {\kf106}ragazza {\kf20}del {\kf64}posto
+Dialogue: 0,0:01:36.94,0:01:41.06,Karaoke,,0,0,0,,{\k100}{\kf22}Lei {\kf62}ride, {\kf72}lui {\kf20}non {\kf62}capisce {\kf44}tutto
+Dialogue: 0,0:01:39.76,0:01:44.58,Karaoke,,0,0,0,,{\k100}{\kf120}Giulia {\kf80}filma {\kf18}un {\kf60}muro {\kf74}scrostato
+Dialogue: 0,0:01:43.28,0:01:47.62,Karaoke,,0,0,0,,{\k100}{\kf42}Dice {\kf22}che {\kf12}è {\kf38}più {\kf46}onesto {\kf30}di {\kf18}una {\kf96}cartolina
+Dialogue: 0,0:01:46.32,0:01:50.38,Karaoke,,0,0,0,,{\k100}{\kf44}Non {\kf6}è {\kf66}bella, {\kf72}non {\kf24}è {\kf64}brutta
+Dialogue: 0,0:01:49.10,0:01:52.02,Karaoke,,0,0,0,,{\k100}{\kf28}È {\kf36}solo {\kf98}vera
+Dialogue: 0,0:01:50.72,0:01:56.88,Karaoke,,0,0,0,,{\k100}{\kf92}Non {\kf166}è {\kf42}quello {\kf40}che {\kf146}cercavamo
+Dialogue: 0,0:01:55.58,0:01:58.12,Karaoke,,0,0,0,,{\k100}{\kf20}Ma {\kf42}siamo {\kf62}qui
+Dialogue: 0,0:02:00.26,0:02:03.24,Karaoke,,0,0,0,,{\k100}{\kf84}Periferia, {\kf84}periferia
+Dialogue: 0,0:02:01.94,0:02:06.24,Karaoke,,0,0,0,,{\k100}{\kf46}Non {\kf38}sei {\kf28}nei {\kf60}libri, {\kf14}non {\kf28}sei {\kf40}nelle {\kf46}foto
+Dialogue: 0,0:02:06.68,0:02:09.66,Karaoke,,0,0,0,,{\k100}{\kf84}Periferia, {\kf84}periferia
+Dialogue: 0,0:02:08.44,0:02:14.80,Karaoke,,0,0,0,,{\k100}{\kf76}Esisti {\kf28}lo {\kf194}stesso, {\kf98}esisti {\kf32}lo {\kf78}stesso
+Dialogue: 0,0:02:14.74,0:02:20.32,Karaoke,,0,0,0,,{\k100}{\kf176}L'Italia {\kf22}che {\kf60}vediamo {\kf24}in {\kf146}televisione
+Dialogue: 0,0:02:19.02,0:02:23.40,Karaoke,,0,0,0,,{\k100}{\kf36}Non {\kf118}assomiglia {\kf14}a {\kf40}questa {\kf100}strada
+Dialogue: 0,0:02:22.10,0:02:26.70,Karaoke,,0,0,0,,{\k100}{\kf28}Ma {\kf56}questa {\kf104}strada {\kf10}è {\kf30}più {\kf102}reale
+Dialogue: 0,0:02:25.40,0:02:29.96,Karaoke,,0,0,0,,{\k100}{\kf16}Di {\kf62}qualsiasi {\kf58}cosa {\kf38}ci {\kf152}aspettavamo
+Dialogue: 0,0:02:28.66,0:02:32.98,Karaoke,,0,0,0,,{\k100}{\kf76}La {\kf20}gente {\kf42}vive {\kf38}qui {\kf58}ogni {\kf68}giorno
+Dialogue: 0,0:02:31.68,0:02:36.14,Karaoke,,0,0,0,,{\k100}{\kf120}Non {\kf62}aspetta {\kf14}che {\kf66}arriviamo {\kf54}noi
+Dialogue: 0,0:02:34.84,0:02:38.84,Karaoke,,0,0,0,,{\k100}{\kf114}Non {\kf18}sa {\kf14}che {\kf36}siamo {\kf32}in {\kf56}viaggio
+Dialogue: 0,0:02:37.54,0:02:42.08,Karaoke,,0,0,0,,{\k100}{\kf166}Non {\kf34}gliene {\kf34}importa {\kf90}niente
+Dialogue: 0,0:02:43.52,0:02:46.90,Karaoke,,0,0,0,,{\k100}{\kf104}Periferia, {\kf104}periferia
+Dialogue: 0,0:02:45.60,0:02:50.08,Karaoke,,0,0,0,,{\k100}{\kf56}Non {\kf46}sei {\kf24}nei {\kf60}libri, {\kf14}non {\kf30}sei {\kf40}nelle {\kf48}foto
+Dialogue: 0,0:02:48.78,0:02:53.40,Karaoke,,0,0,0,,{\k100}{\kf192}Periferia, {\kf140}periferia
+Dialogue: 0,0:02:52.10,0:02:58.64,Karaoke,,0,0,0,,{\k100}{\kf98}Esisti {\kf26}lo {\kf116}stesso, {\kf174}esisti {\kf40}lo {\kf70}stesso
+Dialogue: 0,0:03:01.54,0:03:04.80,Karaoke,,0,0,0,,{\k100}{\kf104}Esisti {\kf40}lo {\kf52}stesso...
+Dialogue: 0,0:03:07.88,0:03:10.58,Karaoke,,0,0,0,,{\k100}{\kf60}Esisti {\kf20}lo {\kf60}stesso...

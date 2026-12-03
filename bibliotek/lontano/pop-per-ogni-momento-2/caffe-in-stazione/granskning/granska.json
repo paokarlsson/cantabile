@@ -1,0 +1,20 @@
+{
+ "luckor": [
+  {
+   "tid": "03:18.14",
+   "bedomning": "trolig",
+   "efter_rad": 34,
+   "forslag": [
+    "Casa mia"
+   ],
+   "motivering": "Lyssningen utan ledtråd hörde \"Casa mia\" direkt efter sista raden. Det passar som ett eko i outrot. Lyssningen med ledtråd hörde i stället \"oh oh\" och kan ha lånat det från texten, så förslaget är bara delvis bekräftat."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 1,
+   "bedomning": "oklart",
+   "motivering": "Raden är utsträckt över ett långt intro (0:06–0:30) där Whisper inte hörde något alls. Rad 0 med samma \"Oh-oh\" hördes, så en upprepning är möjlig, men det kan lika gärna vara instrumentalt."
+  }
+ ]
+}

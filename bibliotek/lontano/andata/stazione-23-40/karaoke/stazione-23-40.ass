@@ -1,0 +1,63 @@
+[Script Info]
+Title: Stazione 23:40
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.40,0:00:13.22,Karaoke,,0,0,0,,{\k100}{\kf118}Parcheggiamo {\kf36}sotto {\kf46}le {\kf80}luci {\kf72}bianche
+Dialogue: 0,0:00:11.92,0:00:17.26,Karaoke,,0,0,0,,{\k100}{\kf80}La {\kf92}macchina {\kf24}fa {\kf26}un {\kf88}rumore {\kf4}e {\kf46}poi {\kf44}tace
+Dialogue: 0,0:00:15.96,0:00:21.82,Karaoke,,0,0,0,,{\k100}{\kf164}Sono {\kf56}le {\kf78}undici {\kf8}e {\kf66}quaranta {\kf40}di {\kf44}sera
+Dialogue: 0,0:00:20.52,0:00:25.88,Karaoke,,0,0,0,,{\k100}{\kf110}Non {\kf70}sappiamo {\kf44}ancora {\kf62}dove {\kf120}dormiamo
+Dialogue: 0,0:00:24.58,0:00:30.22,Karaoke,,0,0,0,,{\k100}{\kf184}Marco {\kf36}va {\kf2}a {\kf70}prendere {\kf46}qualcosa {\kf68}da {\kf28}bere
+Dialogue: 0,0:00:28.92,0:00:34.28,Karaoke,,0,0,0,,{\k100}{\kf132}Dario {\kf30}cerca {\kf46}una {\kf90}macchina {\kf28}del {\kf80}caffè
+Dialogue: 0,0:00:33.68,0:00:39.20,Karaoke,,0,0,0,,{\k100}{\kf110}Io {\kf38}resto {\kf70}fuori {\kf22}con {\kf28}le {\kf60}mani {\kf4}in {\kf90}tasca
+Dialogue: 0,0:00:38.20,0:00:41.44,Karaoke,,0,0,0,,{\k100}{\kf28}L'aria {\kf12}è {\kf46}calda, {\kf14}il {\kf34}cielo {\kf10}è {\kf50}scuro
+Dialogue: 0,0:00:42.94,0:00:47.30,Karaoke,,0,0,0,,{\k100}{\kf14}C'è {\kf82}qualcuno {\kf20}che {\kf190}telefona
+Dialogue: 0,0:00:46.00,0:00:51.54,Karaoke,,0,0,0,,{\k100}{\kf98}Si {\kf16}è {\kf204}allontanato {\kf60}un {\kf46}po'
+Dialogue: 0,0:00:50.40,0:00:55.90,Karaoke,,0,0,0,,{\k100}{\kf86}Non {\kf82}sento {\kf38}le {\kf214}parole
+Dialogue: 0,0:00:54.60,0:00:58.66,Karaoke,,0,0,0,,{\k100}{\kf100}Ma {\kf88}sento {\kf8}il {\kf80}tono
+Dialogue: 0,0:00:59.04,0:01:04.24,Karaoke,,0,0,0,,{\k100}{\kf134}Stazione {\kf36}di {\kf88}servizio, {\kf132}23:40
+Dialogue: 0,0:01:02.94,0:01:08.28,Karaoke,,0,0,0,,{\k100}{\kf126}Le {\kf56}luci {\kf34}sono {\kf74}troppo {\kf58}forti {\kf22}per {\kf34}quest'ora
+Dialogue: 0,0:01:07.62,0:01:12.82,Karaoke,,0,0,0,,{\k100}{\kf132}Stazione {\kf44}di {\kf78}servizio, {\kf136}23:40
+Dialogue: 0,0:01:11.52,0:01:17.14,Karaoke,,0,0,0,,{\k100}{\kf176}Ognuno {\kf10}è {\kf36}solo {\kf42}per {\kf88}un {\kf80}momento
+Dialogue: 0,0:01:15.97,0:01:19.42,Karaoke,,0,0,0,,{\k100}{\kf67}E {\kf18}va {\kf60}bene {\kf70}così
+Dialogue: 0,0:01:18.12,0:01:23.52,Karaoke,,0,0,0,,{\k100}{\kf188}E {\kf110}va {\kf64}bene {\kf48}così
+Dialogue: 0,0:01:25.86,0:01:30.20,Karaoke,,0,0,0,,{\k100}{\kf76}La {\kf76}macchina {\kf38}mangia {\kf8}i {\kf40}soldi {\kf12}di {\kf54}Giulia
+Dialogue: 0,0:01:28.92,0:01:32.20,Karaoke,,0,0,0,,{\k100}{\kf12}Lei {\kf24}dice {\kf32}"dai" {\kf2}e {\kf58}prova {\kf18}un'altra {\kf52}volta
+Dialogue: 0,0:01:34.06,0:01:38.56,Karaoke,,0,0,0,,{\k100}{\kf76}Alla {\kf32}fine {\kf50}compra {\kf50}qualcosa {\kf34}di {\kf78}sbagliato
+Dialogue: 0,0:01:37.36,0:01:41.42,Karaoke,,0,0,0,,{\k100}{\kf8}Lo {\kf44}mangia {\kf10}lo {\kf62}stesso, {\kf20}non {\kf34}dice {\kf98}niente
+Dialogue: 0,0:01:42.10,0:01:45.82,Karaoke,,0,0,0,,{\k100}{\kf76}Luca {\kf2}è {\kf26}ancora {\kf16}al {\kf58}telefono {\kf64}fuori
+Dialogue: 0,0:01:44.60,0:01:47.82,Karaoke,,0,0,0,,{\k100}{\kf46}Non {\kf40}guarda {\kf16}dalla {\kf38}nostra {\kf52}parte
+Dialogue: 0,0:01:46.52,0:01:50.28,Karaoke,,0,0,0,,{\k100}{\kf98}Nessuno {\kf14}fa {\kf62}finta {\kf14}di {\kf20}non {\kf38}vedere
+Dialogue: 0,0:01:49.36,0:01:52.34,Karaoke,,0,0,0,,{\k100}{\kf12}Ma {\kf54}nessuno {\kf42}chiede {\kf60}niente
+Dialogue: 0,0:01:51.52,0:01:55.92,Karaoke,,0,0,0,,{\k100}{\kf12}C'è {\kf80}qualcuno {\kf136}che {\kf82}telefona
+Dialogue: 0,0:01:54.72,0:02:00.06,Karaoke,,0,0,0,,{\k100}{\kf78}Si {\kf2}è {\kf252}allontanato {\kf36}un {\kf36}po'
+Dialogue: 0,0:01:59.17,0:02:04.44,Karaoke,,0,0,0,,{\k100}{\kf59}Non {\kf90}sento {\kf24}le {\kf224}parole
+Dialogue: 0,0:02:03.74,0:02:07.18,Karaoke,,0,0,0,,{\k100}{\kf44}Ma {\kf84}sento {\kf10}il {\kf76}tono
+Dialogue: 0,0:02:07.80,0:02:12.70,Karaoke,,0,0,0,,{\k100}{\kf118}Stazione {\kf32}di {\kf84}servizio, {\kf126}23:40
+Dialogue: 0,0:02:11.70,0:02:16.82,Karaoke,,0,0,0,,{\k100}{\kf104}Le {\kf54}luci {\kf34}sono {\kf76}troppo {\kf60}forti {\kf20}per {\kf34}quest'ora
+Dialogue: 0,0:02:16.16,0:02:21.32,Karaoke,,0,0,0,,{\k100}{\kf136}Stazione {\kf32}di {\kf86}servizio, {\kf132}23:40
+Dialogue: 0,0:02:20.80,0:02:25.70,Karaoke,,0,0,0,,{\k100}{\kf98}Ognuno {\kf12}è {\kf34}solo {\kf44}per {\kf90}un {\kf82}momento
+Dialogue: 0,0:02:24.55,0:02:27.96,Karaoke,,0,0,0,,{\k100}{\kf65}E {\kf16}va {\kf62}bene {\kf68}così
+Dialogue: 0,0:02:26.66,0:02:32.12,Karaoke,,0,0,0,,{\k100}{\kf134}E {\kf162}va {\kf70}bene {\kf50}così
+Dialogue: 0,0:02:33.32,0:02:38.86,Karaoke,,0,0,0,,{\k100}{\kf130}Un {\kf108}camionista {\kf60}beve {\kf14}il {\kf52}caffè {\kf16}da {\kf44}solo
+Dialogue: 0,0:02:37.56,0:02:42.46,Karaoke,,0,0,0,,{\k100}{\kf60}Una {\kf90}famiglia {\kf50}dorme {\kf8}in {\kf152}macchina
+Dialogue: 0,0:02:41.54,0:02:47.68,Karaoke,,0,0,0,,{\k100}{\kf176}Noi {\kf34}siamo {\kf28}in {\kf70}mezzo, {\kf24}non {\kf36}siamo {\kf116}niente
+Dialogue: 0,0:02:46.38,0:02:51.36,Karaoke,,0,0,0,,{\k100}{\kf62}Solo {\kf84}cinque {\kf76}ragazzi {\kf28}che {\kf22}si {\kf96}fermano
+Dialogue: 0,0:02:50.06,0:02:56.26,Karaoke,,0,0,0,,{\k100}{\kf194}Luca {\kf100}torna, {\kf48}non {\kf74}spiega {\kf74}niente
+Dialogue: 0,0:02:54.96,0:03:00.64,Karaoke,,0,0,0,,{\k100}{\kf86}Marco {\kf64}non {\kf90}chiede, {\kf48}io {\kf44}non {\kf106}chiedo
+Dialogue: 0,0:02:59.34,0:03:04.10,Karaoke,,0,0,0,,{\k100}{\kf162}Sofia {\kf2}lo {\kf104}guarda {\kf14}un {\kf64}secondo
+Dialogue: 0,0:03:02.80,0:03:09.00,Karaoke,,0,0,0,,{\k100}{\kf198}Poi {\kf64}guarda {\kf116}un'altra {\kf112}parte
+Dialogue: 0,0:03:07.70,0:03:12.68,Karaoke,,0,0,0,,{\k100}{\kf114}Stazione {\kf36}di {\kf86}servizio, {\kf132}23:40
+Dialogue: 0,0:03:11.38,0:03:16.72,Karaoke,,0,0,0,,{\k100}{\kf124}Le {\kf60}luci {\kf36}sono {\kf74}troppo {\kf56}forti {\kf20}per {\kf34}quest'ora
+Dialogue: 0,0:03:16.48,0:03:21.24,Karaoke,,0,0,0,,{\k100}{\kf88}Stazione {\kf46}di {\kf78}servizio, {\kf134}23:40
+Dialogue: 0,0:03:19.94,0:03:25.66,Karaoke,,0,0,0,,{\k100}{\kf176}Ognuno {\kf2}è {\kf30}solo {\kf56}per {\kf90}un {\kf88}momento
+Dialogue: 0,0:03:24.38,0:03:27.86,Karaoke,,0,0,0,,{\k100}{\kf68}E {\kf18}va {\kf66}bene {\kf66}così
+Dialogue: 0,0:03:26.56,0:03:32.14,Karaoke,,0,0,0,,{\k100}{\kf100}E {\kf196}va {\kf64}bene {\kf68}così

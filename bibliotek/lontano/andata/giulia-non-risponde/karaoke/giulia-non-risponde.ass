@@ -1,0 +1,71 @@
+[Script Info]
+Title: Giulia non risponde
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.56,0:00:15.46,Karaoke,,0,0,0,,{\k100}{\kf96}Stanotte {\kf52}Giulia {\kf14}non {\kf24}ha {\kf74}dormito
+Dialogue: 0,0:00:14.16,0:00:19.08,Karaoke,,0,0,0,,{\k100}{\kf106}La {\kf64}sentivo {\kf92}muoversi {\kf32}nell'altra {\kf68}stanza
+Dialogue: 0,0:00:17.78,0:00:22.62,Karaoke,,0,0,0,,{\k100}{\kf104}Al {\kf56}mattino {\kf56}aveva {\kf18}gli {\kf54}occhi {\kf66}rossi
+Dialogue: 0,0:00:21.32,0:00:25.92,Karaoke,,0,0,0,,{\k100}{\kf62}Ha {\kf30}detto {\kf28}"sto {\kf52}bene" {\kf48}e {\kf16}ha {\kf42}preso {\kf4}il {\kf48}caffè
+Dialogue: 0,0:00:24.62,0:00:29.76,Karaoke,,0,0,0,,{\k100}{\kf144}Il {\kf76}telefono {\kf20}era {\kf12}in {\kf30}mano {\kf32}tutto {\kf24}il {\kf46}giorno
+Dialogue: 0,0:00:28.46,0:00:32.44,Karaoke,,0,0,0,,{\k100}{\kf88}Lo {\kf76}guardava, {\kf14}lo {\kf56}metteva {\kf34}via
+Dialogue: 0,0:00:31.14,0:00:35.94,Karaoke,,0,0,0,,{\k100}{\kf140}Lo {\kf80}riprendeva {\kf32}dopo {\kf40}due {\kf58}minuti
+Dialogue: 0,0:00:35.10,0:00:39.38,Karaoke,,0,0,0,,{\k100}{\kf76}Aspettava {\kf44}qualcosa {\kf68}che {\kf26}non {\kf84}arrivava
+Dialogue: 0,0:00:38.08,0:00:41.68,Karaoke,,0,0,0,,{\k100}{\kf120}Nessuno {\kf8}ha {\kf42}chiesto {\kf60}niente
+Dialogue: 0,0:00:40.38,0:00:45.00,Karaoke,,0,0,0,,{\k100}{\kf222}Nessuno {\kf14}ha {\kf20}detto {\kf76}niente
+Dialogue: 0,0:00:43.70,0:00:48.36,Karaoke,,0,0,0,,{\k100}{\kf228}Abbiamo {\kf32}fatto {\kf76}finta
+Dialogue: 0,0:00:47.06,0:00:51.16,Karaoke,,0,0,0,,{\k100}{\kf124}Di {\kf98}non {\kf58}vedere
+Dialogue: 0,0:00:49.86,0:00:54.80,Karaoke,,0,0,0,,{\k100}{\kf214}Giulia {\kf32}non {\kf118}risponde
+Dialogue: 0,0:00:53.50,0:00:58.34,Karaoke,,0,0,0,,{\k100}{\kf94}Ma {\kf24}non {\kf20}è {\kf24}lei {\kf14}che {\kf44}aspetta {\kf20}una {\kf114}risposta
+Dialogue: 0,0:00:57.04,0:01:01.70,Karaoke,,0,0,0,,{\k100}{\kf172}Giulia {\kf20}non {\kf144}risponde
+Dialogue: 0,0:01:00.40,0:01:04.58,Karaoke,,0,0,0,,{\k100}{\kf80}Perché {\kf30}lui {\kf6}ha {\kf38}smesso {\kf20}di {\kf74}scrivere {\kf40}prima
+Dialogue: 0,0:01:03.28,0:01:07.92,Karaoke,,0,0,0,,{\k100}{\kf196}E {\kf38}noi {\kf44}siamo {\kf56}qui
+Dialogue: 0,0:01:06.62,0:01:11.30,Karaoke,,0,0,0,,{\k100}{\kf116}E {\kf24}non {\kf56}sappiamo {\kf60}cosa {\kf82}dire
+Dialogue: 0,0:01:10.00,0:01:15.22,Karaoke,,0,0,0,,{\k100}{\kf198}E {\kf66}lei {\kf24}non {\kf104}vuole
+Dialogue: 0,0:01:13.92,0:01:18.46,Karaoke,,0,0,0,,{\k100}{\kf82}Che {\kf132}sappiamo {\kf110}niente
+Dialogue: 0,0:01:17.16,0:01:23.12,Karaoke,,0,0,0,,{\k100}{\kf182}A {\kf54}pranzo {\kf2}ha {\kf80}fatto {\kf44}una {\kf104}battuta
+Dialogue: 0,0:01:21.82,0:01:26.84,Karaoke,,0,0,0,,{\k100}{\kf52}Ha {\kf52}riso {\kf14}più {\kf74}forte {\kf64}del {\kf116}solito
+Dialogue: 0,0:01:25.54,0:01:29.78,Karaoke,,0,0,0,,{\k100}{\kf64}Dario {\kf6}ha {\kf42}riso {\kf12}con {\kf48}lei, {\kf20}non {\kf18}ha {\kf84}capito
+Dialogue: 0,0:01:28.48,0:01:33.24,Karaoke,,0,0,0,,{\k100}{\kf104}Io {\kf8}e {\kf32}Sofia {\kf42}ci {\kf36}siamo {\kf124}guardate
+Dialogue: 0,0:01:31.94,0:01:36.56,Karaoke,,0,0,0,,{\k100}{\kf46}Nel {\kf138}pomeriggio {\kf10}è {\kf52}rimasta {\kf20}in {\kf66}macchina
+Dialogue: 0,0:01:35.26,0:01:39.58,Karaoke,,0,0,0,,{\k100}{\kf48}Mentre {\kf14}gli {\kf26}altri {\kf104}andavano {\kf16}a {\kf28}vedere {\kf66}qualcosa
+Dialogue: 0,0:01:38.28,0:01:43.32,Karaoke,,0,0,0,,{\k100}{\kf88}Ho {\kf54}bussato {\kf14}al {\kf110}finestrino {\kf28}per {\kf80}chiederle
+Dialogue: 0,0:01:42.02,0:01:46.14,Karaoke,,0,0,0,,{\k100}{\kf22}Se {\kf68}voleva {\kf62}venire, {\kf28}ha {\kf38}detto {\kf40}di {\kf24}no
+Dialogue: 0,0:01:44.84,0:01:48.66,Karaoke,,0,0,0,,{\k100}{\kf132}Nessuno {\kf18}ha {\kf40}chiesto {\kf62}niente
+Dialogue: 0,0:01:48.74,0:01:51.92,Karaoke,,0,0,0,,{\k100}{\kf80}Nessuno {\kf16}ha {\kf20}detto {\kf72}niente
+Dialogue: 0,0:01:50.62,0:01:55.26,Karaoke,,0,0,0,,{\k100}{\kf230}Abbiamo {\kf34}fatto {\kf70}finta
+Dialogue: 0,0:01:55.54,0:01:58.10,Karaoke,,0,0,0,,{\k100}{\kf44}Di {\kf22}non {\kf60}vedere
+Dialogue: 0,0:01:57.30,0:02:01.90,Karaoke,,0,0,0,,{\k100}{\kf172}Giulia {\kf22}non {\kf136}risponde
+Dialogue: 0,0:02:00.60,0:02:05.32,Karaoke,,0,0,0,,{\k100}{\kf80}Ma {\kf26}non {\kf22}è {\kf20}lei {\kf16}che {\kf44}aspetta {\kf20}una {\kf114}risposta
+Dialogue: 0,0:02:04.02,0:02:08.70,Karaoke,,0,0,0,,{\k100}{\kf164}Giulia {\kf28}non {\kf146}risponde
+Dialogue: 0,0:02:07.40,0:02:11.56,Karaoke,,0,0,0,,{\k100}{\kf82}Perché {\kf18}lui {\kf12}ha {\kf40}smesso {\kf22}di {\kf72}scrivere {\kf40}prima
+Dialogue: 0,0:02:10.26,0:02:14.90,Karaoke,,0,0,0,,{\k100}{\kf194}E {\kf38}noi {\kf44}siamo {\kf58}qui
+Dialogue: 0,0:02:13.60,0:02:18.26,Karaoke,,0,0,0,,{\k100}{\kf110}E {\kf30}non {\kf54}sappiamo {\kf60}cosa {\kf82}dire
+Dialogue: 0,0:02:16.96,0:02:22.12,Karaoke,,0,0,0,,{\k100}{\kf196}E {\kf66}lei {\kf26}non {\kf98}vuole
+Dialogue: 0,0:02:20.82,0:02:25.32,Karaoke,,0,0,0,,{\k100}{\kf86}Che {\kf134}sappiamo {\kf100}niente
+Dialogue: 0,0:02:24.02,0:02:28.90,Karaoke,,0,0,0,,{\k100}{\kf172}La {\kf68}conosco {\kf118}abbastanza
+Dialogue: 0,0:02:27.60,0:02:31.62,Karaoke,,0,0,0,,{\k100}{\kf70}Per {\kf96}sapere {\kf38}quando {\kf68}mente
+Dialogue: 0,0:02:30.84,0:02:35.48,Karaoke,,0,0,0,,{\k100}{\kf98}La {\kf122}conosco {\kf114}abbastanza
+Dialogue: 0,0:02:34.18,0:02:38.50,Karaoke,,0,0,0,,{\k100}{\kf78}Per {\kf130}lasciarla {\kf94}mentire
+Dialogue: 0,0:02:37.20,0:02:43.74,Karaoke,,0,0,0,,{\k100}{\kf244}Alcune {\kf50}cose {\kf54}si {\kf80}portano {\kf26}da {\kf70}soli
+Dialogue: 0,0:02:42.44,0:02:47.06,Karaoke,,0,0,0,,{\k100}{\kf46}Anche {\kf16}in {\kf76}cinque {\kf16}in {\kf22}una {\kf80}macchina {\kf76}piccola
+Dialogue: 0,0:02:45.76,0:02:49.84,Karaoke,,0,0,0,,{\k100}{\kf46}Anche {\kf48}quando {\kf60}sei {\kf34}così {\kf90}vicini
+Dialogue: 0,0:02:48.54,0:02:53.30,Karaoke,,0,0,0,,{\k100}{\kf96}Che {\kf96}senti {\kf74}respirare {\kf18}gli {\kf62}altri
+Dialogue: 0,0:02:52.00,0:02:56.68,Karaoke,,0,0,0,,{\k100}{\kf180}Giulia {\kf34}non {\kf124}risponde
+Dialogue: 0,0:02:55.38,0:03:00.00,Karaoke,,0,0,0,,{\k100}{\kf84}E {\kf24}noi {\kf50}facciamo {\kf54}finta {\kf12}di {\kf26}non {\kf82}sentire
+Dialogue: 0,0:02:58.70,0:03:03.54,Karaoke,,0,0,0,,{\k100}{\kf198}Giulia {\kf2}non {\kf154}risponde
+Dialogue: 0,0:03:02.24,0:03:07.60,Karaoke,,0,0,0,,{\k100}{\kf94}E {\kf66}forse {\kf2}è {\kf14}la {\kf52}cosa {\kf48}più {\kf130}gentile
+Dialogue: 0,0:03:06.30,0:03:09.64,Karaoke,,0,0,0,,{\k100}{\kf166}Restare {\kf38}qui
+Dialogue: 0,0:03:08.56,0:03:13.50,Karaoke,,0,0,0,,{\k100}{\kf182}Senza {\kf96}chiedere {\kf86}niente
+Dialogue: 0,0:03:12.20,0:03:17.00,Karaoke,,0,0,0,,{\k100}{\kf216}Restare {\kf134}vicini
+Dialogue: 0,0:03:15.88,0:03:20.06,Karaoke,,0,0,0,,{\k100}{\kf64}Senza {\kf100}dire {\kf124}niente
+Dialogue: 0,0:03:25.66,0:03:30.52,Karaoke,,0,0,0,,{\k100}{\kf140}Senza {\kf40}dire {\kf176}niente...
+Dialogue: 0,0:03:32.26,0:03:37.14,Karaoke,,0,0,0,,{\k100}{\kf140}Senza {\kf40}dire {\kf178}niente...

@@ -1,0 +1,49 @@
+[Script Info]
+Title: Casa
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.96,0:00:15.32,Karaoke,,0,0,0,,{\k100}{\kf86}Dicembre, {\kf26}non {\kf42}torno {\kf10}in {\kf60}Svezia {\kf82}quest'anno
+Dialogue: 0,0:00:14.46,0:00:21.74,Karaoke,,0,0,0,,{\k100}{\kf180}Resto {\kf14}qui {\kf24}con {\kf56}te {\kf90}e {\kf4}i {\kf22}tuoi {\kf76}coltelli {\kf46}da {\kf86}cucina
+Dialogue: 0,0:00:20.44,0:00:25.26,Karaoke,,0,0,0,,{\k100}{\kf174}Mi {\kf38}insegni {\kf14}il {\kf36}pesto {\kf16}nel {\kf74}mortaio
+Dialogue: 0,0:00:23.96,0:00:34.24,Karaoke,,0,0,0,,{\k100}{\kf54}Io {\kf36}voglio {\kf40}usare {\kf10}il {\kf90}frullatore, {\kf106}e {\kf30}tu {\kf20}mi {\kf68}guardi {\kf42}come {\kf46}se {\kf188}fosse {\kf40}un {\kf128}crimine
+Dialogue: 0,0:00:32.94,0:00:38.22,Karaoke,,0,0,0,,{\k100}{\kf130}Lei {\kf24}prova {\kf16}a {\kf32}fare {\kf8}i {\kf54}biscotti {\kf38}del {\kf32}suo {\kf64}paese
+Dialogue: 0,0:00:36.92,0:00:42.22,Karaoke,,0,0,0,,{\k100}{\kf112}Brucia {\kf30}tutto, {\kf74}la {\kf74}cucina {\kf8}è {\kf42}piena {\kf16}di {\kf44}fumo
+Dialogue: 0,0:00:40.92,0:00:44.50,Karaoke,,0,0,0,,{\k100}{\kf84}Apro {\kf18}la {\kf70}finestra {\kf4}e {\kf52}rido
+Dialogue: 0,0:00:43.20,0:00:47.18,Karaoke,,0,0,0,,{\k100}{\kf42}Lei {\kf30}dice {\kf22}"in {\kf66}Svezia {\kf108}funzionava"
+Dialogue: 0,0:00:45.88,0:00:50.20,Karaoke,,0,0,0,,{\k100}{\kf152}Non {\kf20}è {\kf14}il {\kf34}momento {\kf82}grande
+Dialogue: 0,0:00:48.90,0:00:53.76,Karaoke,,0,0,0,,{\k100}{\kf76}Non {\kf20}è {\kf16}la {\kf86}storia {\kf22}che {\kf136}racconti
+Dialogue: 0,0:00:52.46,0:00:57.42,Karaoke,,0,0,0,,{\k100}{\kf8}È {\kf76}questo, {\kf224}solo {\kf58}questo
+Dialogue: 0,0:00:56.12,0:00:58.02,Karaoke,,0,0,0,,{\k100}{\kf60}Casa
+Dialogue: 0,0:00:57.32,0:01:02.08,Karaoke,,0,0,0,,{\k100}{\kf112}Non {\kf2}è {\kf18}un {\kf60}posto, {\kf2}è {\kf14}dove {\kf94}sei {\kf44}tu
+Dialogue: 0,0:01:00.78,0:01:04.24,Karaoke,,0,0,0,,{\k100}{\kf216}Casa
+Dialogue: 0,0:01:03.52,0:01:08.64,Karaoke,,0,0,0,,{\k100}{\kf52}È {\kf56}lavare {\kf2}i {\kf54}piatti {\kf36}senza {\kf182}parlare
+Dialogue: 0,0:01:07.34,0:01:11.58,Karaoke,,0,0,0,,{\k100}{\kf26}È {\kf54}scegliere {\kf20}un {\kf40}film {\kf26}e {\kf18}non {\kf110}guardarlo
+Dialogue: 0,0:01:10.28,0:01:14.70,Karaoke,,0,0,0,,{\k100}{\kf32}È {\kf56}leggere {\kf34}nella {\kf104}stessa {\kf86}stanza
+Dialogue: 0,0:01:13.40,0:01:16.16,Karaoke,,0,0,0,,{\k100}{\kf146}Casa
+Dialogue: 0,0:01:16.52,0:01:21.16,Karaoke,,0,0,0,,{\k100}{\kf68}Non {\kf56}sapevo {\kf36}che {\kf120}cercavo {\kf54}questo
+Dialogue: 0,0:01:23.00,0:01:28.06,Karaoke,,0,0,0,,{\k100}{\kf74}Facciamo {\kf24}la {\kf60}spesa {\kf10}il {\kf96}sabato {\kf112}mattina
+Dialogue: 0,0:01:26.76,0:01:30.66,Karaoke,,0,0,0,,{\k100}{\kf68}Lei {\kf36}compra {\kf40}cose {\kf26}che {\kf18}non {\kf72}servono
+Dialogue: 0,0:01:29.36,0:01:34.48,Karaoke,,0,0,0,,{\k100}{\kf58}Tre {\kf70}tipi {\kf10}di {\kf38}tè, {\kf34}un {\kf60}giornale {\kf16}che {\kf26}non {\kf70}legge
+Dialogue: 0,0:01:33.18,0:01:39.78,Karaoke,,0,0,0,,{\k100}{\kf14}Io {\kf20}non {\kf28}dico {\kf72}niente, {\kf86}mi {\kf38}piace {\kf166}guardarla {\kf106}scegliere
+Dialogue: 0,0:01:38.48,0:01:42.40,Karaoke,,0,0,0,,{\k100}{\kf36}Lui {\kf4}si {\kf68}addormenta {\kf18}sul {\kf56}divano {\kf14}alle {\kf66}dieci
+Dialogue: 0,0:01:41.10,0:01:45.46,Karaoke,,0,0,0,,{\k100}{\kf68}Con {\kf20}la {\kf132}televisione {\kf86}accesa
+Dialogue: 0,0:01:44.16,0:01:47.52,Karaoke,,0,0,0,,{\k100}{\kf22}Lo {\kf48}copro {\kf16}con {\kf32}una {\kf88}coperta
+Dialogue: 0,0:01:46.22,0:01:51.28,Karaoke,,0,0,0,,{\k100}{\kf14}E {\kf26}resto {\kf38}lì, {\kf94}perché {\kf26}non {\kf72}voglio {\kf32}un'altra {\kf74}stanza
+Dialogue: 0,0:01:49.98,0:01:53.36,Karaoke,,0,0,0,,{\k100}{\kf48}Non {\kf22}è {\kf12}il {\kf36}momento {\kf90}grande
+Dialogue: 0,0:01:52.40,0:01:56.28,Karaoke,,0,0,0,,{\k100}{\kf32}Non {\kf20}è {\kf16}la {\kf86}storia {\kf26}che {\kf78}racconti
+Dialogue: 0,0:01:54.98,0:02:00.50,Karaoke,,0,0,0,,{\k100}{\kf62}È {\kf82}questo, {\kf218}solo {\kf60}questo
+Dialogue: 0,0:01:59.20,0:02:01.16,Karaoke,,0,0,0,,{\k100}{\kf66}Casa
+Dialogue: 0,0:02:00.38,0:02:05.18,Karaoke,,0,0,0,,{\k100}{\kf114}Non {\kf20}è {\kf8}un {\kf52}posto, {\kf2}è {\kf30}dove {\kf80}sei {\kf44}tu
+Dialogue: 0,0:02:04.90,0:02:07.14,Karaoke,,0,0,0,,{\k100}{\kf94}Casa
+Dialogue: 0,0:02:06.64,0:02:11.74,Karaoke,,0,0,0,,{\k100}{\kf52}È {\kf52}lavare {\kf10}i {\kf40}piatti {\kf46}senza {\kf180}parlare
+Dialogue: 0,0:02:10.44,0:02:14.70,Karaoke,,0,0,0,,{\k100}{\kf26}È {\kf58}scegliere {\kf18}un {\kf50}film {\kf18}e {\kf14}non {\kf112}guardarlo
+Dialogue: 0,0:02:13.40,0:02:17.80,Karaoke,,0,0,0,,{\k100}{\kf32}È {\kf58}leggere {\kf36}nella {\kf100}stessa {\kf84}stanza

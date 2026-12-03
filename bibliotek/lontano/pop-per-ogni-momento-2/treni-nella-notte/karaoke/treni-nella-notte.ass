@@ -1,0 +1,67 @@
+[Script Info]
+Title: Treni nella notte
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.28,0:00:13.22,Karaoke,,0,0,0,,{\k100}{\kf64}Oh-oh-oh
+Dialogue: 0,0:00:11.92,0:00:13.86,Karaoke,,0,0,0,,{\k100}{\kf64}Oh-oh-oh
+Dialogue: 0,0:00:12.56,0:00:17.94,Karaoke,,0,0,0,,{\k100}{\kf140}Le {\kf140}stesse {\kf128}strade
+Dialogue: 0,0:00:16.64,0:00:24.20,Karaoke,,0,0,0,,{\k100}{\kf230}La {\kf300}stessa {\kf96}città
+Dialogue: 0,0:00:22.90,0:00:29.22,Karaoke,,0,0,0,,{\k100}{\kf250}Tu {\kf48}avevi {\kf46}una {\kf82}vecchia {\kf76}chitarra
+Dialogue: 0,0:00:28.98,0:00:32.36,Karaoke,,0,0,0,,{\k100}{\kf64}Io {\kf30}una {\kf74}giacca {\kf40}blu
+Dialogue: 0,0:00:31.06,0:00:36.02,Karaoke,,0,0,0,,{\k100}{\kf216}Camminavamo {\kf28}fino {\kf50}a {\kf72}notte
+Dialogue: 0,0:00:34.72,0:00:38.82,Karaoke,,0,0,0,,{\k100}{\kf166}Sempre {\kf64}io {\kf18}e {\kf32}tu
+Dialogue: 0,0:00:37.86,0:00:42.06,Karaoke,,0,0,0,,{\k100}{\kf98}La {\kf46}piazza {\kf58}piena {\kf16}di {\kf72}rumore
+Dialogue: 0,0:00:41.40,0:00:45.08,Karaoke,,0,0,0,,{\k100}{\kf116}Le {\kf48}luci {\kf52}sopra {\kf22}noi
+Dialogue: 0,0:00:44.10,0:00:48.56,Karaoke,,0,0,0,,{\k100}{\kf214}Parlavamo {\kf24}del {\kf78}futuro
+Dialogue: 0,0:00:47.26,0:00:52.00,Karaoke,,0,0,0,,{\k100}{\kf152}Come {\kf112}ragazzi {\kf80}eroi
+Dialogue: 0,0:00:52.74,0:00:57.06,Karaoke,,0,0,0,,{\k100}{\kf114}E {\kf14}il {\kf38}tempo {\kf48}passa {\kf88}piano
+Dialogue: 0,0:00:55.92,0:00:59.96,Karaoke,,0,0,0,,{\k100}{\kf136}Ma {\kf26}io {\kf72}ricordo {\kf40}ancora
+Dialogue: 0,0:00:58.66,0:01:06.58,Karaoke,,0,0,0,,{\k100}{\kf498}Oh-oh-oh, {\kf114}dove {\kf50}sei?
+Dialogue: 0,0:01:05.62,0:01:09.66,Karaoke,,0,0,0,,{\k100}{\kf134}Amico {\kf72}mio, {\kf68}perché
+Dialogue: 0,0:01:08.36,0:01:12.94,Karaoke,,0,0,0,,{\k100}{\kf126}Gli {\kf24}anni {\kf40}vanno {\kf42}via {\kf96}così
+Dialogue: 0,0:01:11.64,0:01:16.10,Karaoke,,0,0,0,,{\k100}{\kf96}Come {\kf86}treni {\kf36}nella {\kf98}notte
+Dialogue: 0,0:01:14.80,0:01:19.64,Karaoke,,0,0,0,,{\k100}{\kf102}Oh-oh-oh, {\kf168}canta {\kf20}con {\kf64}me
+Dialogue: 0,0:01:18.34,0:01:22.90,Karaoke,,0,0,0,,{\k100}{\kf118}Come {\kf126}facevamo {\kf82}noi
+Dialogue: 0,0:01:21.60,0:01:25.64,Karaoke,,0,0,0,,{\k100}{\kf132}Sotto {\kf30}questo {\kf60}cielo {\kf52}grande
+Dialogue: 0,0:01:24.34,0:01:29.22,Karaoke,,0,0,0,,{\k100}{\kf46}Che {\kf74}conosce {\kf32}ancora {\kf60}i {\kf60}nostri {\kf86}nomi
+Dialogue: 0,0:01:30.00,0:01:34.08,Karaoke,,0,0,0,,{\k100}{\kf128}Ora {\kf72}lavori {\kf26}ogni {\kf52}giorno
+Dialogue: 0,0:01:32.78,0:01:37.56,Karaoke,,0,0,0,,{\k100}{\kf190}In {\kf26}una {\kf58}città {\kf74}lontana
+Dialogue: 0,0:01:36.26,0:01:41.28,Karaoke,,0,0,0,,{\k100}{\kf166}Io {\kf64}ritorno {\kf30}qualche {\kf112}volta
+Dialogue: 0,0:01:39.98,0:01:43.62,Karaoke,,0,0,0,,{\k100}{\kf32}Ma {\kf24}non {\kf64}cambia {\kf34}questa {\kf80}strada
+Dialogue: 0,0:01:43.18,0:01:47.58,Karaoke,,0,0,0,,{\k100}{\kf104}C'è {\kf8}un {\kf36}vecchio {\kf22}bar {\kf60}vicino {\kf14}al {\kf66}ponte
+Dialogue: 0,0:01:46.34,0:01:50.80,Karaoke,,0,0,0,,{\k100}{\kf128}Con {\kf24}le {\kf48}sedie {\kf26}tutte {\kf90}fuori
+Dialogue: 0,0:01:49.50,0:01:53.90,Karaoke,,0,0,0,,{\k100}{\kf102}E {\kf60}la {\kf82}musica {\kf28}di {\kf38}allora
+Dialogue: 0,0:01:53.06,0:01:56.96,Karaoke,,0,0,0,,{\k100}{\kf102}Dentro {\kf26}gli {\kf72}stessi {\kf60}muri
+Dialogue: 0,0:01:57.80,0:02:02.24,Karaoke,,0,0,0,,{\k100}{\kf104}E {\kf44}la {\kf54}notte {\kf34}porta {\kf78}ancora
+Dialogue: 0,0:02:01.46,0:02:05.42,Karaoke,,0,0,0,,{\k100}{\kf96}Quelle {\kf64}voci {\kf42}fino {\kf32}a {\kf32}me
+Dialogue: 0,0:02:04.12,0:02:13.48,Karaoke,,0,0,0,,{\k100}{\kf618}Oh-oh-oh, {\kf140}dove {\kf48}sei?
+Dialogue: 0,0:02:12.60,0:02:16.52,Karaoke,,0,0,0,,{\k100}{\kf130}Amico {\kf54}mio, {\kf78}perché
+Dialogue: 0,0:02:15.22,0:02:19.88,Karaoke,,0,0,0,,{\k100}{\kf142}Gli {\kf16}anni {\kf40}vanno {\kf44}via {\kf94}così
+Dialogue: 0,0:02:18.74,0:02:23.04,Karaoke,,0,0,0,,{\k100}{\kf88}Come {\kf78}treni {\kf34}nella {\kf100}notte
+Dialogue: 0,0:02:21.74,0:02:26.54,Karaoke,,0,0,0,,{\k100}{\kf62}Oh-oh-oh, {\kf208}canta {\kf22}con {\kf58}me
+Dialogue: 0,0:02:25.44,0:02:29.86,Karaoke,,0,0,0,,{\k100}{\kf112}Come {\kf118}facevamo {\kf82}noi
+Dialogue: 0,0:02:28.56,0:02:32.58,Karaoke,,0,0,0,,{\k100}{\kf126}Sotto {\kf36}questo {\kf58}cielo {\kf52}grande
+Dialogue: 0,0:02:31.28,0:02:36.14,Karaoke,,0,0,0,,{\k100}{\kf44}Che {\kf80}conosce {\kf40}ancora {\kf46}i {\kf70}nostri {\kf76}nomi
+Dialogue: 0,0:02:34.84,0:02:39.88,Karaoke,,0,0,0,,{\k100}{\kf200}Forse {\kf12}il {\kf40}tempo {\kf78}cambia {\kf44}tutto
+Dialogue: 0,0:02:38.94,0:02:42.98,Karaoke,,0,0,0,,{\k100}{\kf96}Le {\kf46}persone {\kf36}e {\kf22}le {\kf74}città
+Dialogue: 0,0:02:41.68,0:02:46.84,Karaoke,,0,0,0,,{\k100}{\kf64}Ma {\kf70}alcune {\kf66}sere {\kf56}dentro {\kf52}il {\kf78}cuore
+Dialogue: 0,0:02:45.54,0:02:49.44,Karaoke,,0,0,0,,{\k100}{\kf86}Non {\kf94}finiscono {\kf80}mai
+Dialogue: 0,0:02:55.04,0:02:59.18,Karaoke,,0,0,0,,{\k100}{\kf120}Oh-oh-oh, {\kf120}resta {\kf44}qui
+Dialogue: 0,0:02:58.08,0:03:02.16,Karaoke,,0,0,0,,{\k100}{\kf180}Ancora {\kf48}un {\kf50}momento
+Dialogue: 0,0:03:00.86,0:03:05.54,Karaoke,,0,0,0,,{\k100}{\kf168}Cantiamo {\kf36}forte {\kf44}nella {\kf90}notte
+Dialogue: 0,0:03:04.24,0:03:08.56,Karaoke,,0,0,0,,{\k100}{\kf26}Come {\kf122}tanti {\kf60}anni {\kf94}fa
+Dialogue: 0,0:03:08.02,0:03:12.24,Karaoke,,0,0,0,,{\k100}{\kf114}Oh-oh-oh, {\kf72}io {\kf38}e {\kf68}te
+Dialogue: 0,0:03:11.18,0:03:15.56,Karaoke,,0,0,0,,{\k100}{\kf92}Con {\kf28}la {\kf40}luna {\kf80}sopra {\kf68}noi
+Dialogue: 0,0:03:14.26,0:03:18.34,Karaoke,,0,0,0,,{\k100}{\kf110}E {\kf20}le {\kf54}strade {\kf26}della {\kf68}vita
+Dialogue: 0,0:03:17.04,0:03:21.80,Karaoke,,0,0,0,,{\k100}{\kf44}Che {\kf152}ritornano {\kf90}da {\kf60}noi
+Dialogue: 0,0:03:20.50,0:03:30.96,Karaoke,,0,0,0,,{\k100}{\kf916}Oh-oh-oh
+Dialogue: 0,0:03:29.66,0:03:34.46,Karaoke,,0,0,0,,{\k100}{\kf128}Come {\kf128}tanti {\kf30}anni {\kf64}fa

@@ -1,0 +1,115 @@
+1
+00:00:01,660 --> 00:00:03,580
+Voi non capite
+
+2
+00:00:03,580 --> 00:00:08,120
+Io parlo, ma voi non capite
+
+3
+00:00:08,120 --> 00:00:12,740
+Sono cattivo? No. Sono solo
+
+4
+00:00:12,740 --> 00:00:18,000
+Sono cattivo? No. Sono stanco
+
+5
+00:00:18,000 --> 00:00:23,760
+Voi siete grandi. Io sono piccolo
+
+6
+00:00:23,760 --> 00:00:28,080
+Voi parlate molto. Io parlo poco
+
+7
+00:00:28,080 --> 00:00:32,780
+È cattivo? No. È difficile
+
+8
+00:00:33,060 --> 00:00:35,040
+Molto difficile
+
+9
+00:00:38,680 --> 00:00:43,020
+Voi dove siete? Voi chi siete?
+
+10
+00:00:43,600 --> 00:00:48,940
+Io sono qui, e voi?
+
+11
+00:00:50,160 --> 00:00:52,460
+Voi non capite, voi non capite
+
+12
+00:00:52,460 --> 00:00:56,900
+Io non sono cattivo, solo stanco
+
+13
+00:00:56,900 --> 00:01:01,520
+Voi non capite, voi non capite
+
+14
+00:01:01,520 --> 00:01:07,060
+Ma io capisco. Io capisco
+
+15
+00:01:07,060 --> 00:01:09,540
+Il padre non capisce
+
+16
+00:01:09,540 --> 00:01:11,720
+La madre non capisce
+
+17
+00:01:12,200 --> 00:01:14,160
+L'amico non capisce
+
+18
+00:01:14,160 --> 00:01:17,300
+Ma io non sono cattivo
+
+19
+00:01:19,440 --> 00:01:24,220
+Voi non capite, voi non capite
+
+20
+00:01:24,220 --> 00:01:28,800
+Io non sono cattivo, solo stanco
+
+21
+00:01:28,800 --> 00:01:33,440
+Voi non capite, voi non capite
+
+22
+00:01:33,440 --> 00:01:39,060
+Ma io capisco. Io capisco
+
+23
+00:02:15,900 --> 00:02:18,140
+Scusa. Mi dispiace
+
+24
+00:02:18,320 --> 00:02:24,600
+Io sono qui. Voi siete lì
+
+25
+00:02:24,600 --> 00:02:28,340
+Non è bello. Non è brutto
+
+26
+00:02:28,340 --> 00:02:32,220
+È solo così
+
+27
+00:02:41,840 --> 00:02:44,300
+Voi non capite
+
+28
+00:02:46,180 --> 00:02:49,020
+Ma io capisco
+
+29
+00:02:49,020 --> 00:02:52,180
+Io capisco

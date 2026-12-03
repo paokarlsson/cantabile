@@ -1,0 +1,57 @@
+[Script Info]
+Title: Quindici
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.72,0:00:19.76,Karaoke,,0,0,0,,{\k100}{\kf74}Zero
+Dialogue: 0,0:00:18.48,0:00:21.00,Karaoke,,0,0,0,,{\k100}{\kf30}Io {\kf20}non {\kf28}sono {\kf44}qui
+Dialogue: 0,0:00:19.70,0:00:24.98,Karaoke,,0,0,0,,{\k100}{\kf228}Undici, {\kf88}dodici, {\kf82}tredici
+Dialogue: 0,0:00:23.68,0:00:27.52,Karaoke,,0,0,0,,{\k100}{\kf208}Quanti {\kf46}anni?
+Dialogue: 0,0:00:26.30,0:00:28.64,Karaoke,,0,0,0,,{\k100}{\kf24}Non {\kf80}capisco
+Dialogue: 0,0:00:29.00,0:00:31.04,Karaoke,,0,0,0,,{\k100}{\kf20}Quante {\kf54}persone?
+Dialogue: 0,0:00:29.74,0:00:32.32,Karaoke,,0,0,0,,{\k100}{\kf48}Non {\kf80}capisco
+Dialogue: 0,0:00:31.24,0:00:35.50,Karaoke,,0,0,0,,{\k100}{\kf172}Quattordici, {\kf64}quindici, {\kf60}sedici
+Dialogue: 0,0:00:34.20,0:00:37.70,Karaoke,,0,0,0,,{\k100}{\kf106}La {\kf60}scuola {\kf12}è {\kf42}grande
+Dialogue: 0,0:00:36.64,0:00:39.62,Karaoke,,0,0,0,,{\k100}{\kf20}La {\kf46}classe {\kf20}è {\kf82}fredda
+Dialogue: 0,0:00:38.36,0:00:40.42,Karaoke,,0,0,0,,{\k100}{\kf30}Io {\kf46}studio
+Dialogue: 0,0:00:39.20,0:00:41.44,Karaoke,,0,0,0,,{\k100}{\kf20}Tu {\kf74}studi
+Dialogue: 0,0:00:40.14,0:00:42.28,Karaoke,,0,0,0,,{\k100}{\kf16}Non {\kf22}è {\kf46}facile
+Dialogue: 0,0:00:40.98,0:00:45.68,Karaoke,,0,0,0,,{\k100}{\kf130}La {\kf54}vita {\kf100}costa {\kf56}molto
+Dialogue: 0,0:00:44.92,0:00:50.48,Karaoke,,0,0,0,,{\k100}{\kf274}Diciassette, {\kf68}diciotto, {\kf84}diciannove
+Dialogue: 0,0:00:49.18,0:00:52.18,Karaoke,,0,0,0,,{\k100}{\kf136}E {\kf34}poi?
+Dialogue: 0,0:00:51.18,0:00:54.06,Karaoke,,0,0,0,,{\k100}{\kf124}E {\kf34}poi?
+Dialogue: 0,0:00:54.04,0:00:56.80,Karaoke,,0,0,0,,{\k100}{\kf104}Quindici {\kf42}anni
+Dialogue: 0,0:00:55.72,0:00:59.20,Karaoke,,0,0,0,,{\k100}{\kf114}Io {\kf16}ho {\kf52}quindici {\kf36}anni
+Dialogue: 0,0:00:57.90,0:01:00.42,Karaoke,,0,0,0,,{\k100}{\kf78}Quindici {\kf44}anni
+Dialogue: 0,0:00:59.46,0:01:02.82,Karaoke,,0,0,0,,{\k100}{\kf90}Tu {\kf32}hai {\kf52}quindici {\kf32}anni
+Dialogue: 0,0:01:01.52,0:01:05.80,Karaoke,,0,0,0,,{\k100}{\kf34}Non {\kf102}ho {\kf106}venti {\kf56}anni
+Dialogue: 0,0:01:04.92,0:01:09.92,Karaoke,,0,0,0,,{\k100}{\kf68}Solo {\kf302}quindici
+Dialogue: 0,0:01:15.92,0:01:18.78,Karaoke,,0,0,0,,{\k100}{\kf104}Quante {\kf52}amiche?
+Dialogue: 0,0:01:17.62,0:01:20.00,Karaoke,,0,0,0,,{\k100}{\kf62}Due, {\kf46}tre
+Dialogue: 0,0:01:18.70,0:01:22.22,Karaoke,,0,0,0,,{\k100}{\kf166}Quante {\kf56}persone?
+Dialogue: 0,0:01:21.24,0:01:23.20,Karaoke,,0,0,0,,{\k100}{\kf66}Poche
+Dialogue: 0,0:01:22.76,0:01:25.52,Karaoke,,0,0,0,,{\k100}{\kf20}La {\kf68}città {\kf26}è {\kf32}grande
+Dialogue: 0,0:01:24.42,0:01:27.30,Karaoke,,0,0,0,,{\k100}{\kf30}Noi {\kf42}siamo {\kf86}piccoli
+Dialogue: 0,0:01:26.00,0:01:31.90,Karaoke,,0,0,0,,{\k100}{\kf78}Undici, {\kf96}dodici, {\kf84}tredici, {\kf74}e {\kf34}poi {\kf94}venti
+Dialogue: 0,0:01:30.60,0:01:33.26,Karaoke,,0,0,0,,{\k100}{\kf90}Quindici {\kf46}anni
+Dialogue: 0,0:01:31.96,0:01:35.68,Karaoke,,0,0,0,,{\k100}{\kf146}Io {\kf8}ho {\kf52}quindici {\kf36}anni
+Dialogue: 0,0:01:34.38,0:01:36.96,Karaoke,,0,0,0,,{\k100}{\kf76}Quindici {\kf52}anni
+Dialogue: 0,0:01:35.66,0:01:39.26,Karaoke,,0,0,0,,{\k100}{\kf126}Tu {\kf24}hai {\kf50}quindici {\kf30}anni
+Dialogue: 0,0:01:37.96,0:01:42.20,Karaoke,,0,0,0,,{\k100}{\kf46}Non {\kf96}ho {\kf100}venti {\kf52}anni
+Dialogue: 0,0:01:40.90,0:01:46.28,Karaoke,,0,0,0,,{\k100}{\kf304}Solo {\kf104}quindici
+Dialogue: 0,0:01:55.94,0:01:59.82,Karaoke,,0,0,0,,{\k100}{\kf76}Zero, {\kf42}uno, {\kf38}due, {\kf42}tre, {\kf60}quattro
+Dialogue: 0,0:01:58.52,0:02:02.44,Karaoke,,0,0,0,,{\k100}{\kf42}Cinque, {\kf44}sei, {\kf48}sette, {\kf42}otto, {\kf40}nove, {\kf46}dieci
+Dialogue: 0,0:02:01.14,0:02:06.32,Karaoke,,0,0,0,,{\k100}{\kf116}Undici, {\kf72}dodici, {\kf108}tredici, {\kf92}quattordici
+Dialogue: 0,0:02:05.02,0:02:08.90,Karaoke,,0,0,0,,{\k100}{\kf82}Quindici, {\kf76}sedici, {\kf100}diciassette
+Dialogue: 0,0:02:07.70,0:02:11.64,Karaoke,,0,0,0,,{\k100}{\kf74}Diciotto, {\kf94}diciannove, {\kf96}venti
+Dialogue: 0,0:02:13.20,0:02:15.40,Karaoke,,0,0,0,,{\k100}{\kf64}E {\kf26}poi?
+Dialogue: 0,0:02:20.74,0:02:25.92,Karaoke,,0,0,0,,{\k100}{\kf388}Quindici
+Dialogue: 0,0:02:24.62,0:02:47.46,Karaoke,,0,0,0,,{\k100}{\kf2154}Quindici

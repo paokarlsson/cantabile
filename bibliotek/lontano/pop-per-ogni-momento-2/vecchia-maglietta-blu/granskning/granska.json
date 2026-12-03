@@ -1,0 +1,43 @@
+{
+ "luckor": [
+  {
+   "tid": "00:00.00",
+   "bedomning": "säker",
+   "efter_rad": -1,
+   "forslag": [],
+   "motivering": "Båda lyssningarna hör ”oh-oh” exakt där rad 0 (”Oh-oh-oh”) redan ligger. Luckan är alltså rad 0 själv, så ingen ny rad behövs."
+  },
+  {
+   "tid": "00:06.92",
+   "bedomning": "trolig",
+   "efter_rad": 1,
+   "forslag": [
+    "Oh-oh-oh",
+    "Questa notte resta qui"
+   ],
+   "motivering": "Luckan är 16 s lång. Med ledtråd hörs flera ”Oh-oh-oh” och utan ledtråd hörs ”Questa notte resta qui”, så introt upprepar troligen paret. Outrot (rad 51–53) har samma mönster. Rad 2 täcker sedan det avslutande ”Oh-oh-oh”."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "sjungs nog",
+   "motivering": "Båda lyssningarna hör ”oh-oh” på just den här tiden. Det är bara bindestrecken som gör att orden inte matchar."
+  },
+  {
+   "rad": 2,
+   "bedomning": "sjungs nog",
+   "motivering": "Med ledtråd hörs ”Oh-oh-oh” tre gånger med hög säkerhet (0,86) i rad 2:s tidsfönster."
+  },
+  {
+   "rad": 51,
+   "bedomning": "sjungs nog",
+   "motivering": "Outrot speglar introt (Oh-oh-oh / Questa notte resta qui / Oh-oh-oh), och där hördes oh-raderna. Rad 52 runt omkring hörs fullt ut."
+  },
+  {
+   "rad": 53,
+   "bedomning": "oklart",
+   "motivering": "Raden har bara 0,6 s i slutet av låten och Whisper hörde ingenting. Den sjungs kanske, men tiden är troligen fel."
+  }
+ ]
+}

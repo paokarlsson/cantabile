@@ -1,0 +1,16 @@
+{
+ "luckor": [
+  {
+   "tid": "03:16.90",
+   "bedomning": "trolig",
+   "efter_rad": 48,
+   "forslag": [
+    "Cinque...",
+    "Cinque...",
+    "Cinque..."
+   ],
+   "motivering": "Båda lyssningarna hörde samstämmigt \"Cinque\" tre gånger, och det passar outrot där texten redan har \"Cinque...\" (rad 49). Samma ord upprepat kan dock vara en hallucination i musik, så det är inte helt säkert."
+  }
+ ],
+ "svaga_rader": []
+}

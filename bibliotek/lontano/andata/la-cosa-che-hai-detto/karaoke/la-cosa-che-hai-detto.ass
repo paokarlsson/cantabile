@@ -1,0 +1,71 @@
+[Script Info]
+Title: La cosa che hai detto
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.62,0:00:16.90,Karaoke,,0,0,0,,{\k100}{\kf72}Non {\kf22}è {\kf8}il {\kf52}caldo, {\kf18}non {\kf22}è {\kf16}la {\kf88}stanchezza
+Dialogue: 0,0:00:15.60,0:00:20.84,Karaoke,,0,0,0,,{\k100}{\kf80}Non {\kf92}è {\kf12}il {\kf50}viaggio, {\kf20}non {\kf22}è {\kf52}la {\kf66}macchina
+Dialogue: 0,0:00:19.54,0:00:24.72,Karaoke,,0,0,0,,{\k100}{\kf116}È {\kf36}quella {\kf60}cosa {\kf20}che {\kf16}hai {\kf36}detto {\kf46}tre {\kf28}anni {\kf30}fa
+Dialogue: 0,0:00:23.42,0:00:28.82,Karaoke,,0,0,0,,{\k100}{\kf158}Che {\kf28}non {\kf24}ho {\kf48}mai {\kf152}dimenticato
+Dialogue: 0,0:00:28.98,0:00:32.56,Karaoke,,0,0,0,,{\k100}{\kf30}Pensavo {\kf20}di {\kf66}averla {\kf62}lasciata {\kf8}a {\kf42}casa
+Dialogue: 0,0:00:31.42,0:00:36.48,Karaoke,,0,0,0,,{\k100}{\kf170}Pensavo {\kf20}che {\kf28}non {\kf76}serviva {\kf82}portarla
+Dialogue: 0,0:00:35.18,0:00:40.14,Karaoke,,0,0,0,,{\k100}{\kf170}Invece {\kf22}era {\kf30}qui {\kf62}tutto {\kf38}il {\kf44}tempo
+Dialogue: 0,0:00:39.14,0:00:44.18,Karaoke,,0,0,0,,{\k100}{\kf70}Sotto {\kf24}i {\kf58}sedili, {\kf58}nel {\kf164}bagagliaio
+Dialogue: 0,0:00:42.88,0:00:47.22,Karaoke,,0,0,0,,{\k100}{\kf156}E {\kf36}adesso {\kf14}è {\kf98}uscita
+Dialogue: 0,0:00:45.92,0:00:50.54,Karaoke,,0,0,0,,{\k100}{\kf138}E {\kf30}non {\kf22}si {\kf90}rimette {\kf52}dentro
+Dialogue: 0,0:00:50.58,0:00:54.64,Karaoke,,0,0,0,,{\k100}{\kf90}E {\kf42}tu {\kf46}lo {\kf98}sai
+Dialogue: 0,0:00:53.34,0:00:57.86,Karaoke,,0,0,0,,{\k100}{\kf184}E {\kf68}anch'io {\kf34}lo {\kf36}so
+Dialogue: 0,0:00:57.90,0:01:01.90,Karaoke,,0,0,0,,{\k100}{\kf94}La {\kf94}cosa {\kf22}che {\kf12}hai {\kf48}detto
+Dialogue: 0,0:01:01.66,0:01:05.68,Karaoke,,0,0,0,,{\k100}{\kf94}Non {\kf42}era {\kf78}niente, {\kf16}hai {\kf42}detto
+Dialogue: 0,0:01:05.94,0:01:09.66,Karaoke,,0,0,0,,{\k100}{\kf94}La {\kf54}cosa {\kf20}che {\kf16}hai {\kf58}detto
+Dialogue: 0,0:01:09.58,0:01:12.96,Karaoke,,0,0,0,,{\k100}{\kf94}La {\kf68}ricordo {\kf46}ancora
+Dialogue: 0,0:01:13.54,0:01:17.06,Karaoke,,0,0,0,,{\k100}{\kf94}Parola {\kf34}per {\kf94}parola
+Dialogue: 0,0:01:17.04,0:01:20.88,Karaoke,,0,0,0,,{\k100}{\kf94}Come {\kf32}se {\kf42}fosse {\kf86}ieri
+Dialogue: 0,0:01:19.58,0:01:24.86,Karaoke,,0,0,0,,{\k100}{\kf204}La {\kf86}cosa {\kf36}che {\kf16}hai {\kf56}detto
+Dialogue: 0,0:01:23.68,0:01:28.16,Karaoke,,0,0,0,,{\k100}{\kf174}Non {\kf28}si {\kf116}dimentica
+Dialogue: 0,0:01:28.44,0:01:32.30,Karaoke,,0,0,0,,{\k100}{\kf134}Non {\kf24}ho {\kf62}risposto {\kf36}allora
+Dialogue: 0,0:01:31.28,0:01:34.64,Karaoke,,0,0,0,,{\k100}{\kf18}Non {\kf66}sapevo {\kf36}come {\kf86}farlo
+Dialogue: 0,0:01:33.34,0:01:37.40,Karaoke,,0,0,0,,{\k100}{\kf12}Ho {\kf70}sorriso {\kf4}e {\kf12}ho {\kf72}cambiato {\kf106}argomento
+Dialogue: 0,0:01:36.10,0:01:43.94,Karaoke,,0,0,0,,{\k100}{\kf110}Come {\kf88}faccio {\kf118}sempre, {\kf178}come {\kf84}faccio {\kf76}sempre
+Dialogue: 0,0:01:42.64,0:01:47.72,Karaoke,,0,0,0,,{\k100}{\kf210}Ma {\kf68}stasera {\kf30}non {\kf70}riesco
+Dialogue: 0,0:01:46.58,0:01:51.82,Karaoke,,0,0,0,,{\k100}{\kf78}Stasera {\kf34}sono {\kf66}troppo {\kf74}stanco {\kf24}per {\kf118}fingere
+Dialogue: 0,0:01:50.52,0:01:55.20,Karaoke,,0,0,0,,{\k100}{\kf104}E {\kf32}tu {\kf28}sei {\kf46}troppo {\kf60}stanco {\kf26}anche {\kf42}tu
+Dialogue: 0,0:01:53.90,0:02:00.54,Karaoke,,0,0,0,,{\k100}{\kf60}E {\kf40}viene {\kf54}fuori {\kf34}tutto {\kf36}in {\kf22}una {\kf58}strada {\kf22}che {\kf30}non {\kf178}conosciamo
+Dialogue: 0,0:01:59.86,0:02:03.42,Karaoke,,0,0,0,,{\k100}{\kf82}E {\kf38}adesso {\kf20}è {\kf86}uscita
+Dialogue: 0,0:02:02.12,0:02:06.68,Karaoke,,0,0,0,,{\k100}{\kf128}E {\kf40}non {\kf24}si {\kf86}rimette {\kf48}dentro
+Dialogue: 0,0:02:06.94,0:02:10.72,Karaoke,,0,0,0,,{\k100}{\kf82}E {\kf38}tu {\kf40}lo {\kf88}sai
+Dialogue: 0,0:02:11.03,0:02:14.00,Karaoke,,0,0,0,,{\k100}{\kf41}E {\kf64}anch'io {\kf28}lo {\kf34}so
+Dialogue: 0,0:02:14.52,0:02:18.06,Karaoke,,0,0,0,,{\k100}{\kf82}La {\kf64}cosa {\kf16}che {\kf18}hai {\kf44}detto
+Dialogue: 0,0:02:16.76,0:02:21.88,Karaoke,,0,0,0,,{\k100}{\kf92}Non {\kf150}era {\kf74}niente, {\kf22}hai {\kf44}detto
+Dialogue: 0,0:02:20.58,0:02:25.72,Karaoke,,0,0,0,,{\k100}{\kf156}La {\kf144}cosa {\kf20}che {\kf16}hai {\kf48}detto
+Dialogue: 0,0:02:24.42,0:02:29.14,Karaoke,,0,0,0,,{\k100}{\kf176}La {\kf122}ricordo {\kf44}ancora
+Dialogue: 0,0:02:27.84,0:02:33.18,Karaoke,,0,0,0,,{\k100}{\kf288}Parola {\kf28}per {\kf88}parola
+Dialogue: 0,0:02:33.14,0:02:36.98,Karaoke,,0,0,0,,{\k100}{\kf104}Come {\kf34}se {\kf38}fosse {\kf78}ieri
+Dialogue: 0,0:02:35.68,0:02:40.94,Karaoke,,0,0,0,,{\k100}{\kf262}La {\kf52}cosa {\kf22}che {\kf16}hai {\kf44}detto
+Dialogue: 0,0:02:39.64,0:02:44.34,Karaoke,,0,0,0,,{\k100}{\kf178}Non {\kf42}si {\kf120}dimentica
+Dialogue: 0,0:02:43.04,0:02:50.84,Karaoke,,0,0,0,,{\k100}{\kf316}Gli {\kf22}altri {\kf34}sono {\kf74}usciti {\kf28}a {\kf98}prendere {\kf78}aria
+Dialogue: 0,0:02:49.54,0:02:53.84,Karaoke,,0,0,0,,{\k100}{\kf64}Noi {\kf20}siamo {\kf98}rimasti {\kf26}in {\kf92}macchina
+Dialogue: 0,0:02:52.54,0:02:56.38,Karaoke,,0,0,0,,{\k100}{\kf84}Non {\kf60}urliamo, {\kf32}è {\kf78}peggio
+Dialogue: 0,0:02:55.08,0:03:01.88,Karaoke,,0,0,0,,{\k100}{\kf214}Parliamo {\kf48}piano {\kf34}e {\kf28}fa {\kf120}più {\kf106}male
+Dialogue: 0,0:03:00.58,0:03:05.78,Karaoke,,0,0,0,,{\k100}{\kf64}Tu {\kf52}dici {\kf20}che {\kf50}non {\kf204}volevi
+Dialogue: 0,0:03:04.48,0:03:09.06,Karaoke,,0,0,0,,{\k100}{\kf56}Io {\kf46}dico {\kf24}che {\kf54}non {\kf148}importa
+Dialogue: 0,0:03:08.42,0:03:12.94,Karaoke,,0,0,0,,{\k100}{\kf34}Ma {\kf116}importa, {\kf172}importa
+Dialogue: 0,0:03:12.28,0:03:17.16,Karaoke,,0,0,0,,{\k100}{\kf56}E {\kf58}tutti {\kf22}e {\kf42}due {\kf72}lo {\kf108}sappiamo
+Dialogue: 0,0:03:15.86,0:03:19.06,Karaoke,,0,0,0,,{\k100}{\kf54}La {\kf54}cosa {\kf20}che {\kf14}hai {\kf48}detto
+Dialogue: 0,0:03:17.76,0:03:22.60,Karaoke,,0,0,0,,{\k100}{\kf96}È {\kf134}ancora {\kf46}qui {\kf32}tra {\kf46}noi
+Dialogue: 0,0:03:22.94,0:03:26.72,Karaoke,,0,0,0,,{\k100}{\kf108}La {\kf52}cosa {\kf22}che {\kf14}hai {\kf52}detto
+Dialogue: 0,0:03:25.42,0:03:31.18,Karaoke,,0,0,0,,{\k100}{\kf182}Non {\kf40}so {\kf54}cosa {\kf88}fare {\kf82}adesso
+Dialogue: 0,0:03:30.38,0:03:34.44,Karaoke,,0,0,0,,{\k100}{\kf54}Non {\kf54}so {\kf24}se {\kf18}si {\kf126}ripara
+Dialogue: 0,0:03:34.48,0:03:38.28,Karaoke,,0,0,0,,{\k100}{\kf8}Non {\kf16}so {\kf36}se {\kf74}voglio {\kf116}provarci
+Dialogue: 0,0:03:36.98,0:03:41.96,Karaoke,,0,0,0,,{\k100}{\kf216}La {\kf64}cosa {\kf20}che {\kf16}hai {\kf52}detto
+Dialogue: 0,0:03:40.66,0:03:49.28,Karaoke,,0,0,0,,{\k100}{\kf630}È {\kf48}ancora {\kf54}qui
+Dialogue: 0,0:03:47.98,0:03:53.20,Karaoke,,0,0,0,,{\k100}{\kf280}È {\kf46}ancora {\kf66}qui...
+Dialogue: 0,0:03:51.90,0:03:56.82,Karaoke,,0,0,0,,{\k100}{\kf264}È {\kf42}ancora {\kf56}qui...

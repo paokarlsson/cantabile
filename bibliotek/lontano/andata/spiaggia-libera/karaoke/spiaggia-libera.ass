@@ -1,0 +1,71 @@
+[Script Info]
+Title: Spiaggia libera
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.70,0:00:08.74,Karaoke,,0,0,0,,{\k100}{\kf88}Non {\kf20}è {\kf12}la {\kf44}spiaggia {\kf18}delle {\kf92}fotografie
+Dialogue: 0,0:00:07.44,0:00:11.84,Karaoke,,0,0,0,,{\k100}{\kf70}Non {\kf54}è {\kf26}quella {\kf28}dei {\kf40}depliant {\kf20}del {\kf72}turismo
+Dialogue: 0,0:00:11.22,0:00:14.46,Karaoke,,0,0,0,,{\k100}{\kf20}C'è {\kf8}un {\kf34}chiosco {\kf12}che {\kf46}vende {\kf74}granite
+Dialogue: 0,0:00:13.16,0:00:17.36,Karaoke,,0,0,0,,{\k100}{\kf100}E {\kf64}ombrelloni {\kf54}troppo {\kf72}vicini
+Dialogue: 0,0:00:16.06,0:00:19.86,Karaoke,,0,0,0,,{\k100}{\kf58}Una {\kf66}famiglia {\kf30}mangia {\kf50}accanto {\kf10}a {\kf36}noi
+Dialogue: 0,0:00:18.56,0:00:22.84,Karaoke,,0,0,0,,{\k100}{\kf90}Un {\kf52}bambino {\kf66}piange, {\kf18}poi {\kf72}smette
+Dialogue: 0,0:00:21.54,0:00:25.20,Karaoke,,0,0,0,,{\k100}{\kf46}La {\kf46}sabbia {\kf12}non {\kf18}è {\kf68}bianca, {\kf6}è {\kf40}normale
+Dialogue: 0,0:00:23.90,0:00:27.52,Karaoke,,0,0,0,,{\k100}{\kf82}E {\kf12}il {\kf24}mare {\kf10}è {\kf36}uguale {\kf8}lo {\kf60}stesso
+Dialogue: 0,0:00:26.22,0:00:31.08,Karaoke,,0,0,0,,{\k100}{\kf146}Non {\kf34}abbiamo {\kf50}scelto {\kf12}il {\kf30}posto {\kf84}migliore
+Dialogue: 0,0:00:29.78,0:00:33.94,Karaoke,,0,0,0,,{\k100}{\kf58}Abbiamo {\kf64}scelto {\kf10}il {\kf64}posto {\kf90}libero
+Dialogue: 0,0:00:32.64,0:00:35.28,Karaoke,,0,0,0,,{\k100}{\kf48}E {\kf18}va {\kf36}bene {\kf32}così
+Dialogue: 0,0:00:34.24,0:00:38.10,Karaoke,,0,0,0,,{\k100}{\kf182}Va {\kf32}bene {\kf42}così
+Dialogue: 0,0:00:36.80,0:00:41.02,Karaoke,,0,0,0,,{\k100}{\kf122}Spiaggia {\kf170}libera
+Dialogue: 0,0:00:39.72,0:00:44.10,Karaoke,,0,0,0,,{\k100}{\kf110}Non {\kf14}c'è {\kf46}niente {\kf18}di {\kf120}speciale
+Dialogue: 0,0:00:42.80,0:00:46.58,Karaoke,,0,0,0,,{\k100}{\kf72}Spiaggia {\kf176}libera
+Dialogue: 0,0:00:45.28,0:00:49.04,Karaoke,,0,0,0,,{\k100}{\kf74}E {\kf26}siamo {\kf36}tutti {\kf46}qui {\kf22}lo {\kf42}stesso
+Dialogue: 0,0:00:47.74,0:00:52.30,Karaoke,,0,0,0,,{\k100}{\kf66}Il {\kf56}sole {\kf136}scalda {\kf68}uguale
+Dialogue: 0,0:00:51.38,0:00:55.02,Karaoke,,0,0,0,,{\k100}{\kf36}L'acqua {\kf8}è {\kf112}fredda {\kf78}uguale
+Dialogue: 0,0:00:53.72,0:00:57.46,Karaoke,,0,0,0,,{\k100}{\kf76}Spiaggia {\kf168}libera
+Dialogue: 0,0:00:56.16,0:01:00.40,Karaoke,,0,0,0,,{\k100}{\kf98}E {\kf26}per {\kf32}oggi {\kf54}basta {\kf84}questo
+Dialogue: 0,0:00:59.10,0:01:03.84,Karaoke,,0,0,0,,{\k100}{\kf170}Dario {\kf40}dorme {\kf14}già {\kf44}sulla {\kf76}sabbia
+Dialogue: 0,0:01:02.54,0:01:06.60,Karaoke,,0,0,0,,{\k100}{\kf62}Con {\kf20}la {\kf70}maglietta {\kf24}sulla {\kf100}faccia
+Dialogue: 0,0:01:05.30,0:01:09.52,Karaoke,,0,0,0,,{\k100}{\kf72}Giulia {\kf2}e {\kf38}Sofia {\kf74}sono {\kf38}in {\kf68}acqua
+Dialogue: 0,0:01:08.22,0:01:12.50,Karaoke,,0,0,0,,{\k100}{\kf56}Ridono {\kf40}di {\kf46}qualcosa {\kf56}che {\kf20}non {\kf80}sento
+Dialogue: 0,0:01:11.20,0:01:14.54,Karaoke,,0,0,0,,{\k100}{\kf54}Marco {\kf18}sta {\kf82}leggendo {\kf50}qualcosa
+Dialogue: 0,0:01:13.24,0:01:17.66,Karaoke,,0,0,0,,{\k100}{\kf2}O {\kf108}forse {\kf20}fa {\kf90}finta {\kf28}di {\kf64}leggere
+Dialogue: 0,0:01:16.36,0:01:20.00,Karaoke,,0,0,0,,{\k100}{\kf52}Luca {\kf16}è {\kf52}seduto {\kf78}vicino {\kf10}a {\kf26}me
+Dialogue: 0,0:01:18.70,0:01:22.98,Karaoke,,0,0,0,,{\k100}{\kf82}Non {\kf70}parliamo, {\kf34}ma {\kf8}è {\kf62}diverso {\kf14}da {\kf28}prima
+Dialogue: 0,0:01:21.68,0:01:25.98,Karaoke,,0,0,0,,{\k100}{\kf88}Non {\kf38}abbiamo {\kf50}scelto {\kf14}il {\kf32}posto {\kf78}migliore
+Dialogue: 0,0:01:24.70,0:01:28.88,Karaoke,,0,0,0,,{\k100}{\kf60}Abbiamo {\kf66}scelto {\kf14}il {\kf58}posto {\kf90}libero
+Dialogue: 0,0:01:27.58,0:01:30.26,Karaoke,,0,0,0,,{\k100}{\kf46}E {\kf22}va {\kf36}bene {\kf34}così
+Dialogue: 0,0:01:29.26,0:01:33.10,Karaoke,,0,0,0,,{\k100}{\kf178}Va {\kf32}bene {\kf44}così
+Dialogue: 0,0:01:31.80,0:01:36.04,Karaoke,,0,0,0,,{\k100}{\kf126}Spiaggia {\kf168}libera
+Dialogue: 0,0:01:34.74,0:01:39.08,Karaoke,,0,0,0,,{\k100}{\kf108}Non {\kf14}c'è {\kf46}niente {\kf14}di {\kf122}speciale
+Dialogue: 0,0:01:37.78,0:01:41.56,Karaoke,,0,0,0,,{\k100}{\kf68}Spiaggia {\kf180}libera
+Dialogue: 0,0:01:40.26,0:01:43.98,Karaoke,,0,0,0,,{\k100}{\kf70}E {\kf30}siamo {\kf40}tutti {\kf38}qui {\kf24}lo {\kf40}stesso
+Dialogue: 0,0:01:42.68,0:01:47.24,Karaoke,,0,0,0,,{\k100}{\kf64}Il {\kf62}sole {\kf136}scalda {\kf64}uguale
+Dialogue: 0,0:01:46.34,0:01:49.96,Karaoke,,0,0,0,,{\k100}{\kf36}L'acqua {\kf10}è {\kf108}fredda {\kf78}uguale
+Dialogue: 0,0:01:48.66,0:01:52.48,Karaoke,,0,0,0,,{\k100}{\kf76}Spiaggia {\kf176}libera
+Dialogue: 0,0:01:51.18,0:01:55.18,Karaoke,,0,0,0,,{\k100}{\kf92}E {\kf22}per {\kf40}oggi {\kf50}basta {\kf66}questo
+Dialogue: 0,0:01:53.88,0:01:59.12,Karaoke,,0,0,0,,{\k100}{\kf72}Ho {\kf74}pensato {\kf24}che {\kf54}volevo {\kf30}qualcosa {\kf56}di {\kf14}più {\kf70}bello
+Dialogue: 0,0:01:57.82,0:02:01.36,Karaoke,,0,0,0,,{\k100}{\kf56}Una {\kf52}spiaggia {\kf10}in {\kf14}una {\kf92}cartolina
+Dialogue: 0,0:02:00.06,0:02:04.86,Karaoke,,0,0,0,,{\k100}{\kf50}Invece {\kf56}sono {\kf36}qui {\kf34}con {\kf18}i {\kf40}piedi {\kf16}nella {\kf66}sabbia {\kf34}normale
+Dialogue: 0,0:02:04.18,0:02:10.22,Karaoke,,0,0,0,,{\k100}{\kf122}E {\kf22}non {\kf22}mi {\kf90}manca {\kf150}niente {\kf14}di {\kf54}preciso
+Dialogue: 0,0:02:10.70,0:02:15.68,Karaoke,,0,0,0,,{\k100}{\kf100}La {\kf38}gente {\kf86}intorno {\kf32}non {\kf30}ci {\kf82}conosce
+Dialogue: 0,0:02:14.38,0:02:18.44,Karaoke,,0,0,0,,{\k100}{\kf86}Non {\kf20}sa {\kf34}cosa {\kf18}è {\kf82}successo {\kf36}ieri
+Dialogue: 0,0:02:17.14,0:02:22.28,Karaoke,,0,0,0,,{\k100}{\kf92}Per {\kf28}loro {\kf32}siamo {\kf44}solo {\kf68}cinque {\kf120}ragazzi
+Dialogue: 0,0:02:20.98,0:02:28.18,Karaoke,,0,0,0,,{\k100}{\kf180}E {\kf70}forse {\kf32}è {\kf130}la {\kf52}cosa {\kf22}più {\kf104}bella
+Dialogue: 0,0:02:26.88,0:02:32.12,Karaoke,,0,0,0,,{\k100}{\kf228}Spiaggia {\kf166}libera
+Dialogue: 0,0:02:30.82,0:02:35.14,Karaoke,,0,0,0,,{\k100}{\kf114}Non {\kf16}c'è {\kf46}niente {\kf18}di {\kf108}speciale
+Dialogue: 0,0:02:33.84,0:02:37.68,Karaoke,,0,0,0,,{\k100}{\kf82}Spiaggia {\kf172}libera
+Dialogue: 0,0:02:36.38,0:02:40.28,Karaoke,,0,0,0,,{\k100}{\kf82}E {\kf28}siamo {\kf36}tutti {\kf42}qui {\kf28}lo {\kf44}stesso
+Dialogue: 0,0:02:38.98,0:02:43.54,Karaoke,,0,0,0,,{\k100}{\kf60}Il {\kf62}sole {\kf136}scalda {\kf68}uguale
+Dialogue: 0,0:02:42.40,0:02:46.30,Karaoke,,0,0,0,,{\k100}{\kf60}L'acqua {\kf10}è {\kf112}fredda {\kf78}uguale
+Dialogue: 0,0:02:45.00,0:02:48.70,Karaoke,,0,0,0,,{\k100}{\kf78}Spiaggia {\kf162}libera
+Dialogue: 0,0:02:47.40,0:02:51.68,Karaoke,,0,0,0,,{\k100}{\kf76}E {\kf56}per {\kf38}oggi {\kf52}basta {\kf76}questo
+Dialogue: 0,0:02:54.96,0:02:58.40,Karaoke,,0,0,0,,{\k100}{\kf140}Basta {\kf74}questo...
+Dialogue: 0,0:03:06.08,0:03:09.36,Karaoke,,0,0,0,,{\k100}{\kf140}Basta {\kf58}questo...

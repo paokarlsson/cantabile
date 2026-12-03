@@ -1,0 +1,39 @@
+[Script Info]
+Title: Telefono muto
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.22,0:00:20.76,Karaoke,,0,0,0,,{\k100}{\kf140}Buonasera, {\kf84}città
+Dialogue: 0,0:00:19.46,0:00:24.96,Karaoke,,0,0,0,,{\k100}{\kf94}La {\kf126}strada {\kf8}è {\kf52}fredda {\kf4}e {\kf20}io {\kf26}sono {\kf90}stanco
+Dialogue: 0,0:00:23.66,0:00:29.12,Karaoke,,0,0,0,,{\k100}{\kf178}Il {\kf94}telefono {\kf42}non {\kf102}parla
+Dialogue: 0,0:00:29.16,0:00:33.06,Karaoke,,0,0,0,,{\k100}{\kf132}Tu {\kf36}non {\kf92}vieni
+Dialogue: 0,0:00:31.88,0:00:36.58,Karaoke,,0,0,0,,{\k100}{\kf234}Fa {\kf68}freddo {\kf38}qui
+Dialogue: 0,0:00:35.28,0:00:41.00,Karaoke,,0,0,0,,{\k100}{\kf172}Le {\kf56}persone {\kf70}vanno, {\kf32}ma {\kf30}io {\kf24}non {\kf58}vado
+Dialogue: 0,0:00:39.70,0:00:44.74,Karaoke,,0,0,0,,{\k100}{\kf190}Sono {\kf68}qui. {\kf36}Sono {\kf80}solo
+Dialogue: 0,0:00:46.80,0:00:52.42,Karaoke,,0,0,0,,{\k100}{\kf132}Quando {\kf120}vieni? {\kf90}Quando {\kf90}vieni?
+Dialogue: 0,0:00:51.12,0:00:56.48,Karaoke,,0,0,0,,{\k100}{\kf82}Io {\kf30}sono {\kf46}qui, {\kf100}anche {\kf64}questa {\kf84}sera
+Dialogue: 0,0:00:55.18,0:01:00.48,Karaoke,,0,0,0,,{\k100}{\kf118}Quando {\kf102}vieni, {\kf94}quando {\kf86}vieni?
+Dialogue: 0,0:00:59.18,0:01:04.44,Karaoke,,0,0,0,,{\k100}{\kf78}La {\kf58}città {\kf2}è {\kf58}grande {\kf12}e {\kf36}io {\kf46}sono {\kf106}piccolo
+Dialogue: 0,0:01:03.14,0:01:08.52,Karaoke,,0,0,0,,{\k100}{\kf116}Quando {\kf118}vieni, {\kf86}quando {\kf88}vieni?
+Dialogue: 0,0:01:07.22,0:01:12.28,Karaoke,,0,0,0,,{\k100}{\kf90}Il {\kf30}giorno {\kf78}va, {\kf82}la {\kf46}sera {\kf50}viene
+Dialogue: 0,0:01:26.32,0:01:29.50,Karaoke,,0,0,0,,{\k100}{\kf78}Ho {\kf22}il {\kf12}tuo {\kf76}numero
+Dialogue: 0,0:01:28.52,0:01:33.52,Karaoke,,0,0,0,,{\k100}{\kf166}Ma {\kf28}non {\kf84}parlo. {\kf18}Non {\kf24}è {\kf50}facile
+Dialogue: 0,0:01:34.36,0:01:38.32,Karaoke,,0,0,0,,{\k100}{\kf78}Tu {\kf42}sei {\kf34}lì, {\kf36}io {\kf30}sono {\kf46}qui
+Dialogue: 0,0:01:37.24,0:01:41.58,Karaoke,,0,0,0,,{\k100}{\kf40}Anche {\kf38}lui {\kf120}capisce, {\kf30}non {\kf24}è {\kf52}facile
+Dialogue: 0,0:01:42.92,0:01:47.80,Karaoke,,0,0,0,,{\k100}{\kf78}Quando {\kf104}vieni, {\kf88}quando {\kf88}vieni?
+Dialogue: 0,0:01:46.72,0:01:51.74,Karaoke,,0,0,0,,{\k100}{\kf54}La {\kf58}città {\kf2}è {\kf52}grande {\kf20}e {\kf36}io {\kf46}sono {\kf104}piccolo
+Dialogue: 0,0:01:50.44,0:01:55.88,Karaoke,,0,0,0,,{\k100}{\kf128}Quando {\kf100}vieni, {\kf94}quando {\kf92}vieni?
+Dialogue: 0,0:01:54.58,0:01:59.78,Karaoke,,0,0,0,,{\k100}{\kf60}Il {\kf52}giorno {\kf42}va, {\kf98}la {\kf56}sera {\kf82}viene
+Dialogue: 0,0:01:58.48,0:02:03.00,Karaoke,,0,0,0,,{\k100}{\kf84}Uno, {\kf48}due, {\kf44}tre, {\kf70}quattro, {\kf76}cinque
+Dialogue: 0,0:02:01.70,0:02:06.62,Karaoke,,0,0,0,,{\k100}{\kf82}Quanti {\kf124}giorni? {\kf22}Non {\kf134}capisco
+Dialogue: 0,0:02:05.32,0:02:10.68,Karaoke,,0,0,0,,{\k100}{\kf124}Vieni. {\kf60}Per {\kf118}favore, {\kf104}vieni
+Dialogue: 0,0:02:16.88,0:02:20.98,Karaoke,,0,0,0,,{\k100}{\kf140}Quando {\kf140}vieni?
+Dialogue: 0,0:02:21.60,0:02:25.02,Karaoke,,0,0,0,,{\k100}{\kf140}Quando {\kf72}vieni?

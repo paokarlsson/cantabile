@@ -1,0 +1,263 @@
+1
+00:00:06,520 --> 00:00:10,000
+Sofia lo dice prima di tutti
+
+2
+00:00:10,000 --> 00:00:13,400
+Lo dice mentre mangiamo qualcosa
+
+3
+00:00:13,400 --> 00:00:17,000
+Dice "mi manca casa mia"
+
+4
+00:00:17,000 --> 00:00:20,640
+E nessuno ride
+
+5
+00:00:20,640 --> 00:00:24,180
+Nessuno dice "ma siamo in Italia"
+
+6
+00:00:24,180 --> 00:00:28,280
+Nessuno dice "goditi il viaggio"
+
+7
+00:00:28,280 --> 00:00:31,700
+Marco annuisce, Giulia annuisce
+
+8
+00:00:31,700 --> 00:00:35,220
+Luca guarda il tavolo e annuisce
+
+9
+00:00:35,220 --> 00:00:37,340
+Ci vuole coraggio
+
+10
+00:00:37,340 --> 00:00:41,020
+A dire una cosa così semplice
+
+11
+00:00:41,020 --> 00:00:44,420
+Ci vuole più coraggio
+
+12
+00:00:44,420 --> 00:00:47,260
+Che per partire
+
+13
+00:00:48,620 --> 00:00:50,740
+Quanto manca
+
+14
+00:00:50,740 --> 00:00:53,900
+Non alla Sicilia che non vedremo
+
+15
+00:00:55,560 --> 00:00:57,880
+Quanto manca
+
+16
+00:00:57,880 --> 00:01:01,180
+A qualcosa che già conosciamo
+
+17
+00:01:01,180 --> 00:01:04,780
+Il proprio letto
+
+18
+00:01:04,780 --> 00:01:08,160
+La propria cucina
+
+19
+00:01:09,800 --> 00:01:12,260
+Quanto manca
+
+20
+00:01:12,260 --> 00:01:16,880
+E non ci vergogniamo più
+
+21
+00:01:17,920 --> 00:01:21,000
+Dario dice "anch'io, onestamente"
+
+22
+00:01:21,000 --> 00:01:23,760
+E sembra più leggero dopo
+
+23
+00:01:23,760 --> 00:01:26,540
+Come quando metti giù qualcosa
+
+24
+00:01:26,540 --> 00:01:30,880
+Che portavi da troppo tempo
+
+25
+00:01:30,880 --> 00:01:33,100
+Io penso alla mia stanza
+
+26
+00:01:33,380 --> 00:01:35,940
+All'odore specifico di casa mia
+
+27
+00:01:35,940 --> 00:01:40,060
+Non è nostalgia di qualcosa di bello
+
+28
+00:01:40,140 --> 00:01:44,820
+È nostalgia di qualcosa di normale
+
+29
+00:01:45,560 --> 00:01:48,320
+Ci vuole coraggio
+
+30
+00:01:48,320 --> 00:01:52,100
+A dire una cosa così semplice
+
+31
+00:01:52,100 --> 00:01:55,420
+Ci vuole più coraggio
+
+32
+00:01:55,420 --> 00:01:58,100
+Che per partire
+
+33
+00:02:00,150 --> 00:02:01,640
+Quanto manca
+
+34
+00:02:01,640 --> 00:02:04,820
+Non alla Sicilia che non vedremo
+
+35
+00:02:05,040 --> 00:02:08,720
+Quanto manca
+
+36
+00:02:08,720 --> 00:02:12,180
+A qualcosa che già conosciamo
+
+37
+00:02:12,180 --> 00:02:15,560
+Il proprio letto
+
+38
+00:02:15,560 --> 00:02:18,980
+La propria cucina
+
+39
+00:02:18,980 --> 00:02:23,040
+Quanto manca
+
+40
+00:02:23,040 --> 00:02:27,620
+E non ci vergogniamo più
+
+41
+00:02:27,620 --> 00:02:30,240
+Non è che il viaggio è finito
+
+42
+00:02:30,240 --> 00:02:33,880
+È che siamo pronti che finisca
+
+43
+00:02:33,880 --> 00:02:36,500
+Non è la stessa cosa
+
+44
+00:02:36,500 --> 00:02:40,160
+Ma è importante saperlo
+
+45
+00:02:40,160 --> 00:02:44,660
+Siamo partiti per non pensare
+
+46
+00:02:44,660 --> 00:02:47,700
+O forse per pensare meglio
+
+47
+00:02:47,700 --> 00:02:51,960
+Adesso abbiamo pensato abbastanza
+
+48
+00:02:51,960 --> 00:02:55,420
+E vogliamo tornare a casa
+
+49
+00:02:55,420 --> 00:02:58,020
+Quanto manca
+
+50
+00:02:58,020 --> 00:03:01,220
+Non alla Sicilia che non vedremo
+
+51
+00:03:02,820 --> 00:03:05,060
+Quanto manca
+
+52
+00:03:05,060 --> 00:03:08,120
+A qualcosa che già conosciamo
+
+53
+00:03:08,120 --> 00:03:11,880
+Il proprio letto
+
+54
+00:03:11,880 --> 00:03:15,280
+La propria cucina
+
+55
+00:03:15,280 --> 00:03:19,400
+Quanto manca
+
+56
+00:03:19,400 --> 00:03:23,860
+E non ci vergogniamo più
+
+57
+00:03:23,860 --> 00:03:27,980
+Marco non dice niente ancora
+
+58
+00:03:27,980 --> 00:03:32,040
+Ma lo vedo che è d'accordo
+
+59
+00:03:32,040 --> 00:03:35,420
+Forse per lui è più difficile
+
+60
+00:03:35,420 --> 00:03:38,560
+È stato lui a portarci qui
+
+61
+00:03:38,560 --> 00:03:41,160
+Domani decidiamo
+
+62
+00:03:41,680 --> 00:03:44,920
+Domani si parla della strada
+
+63
+00:03:44,920 --> 00:03:47,660
+Ma stasera basta sapere
+
+64
+00:03:47,660 --> 00:03:51,820
+Che vogliamo tutti la stessa cosa
+
+65
+00:03:51,820 --> 00:03:54,140
+Quanto manca...
+
+66
+00:03:59,000 --> 00:04:01,300
+Quanto manca...

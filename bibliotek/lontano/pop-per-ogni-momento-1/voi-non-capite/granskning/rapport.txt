@@ -1,0 +1,4 @@
+Voi non capite: 134/137 ord hörda av Whisper (97 %).
+
+Whisper hörde sång som inte finns i texten (saknas en refräng?):
+  [01:48.16] Oh, oh, oh, oh, oh

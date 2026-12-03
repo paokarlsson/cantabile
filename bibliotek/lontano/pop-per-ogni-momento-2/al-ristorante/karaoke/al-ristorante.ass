@@ -1,0 +1,44 @@
+[Script Info]
+Title: Al ristorante
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.16,0:00:13.08,Karaoke,,0,0,0,,{\k100}{\kf112}Il {\kf106}ristorante {\kf6}è {\kf38}grande
+Dialogue: 0,0:00:11.78,0:00:19.74,Karaoke,,0,0,0,,{\k100}{\kf236}Io {\kf68}sono {\kf40}qui. {\kf138}La {\kf54}camera {\kf70}è {\kf60}bella
+Dialogue: 0,0:00:18.44,0:00:24.46,Karaoke,,0,0,0,,{\k100}{\kf244}Ma {\kf40}quale {\kf90}camera? {\kf58}Quale {\kf40}persona?
+Dialogue: 0,0:00:24.76,0:00:27.92,Karaoke,,0,0,0,,{\k100}{\kf112}Tu {\kf22}non {\kf26}sei {\kf26}qui
+Dialogue: 0,0:00:29.30,0:00:33.46,Karaoke,,0,0,0,,{\k100}{\kf128}Scusi, {\kf64}vorrei {\kf30}la {\kf64}pasta
+Dialogue: 0,0:00:32.44,0:00:38.74,Karaoke,,0,0,0,,{\k100}{\kf250}Vorrei {\kf18}il {\kf64}sale. {\kf84}Vorrei {\kf84}acqua
+Dialogue: 0,0:00:39.18,0:00:43.66,Karaoke,,0,0,0,,{\k100}{\kf128}Ma {\kf28}non {\kf90}vorrei {\kf72}solo
+Dialogue: 0,0:00:42.78,0:00:47.98,Karaoke,,0,0,0,,{\k100}{\kf368}Vorrei {\kf22}te
+Dialogue: 0,0:00:48.88,0:00:53.06,Karaoke,,0,0,0,,{\k100}{\kf130}Mio {\kf32}padre {\kf18}è {\kf4}un {\kf50}uomo {\kf54}grande
+Dialogue: 0,0:00:53.50,0:00:58.32,Karaoke,,0,0,0,,{\k100}{\kf130}Mio {\kf34}padre {\kf30}non {\kf82}parla {\kf76}molto
+Dialogue: 0,0:00:58.44,0:01:02.44,Karaoke,,0,0,0,,{\k100}{\kf130}Ma {\kf26}lui {\kf114}capisce
+Dialogue: 0,0:01:01.14,0:01:07.66,Karaoke,,0,0,0,,{\k100}{\kf142}Al {\kf168}ristorante, {\kf84}al {\kf128}ristorante
+Dialogue: 0,0:01:08.54,0:01:12.82,Karaoke,,0,0,0,,{\k100}{\kf130}Quale {\kf24}giorno {\kf44}è {\kf100}questo?
+Dialogue: 0,0:01:11.52,0:01:17.78,Karaoke,,0,0,0,,{\k100}{\kf88}Al {\kf184}ristorante, {\kf84}al {\kf140}ristorante
+Dialogue: 0,0:01:16.48,0:01:23.60,Karaoke,,0,0,0,,{\k100}{\kf136}Io {\kf94}prendo {\kf14}la {\kf86}pasta, {\kf62}ma {\kf38}non {\kf38}è {\kf114}bello
+Dialogue: 0,0:01:24.10,0:01:33.46,Karaoke,,0,0,0,,{\k100}{\kf140}Da {\kf50}solo, {\kf230}non {\kf286}è {\kf100}bello
+Dialogue: 0,0:01:41.52,0:01:45.66,Karaoke,,0,0,0,,{\k100}{\kf82}Scusi, {\kf28}il {\kf64}conto, {\kf28}per {\kf82}favore
+Dialogue: 0,0:01:44.80,0:01:48.40,Karaoke,,0,0,0,,{\k100}{\kf34}L'uomo {\kf8}al {\kf34}bar {\kf52}non {\kf102}capisce
+Dialogue: 0,0:01:49.22,0:01:53.62,Karaoke,,0,0,0,,{\k100}{\kf96}Io {\kf24}non {\kf68}parlo {\kf34}bene. {\kf88}Scusi
+Dialogue: 0,0:01:52.38,0:01:58.40,Karaoke,,0,0,0,,{\k100}{\kf360}Grazie. {\kf22}Mi {\kf90}dispiace
+Dialogue: 0,0:02:01.88,0:02:07.42,Karaoke,,0,0,0,,{\k100}{\kf96}Al {\kf110}ristorante, {\kf82}al {\kf136}ristorante
+Dialogue: 0,0:02:06.34,0:02:12.34,Karaoke,,0,0,0,,{\k100}{\kf300}Quale {\kf30}giorno {\kf48}è {\kf92}questo?
+Dialogue: 0,0:02:11.52,0:02:17.24,Karaoke,,0,0,0,,{\k100}{\kf64}Al {\kf166}ristorante, {\kf76}al {\kf136}ristorante
+Dialogue: 0,0:02:15.94,0:02:23.04,Karaoke,,0,0,0,,{\k100}{\kf134}Io {\kf96}prendo {\kf14}la {\kf86}pasta, {\kf62}ma {\kf36}non {\kf40}è {\kf112}bello
+Dialogue: 0,0:02:23.46,0:02:32.80,Karaoke,,0,0,0,,{\k100}{\kf140}Da {\kf50}solo, {\kf188}non {\kf322}è {\kf104}bello
+Dialogue: 0,0:02:50.24,0:02:54.02,Karaoke,,0,0,0,,{\k100}{\kf124}Padre, {\kf70}dove {\kf54}sei?
+Dialogue: 0,0:02:53.08,0:02:58.90,Karaoke,,0,0,0,,{\k100}{\kf48}Il {\kf36}sale {\kf10}è {\kf54}poco. {\kf80}La {\kf90}pasta {\kf34}è {\kf100}fredda
+Dialogue: 0,0:02:57.60,0:03:01.76,Karaoke,,0,0,0,,{\k100}{\kf104}Questo {\kf116}ristorante {\kf22}è {\kf44}grande
+Dialogue: 0,0:03:03.16,0:03:07.04,Karaoke,,0,0,0,,{\k100}{\kf124}Io {\kf36}sono {\kf98}piccolo
+Dialogue: 0,0:03:13.68,0:03:16.38,Karaoke,,0,0,0,,{\k100}{\kf140}Scusi
+Dialogue: 0,0:03:18.84,0:03:21.54,Karaoke,,0,0,0,,{\k100}{\kf140}Scusi

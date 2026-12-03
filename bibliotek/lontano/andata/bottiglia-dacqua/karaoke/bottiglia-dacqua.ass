@@ -1,0 +1,74 @@
+[Script Info]
+Title: Bottiglia d'acqua
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.76,0:00:15.62,Karaoke,,0,0,0,,{\k100}{\kf102}Sono {\kf76}tornato {\kf32}prima {\kf88}degli {\kf58}altri
+Dialogue: 0,0:00:14.32,0:00:19.26,Karaoke,,0,0,0,,{\k100}{\kf92}Tu {\kf30}eri {\kf22}già {\kf26}lì {\kf104}vicino {\kf16}alla {\kf74}macchina
+Dialogue: 0,0:00:17.96,0:00:21.56,Karaoke,,0,0,0,,{\k100}{\kf108}Non {\kf22}ho {\kf28}detto {\kf72}niente
+Dialogue: 0,0:00:20.26,0:00:25.06,Karaoke,,0,0,0,,{\k100}{\kf204}Tu {\kf28}non {\kf28}hai {\kf22}detto {\kf68}niente
+Dialogue: 0,0:00:23.76,0:00:29.60,Karaoke,,0,0,0,,{\k100}{\kf222}Mi {\kf16}hai {\kf56}passato {\kf26}una {\kf88}bottiglia {\kf46}d'acqua
+Dialogue: 0,0:00:28.90,0:00:31.56,Karaoke,,0,0,0,,{\k100}{\kf10}L'ho {\kf46}presa, {\kf2}ho {\kf78}bevuto
+Dialogue: 0,0:00:30.36,0:00:36.16,Karaoke,,0,0,0,,{\k100}{\kf118}Ci {\kf38}siamo {\kf92}seduti {\kf34}sul {\kf168}marciapiede
+Dialogue: 0,0:00:34.86,0:00:39.16,Karaoke,,0,0,0,,{\k100}{\kf48}E {\kf52}il {\kf68}silenzio {\kf18}era {\kf72}diverso {\kf14}da {\kf28}prima
+Dialogue: 0,0:00:40.06,0:00:44.90,Karaoke,,0,0,0,,{\k100}{\kf122}Non {\kf42}era {\kf98}necessario {\kf92}parlare
+Dialogue: 0,0:00:43.72,0:00:48.28,Karaoke,,0,0,0,,{\k100}{\kf118}Non {\kf30}era {\kf96}necessario {\kf82}spiegare
+Dialogue: 0,0:00:46.98,0:00:50.26,Karaoke,,0,0,0,,{\k100}{\kf136}Eri {\kf62}lì
+Dialogue: 0,0:00:48.96,0:00:53.60,Karaoke,,0,0,0,,{\k100}{\kf298}Ero {\kf36}lì
+Dialogue: 0,0:00:53.62,0:00:57.52,Karaoke,,0,0,0,,{\k100}{\kf104}Ti {\kf22}ho {\kf134}cercato
+Dialogue: 0,0:00:56.36,0:01:01.86,Karaoke,,0,0,0,,{\k100}{\kf126}Non {\kf18}per {\kf18}le {\kf56}strade, {\kf22}non {\kf74}sul {\kf106}telefono
+Dialogue: 0,0:01:00.56,0:01:04.74,Karaoke,,0,0,0,,{\k100}{\kf108}Ti {\kf26}ho {\kf154}cercato
+Dialogue: 0,0:01:03.48,0:01:09.36,Karaoke,,0,0,0,,{\k100}{\kf136}In {\kf24}quel {\kf30}modo {\kf38}che {\kf86}non {\kf36}si {\kf108}spiega
+Dialogue: 0,0:01:08.06,0:01:11.50,Karaoke,,0,0,0,,{\k100}{\kf28}E {\kf52}sei {\kf134}tornato
+Dialogue: 0,0:01:10.52,0:01:15.22,Karaoke,,0,0,0,,{\k100}{\kf108}O {\kf52}forse {\kf26}sono {\kf108}tornato {\kf46}io
+Dialogue: 0,0:01:15.12,0:01:19.34,Karaoke,,0,0,0,,{\k100}{\kf104}Non {\kf68}importa {\kf30}chi {\kf8}è {\kf56}arrivato {\kf26}prima
+Dialogue: 0,0:01:18.42,0:01:21.12,Karaoke,,0,0,0,,{\k100}{\kf84}Sei {\kf56}qui
+Dialogue: 0,0:01:22.90,0:01:27.78,Karaoke,,0,0,0,,{\k100}{\kf84}Gli {\kf22}altri {\kf28}sono {\kf104}arrivati {\kf34}uno {\kf26}alla {\kf60}volta
+Dialogue: 0,0:01:26.48,0:01:31.60,Karaoke,,0,0,0,,{\k100}{\kf110}Giulia {\kf12}per {\kf48}prima, {\kf42}poi {\kf66}Dario, {\kf26}poi {\kf78}Sofia
+Dialogue: 0,0:01:31.46,0:01:34.88,Karaoke,,0,0,0,,{\k100}{\kf84}Nessuno {\kf8}ha {\kf30}fatto {\kf90}domande
+Dialogue: 0,0:01:33.58,0:01:38.48,Karaoke,,0,0,0,,{\k100}{\kf136}Nessuno {\kf14}ha {\kf32}detto {\kf96}com'è {\kf82}andata
+Dialogue: 0,0:01:37.18,0:01:41.40,Karaoke,,0,0,0,,{\k100}{\kf72}Marco {\kf36}è {\kf76}arrivato {\kf18}per {\kf90}ultimo
+Dialogue: 0,0:01:40.10,0:01:44.68,Karaoke,,0,0,0,,{\k100}{\kf56}Si {\kf16}è {\kf54}seduto {\kf50}con {\kf26}noi {\kf28}senza {\kf98}guardare
+Dialogue: 0,0:01:44.54,0:01:47.88,Karaoke,,0,0,0,,{\k100}{\kf84}Dopo {\kf6}un {\kf18}po' {\kf10}ha {\kf20}detto {\kf2}"ho {\kf64}fame"
+Dialogue: 0,0:01:46.58,0:01:52.06,Karaoke,,0,0,0,,{\k100}{\kf104}E {\kf46}tutti {\kf34}abbiamo {\kf82}riso, {\kf56}non {\kf26}so {\kf70}perché
+Dialogue: 0,0:01:50.76,0:01:55.26,Karaoke,,0,0,0,,{\k100}{\kf98}Non {\kf40}era {\kf98}necessario {\kf84}parlare
+Dialogue: 0,0:01:53.96,0:01:58.58,Karaoke,,0,0,0,,{\k100}{\kf132}Non {\kf42}era {\kf94}necessario {\kf64}spiegare
+Dialogue: 0,0:01:57.28,0:02:00.24,Karaoke,,0,0,0,,{\k100}{\kf126}Eravate {\kf40}lì
+Dialogue: 0,0:02:00.76,0:02:03.88,Karaoke,,0,0,0,,{\k100}{\kf140}Ero {\kf42}lì
+Dialogue: 0,0:02:03.86,0:02:07.88,Karaoke,,0,0,0,,{\k100}{\kf132}Ti {\kf22}ho {\kf118}cercato
+Dialogue: 0,0:02:06.58,0:02:12.38,Karaoke,,0,0,0,,{\k100}{\kf150}Non {\kf24}per {\kf20}le {\kf52}strade, {\kf20}non {\kf76}sul {\kf108}telefono
+Dialogue: 0,0:02:11.08,0:02:15.00,Karaoke,,0,0,0,,{\k100}{\kf116}Ti {\kf22}ho {\kf124}cercato
+Dialogue: 0,0:02:13.70,0:02:19.98,Karaoke,,0,0,0,,{\k100}{\kf176}In {\kf18}quel {\kf34}modo {\kf32}che {\kf88}non {\kf36}si {\kf114}spiega
+Dialogue: 0,0:02:18.68,0:02:22.14,Karaoke,,0,0,0,,{\k100}{\kf40}E {\kf40}sei {\kf136}tornato
+Dialogue: 0,0:02:21.04,0:02:25.74,Karaoke,,0,0,0,,{\k100}{\kf120}O {\kf48}forse {\kf28}sono {\kf102}tornato {\kf42}io
+Dialogue: 0,0:02:24.44,0:02:29.96,Karaoke,,0,0,0,,{\k100}{\kf172}Non {\kf126}importa {\kf36}chi {\kf8}è {\kf52}arrivato {\kf28}prima
+Dialogue: 0,0:02:29.04,0:02:31.78,Karaoke,,0,0,0,,{\k100}{\kf92}Sei {\kf52}qui
+Dialogue: 0,0:02:33.24,0:02:37.94,Karaoke,,0,0,0,,{\k100}{\kf88}Non {\kf36}tutto {\kf32}si {\kf74}ripara {\kf22}con {\kf36}le {\kf52}parole
+Dialogue: 0,0:02:36.64,0:02:41.22,Karaoke,,0,0,0,,{\k100}{\kf102}Alcune {\kf38}cose {\kf28}si {\kf94}riparano {\kf66}così
+Dialogue: 0,0:02:39.92,0:02:44.76,Karaoke,,0,0,0,,{\k100}{\kf170}Seduti {\kf30}su {\kf18}un {\kf136}marciapiede
+Dialogue: 0,0:02:43.46,0:02:48.02,Karaoke,,0,0,0,,{\k100}{\kf62}Con {\kf44}una {\kf112}bottiglia {\kf48}d'acqua {\kf22}in {\kf38}mano
+Dialogue: 0,0:02:46.72,0:02:50.58,Karaoke,,0,0,0,,{\k100}{\kf108}Non {\kf28}so {\kf12}se {\kf14}è {\kf52}uguale {\kf2}a {\kf40}prima
+Dialogue: 0,0:02:49.58,0:02:55.36,Karaoke,,0,0,0,,{\k100}{\kf176}Non {\kf22}so {\kf24}se {\kf26}può {\kf104}essere {\kf96}uguale
+Dialogue: 0,0:02:54.06,0:02:56.52,Karaoke,,0,0,0,,{\k100}{\kf46}Ma {\kf30}sei {\kf40}qui
+Dialogue: 0,0:02:55.22,0:03:00.28,Karaoke,,0,0,0,,{\k100}{\kf222}E {\kf68}io {\kf44}sono {\kf42}qui
+Dialogue: 0,0:02:58.98,0:03:03.86,Karaoke,,0,0,0,,{\k100}{\kf232}E {\kf58}per {\kf68}adesso
+Dialogue: 0,0:03:02.56,0:03:07.66,Karaoke,,0,0,0,,{\k100}{\kf380}Basta
+Dialogue: 0,0:03:07.94,0:03:11.90,Karaoke,,0,0,0,,{\k100}{\kf92}Ti {\kf26}ho {\kf148}cercato
+Dialogue: 0,0:03:10.60,0:03:16.20,Karaoke,,0,0,0,,{\k100}{\kf126}Non {\kf20}per {\kf20}le {\kf54}strade, {\kf20}non {\kf68}sul {\kf122}telefono
+Dialogue: 0,0:03:14.90,0:03:18.84,Karaoke,,0,0,0,,{\k100}{\kf104}Ti {\kf26}ho {\kf134}cercato
+Dialogue: 0,0:03:17.68,0:03:23.76,Karaoke,,0,0,0,,{\k100}{\kf146}In {\kf28}quel {\kf32}modo {\kf36}che {\kf86}non {\kf34}si {\kf116}spiega
+Dialogue: 0,0:03:22.46,0:03:25.88,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf60}sei {\kf150}tornato
+Dialogue: 0,0:03:24.92,0:03:29.54,Karaoke,,0,0,0,,{\k100}{\kf104}O {\kf50}forse {\kf28}sono {\kf104}tornato {\kf46}io
+Dialogue: 0,0:03:28.24,0:03:33.80,Karaoke,,0,0,0,,{\k100}{\kf194}Non {\kf102}importa {\kf32}chi {\kf10}è {\kf56}arrivato {\kf32}prima
+Dialogue: 0,0:03:32.82,0:03:35.56,Karaoke,,0,0,0,,{\k100}{\kf88}Sei {\kf56}qui
+Dialogue: 0,0:03:35.54,0:03:39.10,Karaoke,,0,0,0,,{\k100}{\kf118}Sei {\kf108}qui
+Dialogue: 0,0:03:39.52,0:03:49.90,Karaoke,,0,0,0,,{\k100}{\kf832}Sei {\kf76}qui...
+Dialogue: 0,0:03:48.60,0:04:00.60,Karaoke,,0,0,0,,{\k100}{\kf138}Sei {\kf932}qui...

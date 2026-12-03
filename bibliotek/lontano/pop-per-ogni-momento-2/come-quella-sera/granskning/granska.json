@@ -1,0 +1,40 @@
+{
+ "luckor": [
+  {
+   "tid": "00:03.86",
+   "bedomning": "trolig",
+   "efter_rad": -1,
+   "forslag": [],
+   "motivering": "Luckan har samma tider som rad 0 (Oh-oh-oh, 0:03.9–0:06.0), så det som sjungs här finns redan i texten. Med ledtråd hördes \"Oh-oh-oh\" och utan ledtråd ett kort \"Ciao\", vilket passar en vokalisering. Lägg inte till något nytt, för då blir rad 0 dubbel."
+  },
+  {
+   "tid": "00:07.70",
+   "bedomning": "trolig",
+   "efter_rad": 1,
+   "forslag": [],
+   "motivering": "Luckan har samma tider som rad 2 (Oh-oh-oh, 0:07.7–0:12.8), och med ledtråd hördes \"Oh-oh-oh\" med säkerhet 1.0. Utan ledtråd hördes \"Ancora una volta Come un cuore\". Det är troligen rad 1 och rad 3 (\"Come quella sera\") som har spillt över i segmentet, inte ny text. Rad 2 täcker alltså luckan."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "sjungs nog",
+   "motivering": "Med ledtråd hördes \"Oh-oh-oh\" just här, och utan ledtråd hördes ett kort ljud (\"Ciao\"). Det tyder på en vokalisering som Whisper har svårt att skriva ut."
+  },
+  {
+   "rad": 2,
+   "bedomning": "sjungs nog",
+   "motivering": "Med ledtråd hördes \"Oh-oh-oh\" med säkerhet 1.0 mellan \"Ancora una volta\" och \"Come quella sera\", som båda hördes fullt ut."
+  },
+  {
+   "rad": 52,
+   "bedomning": "sjungs nog",
+   "motivering": "Outrot speglar introt (Oh-oh-oh / Come quella sera / Oh-oh-oh), och rad 51 och 53 runt omkring hördes helt. Vokaliseringar missas ofta av Whisper."
+  },
+  {
+   "rad": 54,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ligger mellan \"Come quella sera\" och \"Ancora noi\", som båda hördes helt, och följer samma mönster som introt."
+  }
+ ]
+}

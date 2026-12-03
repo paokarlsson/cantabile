@@ -1,0 +1,54 @@
+[Script Info]
+Title: Ultima pagina
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:13.04,0:00:17.92,Karaoke,,0,0,0,,{\k100}{\kf80}Leggi {\kf58}sempre {\kf44}l'ultima {\kf94}pagina {\kf82}prima
+Dialogue: 0,0:00:19.78,0:00:25.10,Karaoke,,0,0,0,,{\k100}{\kf80}Come {\kf32}se {\kf18}il {\kf40}finale {\kf36}ti {\kf38}desse {\kf158}coraggio
+Dialogue: 0,0:00:26.58,0:00:30.74,Karaoke,,0,0,0,,{\k100}{\kf106}Bevi {\kf10}il {\kf22}tè {\kf14}con {\kf48}troppo {\kf86}miele
+Dialogue: 0,0:00:29.44,0:00:35.82,Karaoke,,0,0,0,,{\k100}{\kf74}E {\kf100}dici {\kf22}che {\kf16}è {\kf110}perfetto, {\kf138}ogni {\kf48}volta
+Dialogue: 0,0:00:34.52,0:00:43.00,Karaoke,,0,0,0,,{\k100}{\kf318}Parli {\kf12}nel {\kf48}sonno {\kf14}in {\kf20}una {\kf58}lingua {\kf18}che {\kf44}non {\kf186}capisco
+Dialogue: 0,0:00:43.60,0:00:49.58,Karaoke,,0,0,0,,{\k100}{\kf106}Resto {\kf60}sveglio {\kf104}e {\kf94}ascolto {\kf60}lo {\kf44}stesso
+Dialogue: 0,0:00:50.78,0:00:56.94,Karaoke,,0,0,0,,{\k100}{\kf96}Hai {\kf16}un {\kf42}segno {\kf20}sul {\kf92}ginocchio {\kf220}sinistro
+Dialogue: 0,0:00:55.64,0:01:03.42,Karaoke,,0,0,0,,{\k100}{\kf230}Di {\kf32}quando {\kf40}sei {\kf148}caduta {\kf20}a {\kf68}nove {\kf110}anni
+Dialogue: 0,0:01:04.38,0:01:09.36,Karaoke,,0,0,0,,{\k100}{\kf96}E {\kf22}me {\kf28}lo {\kf50}mostri {\kf32}come {\kf30}fosse {\kf32}un {\kf78}trofeo
+Dialogue: 0,0:01:08.06,0:01:17.30,Karaoke,,0,0,0,,{\k100}{\kf80}E {\kf26}io {\kf208}penso, {\kf96}non {\kf26}ho {\kf30}mai {\kf116}guardato {\kf92}nessuno {\kf120}così
+Dialogue: 0,0:01:18.28,0:01:21.76,Karaoke,,0,0,0,,{\k100}{\kf88}Le {\kf54}tue {\kf76}mani
+Dialogue: 0,0:01:20.46,0:01:26.02,Karaoke,,0,0,0,,{\k100}{\kf166}Intorno {\kf4}a {\kf20}una {\kf70}tazza {\kf18}la {\kf148}mattina
+Dialogue: 0,0:01:24.72,0:01:28.74,Karaoke,,0,0,0,,{\k100}{\kf144}Le {\kf52}tue {\kf76}mani
+Dialogue: 0,0:01:27.44,0:01:33.74,Karaoke,,0,0,0,,{\k100}{\kf122}Che {\kf64}cercano {\kf22}le {\kf34}mie {\kf52}senza {\kf206}pensare
+Dialogue: 0,0:01:32.44,0:01:38.28,Karaoke,,0,0,0,,{\k100}{\kf98}Non {\kf28}ho {\kf24}mai {\kf36}visto {\kf94}qualcuno {\kf42}così {\kf46}da {\kf86}vicino
+Dialogue: 0,0:01:36.98,0:01:40.90,Karaoke,,0,0,0,,{\k100}{\kf118}E {\kf40}adesso {\kf28}ho {\kf76}paura
+Dialogue: 0,0:01:39.60,0:01:46.06,Karaoke,,0,0,0,,{\k100}{\kf134}Che {\kf26}tutto {\kf70}questo {\kf88}un {\kf2}giorno {\kf102}possa {\kf94}finire
+Dialogue: 0,0:01:46.72,0:01:53.02,Karaoke,,0,0,0,,{\k100}{\kf124}Chiudi {\kf22}gli {\kf30}occhi {\kf30}quando {\kf60}ascolti {\kf18}una {\kf90}canzone {\kf126}bella
+Dialogue: 0,0:01:51.72,0:01:59.94,Karaoke,,0,0,0,,{\k100}{\kf240}Ti {\kf66}fermi {\kf4}in {\kf62}mezzo {\kf22}alla {\kf100}strada {\kf126}per {\kf28}un {\kf44}gatto
+Dialogue: 0,0:02:01.40,0:02:06.98,Karaoke,,0,0,0,,{\k100}{\kf124}Dimentichi {\kf32}le {\kf46}chiavi {\kf16}ogni {\kf210}lunedì
+Dialogue: 0,0:02:06.20,0:02:14.20,Karaoke,,0,0,0,,{\k100}{\kf150}E {\kf66}ridi {\kf16}di {\kf20}te {\kf92}stessa, {\kf166}e {\kf30}io {\kf44}rido {\kf20}con {\kf66}te
+Dialogue: 0,0:02:12.90,0:02:17.98,Karaoke,,0,0,0,,{\k100}{\kf178}E {\kf38}non {\kf24}so {\kf32}quando {\kf16}è {\kf90}successo
+Dialogue: 0,0:02:16.68,0:02:22.94,Karaoke,,0,0,0,,{\k100}{\kf32}Che {\kf14}i {\kf22}tuoi {\kf98}dettagli {\kf66}sono {\kf172}diventati {\kf16}il {\kf14}mio {\kf62}mondo
+Dialogue: 0,0:02:21.64,0:02:25.08,Karaoke,,0,0,0,,{\k100}{\kf88}Le {\kf48}tue {\kf78}mani
+Dialogue: 0,0:02:23.78,0:02:29.26,Karaoke,,0,0,0,,{\k100}{\kf154}Intorno {\kf12}a {\kf18}una {\kf74}tazza {\kf20}la {\kf140}mattina
+Dialogue: 0,0:02:27.96,0:02:32.12,Karaoke,,0,0,0,,{\k100}{\kf154}Le {\kf58}tue {\kf74}mani
+Dialogue: 0,0:02:30.82,0:02:37.16,Karaoke,,0,0,0,,{\k100}{\kf118}Che {\kf66}cercano {\kf18}le {\kf34}mie {\kf46}senza {\kf222}pensare
+Dialogue: 0,0:02:35.86,0:02:41.64,Karaoke,,0,0,0,,{\k100}{\kf94}Non {\kf28}ho {\kf22}mai {\kf36}visto {\kf94}qualcuno {\kf42}così {\kf48}da {\kf84}vicino
+Dialogue: 0,0:02:40.34,0:02:44.30,Karaoke,,0,0,0,,{\k100}{\kf108}E {\kf56}adesso {\kf26}ho {\kf76}paura
+Dialogue: 0,0:02:43.00,0:02:49.52,Karaoke,,0,0,0,,{\k100}{\kf132}Che {\kf26}tutto {\kf70}questo {\kf38}un {\kf58}giorno {\kf86}possa {\kf112}finire
+Dialogue: 0,0:02:50.76,0:02:55.48,Karaoke,,0,0,0,,{\k100}{\kf98}Non {\kf36}sono {\kf64}bravo {\kf16}con {\kf22}le {\kf46}parole {\kf60}grandi
+Dialogue: 0,0:02:54.18,0:02:58.22,Karaoke,,0,0,0,,{\k100}{\kf68}Non {\kf42}so {\kf36}dire {\kf46}quello {\kf32}che {\kf50}sei
+Dialogue: 0,0:02:56.92,0:03:02.76,Karaoke,,0,0,0,,{\k100}{\kf140}Ma {\kf26}so {\kf24}che {\kf2}il {\kf76}lunedì {\kf60}cerco {\kf16}le {\kf28}tue {\kf82}chiavi
+Dialogue: 0,0:03:01.46,0:03:07.38,Karaoke,,0,0,0,,{\k100}{\kf12}E {\kf2}il {\kf58}martedì {\kf42}le {\kf80}nascondo {\kf32}per {\kf138}vederti {\kf98}ridere
+Dialogue: 0,0:03:06.08,0:03:10.92,Karaoke,,0,0,0,,{\k100}{\kf228}Le {\kf52}tue {\kf74}mani
+Dialogue: 0,0:03:09.62,0:03:15.14,Karaoke,,0,0,0,,{\k100}{\kf160}Intorno {\kf12}a {\kf20}una {\kf70}tazza {\kf22}la {\kf138}mattina
+Dialogue: 0,0:03:14.74,0:03:18.00,Karaoke,,0,0,0,,{\k100}{\kf66}Le {\kf58}tue {\kf72}mani
+Dialogue: 0,0:03:16.70,0:03:22.92,Karaoke,,0,0,0,,{\k100}{\kf122}Che {\kf66}trovano {\kf22}le {\kf30}mie {\kf98}senza {\kf154}cercare
+Dialogue: 0,0:03:21.62,0:03:27.58,Karaoke,,0,0,0,,{\k100}{\kf150}Ho {\kf40}visto {\kf102}qualcuno {\kf40}così {\kf48}da {\kf86}vicino
+Dialogue: 0,0:03:26.28,0:03:30.04,Karaoke,,0,0,0,,{\k100}{\kf124}E {\kf22}ho {\kf28}più {\kf72}paura
+Dialogue: 0,0:03:28.84,0:03:41.98,Karaoke,,0,0,0,,{\k100}{\kf136}Ma {\kf30}non {\kf236}cambierei {\kf642}niente, {\kf140}niente

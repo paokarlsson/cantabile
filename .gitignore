@@ -1,0 +1,14 @@
+# Ljudet: stort, och ska aldrig ut på nätet. lat.json pekar hit.
+drive/
+
+# Går att återskapa
+__pycache__/
+*.pyc
+bibliotek/**/arbete/
+loggar/
+_site/
+
+# Lokalt: säkerhetskopian och bilder som ersatts
+.sakerhetskopia/
+bibliotek/**/bilder/arkiv/
+ut/

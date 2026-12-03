@@ -1,0 +1,6 @@
+Luci sopra me: 216/227 ord hörda av Whisper (95 %).
+
+Rader där de flesta ord fick gissade tider – lyssna på dem:
+  [00:06.50] Oh-oh-oh   (0/1 ord hörda)
+  [02:57.10] Oh-oh-oh   (0/1 ord hörda)
+  [03:03.62] Oh-oh-oh   (0/1 ord hörda)

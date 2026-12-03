@@ -1,0 +1,60 @@
+[Script Info]
+Title: Quello che non ho detto a mia madre
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.76,0:00:12.04,Karaoke,,0,0,0,,{\k100}{\kf76}Ho {\kf32}detto {\kf20}a {\kf18}mia {\kf48}madre {\kf38}che {\kf52}andavo {\kf38}da {\kf22}un {\kf54}amico
+Dialogue: 0,0:00:10.74,0:00:15.04,Karaoke,,0,0,0,,{\k100}{\kf44}Ho {\kf32}detto {\kf30}che {\kf68}tornavo {\kf88}domenica {\kf38}sera
+Dialogue: 0,0:00:13.74,0:00:18.88,Karaoke,,0,0,0,,{\k100}{\kf124}Lei {\kf22}ha {\kf24}detto {\kf32}"okay" {\kf50}e {\kf24}non {\kf20}ha {\kf54}chiesto {\kf34}altro
+Dialogue: 0,0:00:17.58,0:00:23.54,Karaoke,,0,0,0,,{\k100}{\kf102}Forse {\kf16}lo {\kf74}sapeva {\kf40}già, {\kf116}forse {\kf6}è {\kf16}più {\kf52}facile {\kf44}così
+Dialogue: 0,0:00:22.24,0:00:27.00,Karaoke,,0,0,0,,{\k100}{\kf106}Ho {\kf74}ventitré {\kf42}anni {\kf8}e {\kf24}ancora {\kf92}mento
+Dialogue: 0,0:00:25.70,0:00:30.26,Karaoke,,0,0,0,,{\k100}{\kf130}Non {\kf24}per {\kf70}paura, {\kf14}è {\kf8}più {\kf80}complicato
+Dialogue: 0,0:00:28.96,0:00:33.44,Karaoke,,0,0,0,,{\k100}{\kf2}Ho {\kf52}una {\kf36}vita {\kf36}che {\kf34}lei {\kf58}non {\kf70}conosce {\kf30}bene
+Dialogue: 0,0:00:32.14,0:00:36.92,Karaoke,,0,0,0,,{\k100}{\kf160}Non {\kf16}è {\kf8}un {\kf66}segreto, {\kf18}è {\kf40}solo {\kf40}mia
+Dialogue: 0,0:00:37.22,0:00:42.02,Karaoke,,0,0,0,,{\k100}{\kf92}Non {\kf40}è {\kf14}che {\kf60}voglio {\kf88}nascondere {\kf56}tutto
+Dialogue: 0,0:00:40.72,0:00:46.54,Karaoke,,0,0,0,,{\k100}{\kf54}È {\kf20}che {\kf54}alcune {\kf36}cose {\kf36}sono {\kf128}difficili {\kf30}da {\kf94}spiegare
+Dialogue: 0,0:00:45.24,0:00:49.78,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf62}lei {\kf28}mi {\kf36}ama {\kf76}troppo {\kf46}per {\kf74}capire
+Dialogue: 0,0:00:48.48,0:00:53.66,Karaoke,,0,0,0,,{\k100}{\kf132}O {\kf60}forse {\kf16}io {\kf8}ho {\kf64}paura {\kf20}di {\kf88}provarci
+Dialogue: 0,0:00:52.36,0:00:58.00,Karaoke,,0,0,0,,{\k100}{\kf170}Quello {\kf24}che {\kf52}non {\kf44}ho {\kf42}detto {\kf32}a {\kf18}mia {\kf52}madre
+Dialogue: 0,0:00:56.70,0:01:01.74,Karaoke,,0,0,0,,{\k100}{\kf44}Non {\kf26}è {\kf46}niente {\kf20}di {\kf50}grave, {\kf42}non {\kf26}è {\kf48}niente {\kf16}di {\kf56}strano
+Dialogue: 0,0:01:00.44,0:01:05.58,Karaoke,,0,0,0,,{\k100}{\kf60}È {\kf38}solo {\kf32}che {\kf34}sono {\kf128}diventato {\kf92}qualcuno
+Dialogue: 0,0:01:04.28,0:01:08.98,Karaoke,,0,0,0,,{\k100}{\kf26}Che {\kf30}lei {\kf44}non {\kf18}ha {\kf62}visto {\kf160}diventare
+Dialogue: 0,0:01:07.68,0:01:13.06,Karaoke,,0,0,0,,{\k100}{\kf124}Quello {\kf32}che {\kf44}non {\kf30}ho {\kf56}detto {\kf36}a {\kf20}mia {\kf66}madre
+Dialogue: 0,0:01:11.76,0:01:16.80,Karaoke,,0,0,0,,{\k100}{\kf140}Forse {\kf8}un {\kf38}giorno {\kf174}glielo {\kf14}dico
+Dialogue: 0,0:01:15.50,0:01:18.60,Karaoke,,0,0,0,,{\k100}{\kf46}Forse {\kf28}quando {\kf106}torno
+Dialogue: 0,0:01:17.42,0:01:24.20,Karaoke,,0,0,0,,{\k100}{\kf192}Forse {\kf58}quando {\kf60}so {\kf86}come {\kf152}iniziare
+Dialogue: 0,0:01:25.72,0:01:30.18,Karaoke,,0,0,0,,{\k100}{\kf92}Giulia {\kf4}ha {\kf28}detto {\kf30}che {\kf72}lavora {\kf28}questo {\kf62}weekend
+Dialogue: 0,0:01:29.14,0:01:33.80,Karaoke,,0,0,0,,{\k100}{\kf34}Luca {\kf40}non {\kf20}ha {\kf76}risposto {\kf24}al {\kf78}telefono {\kf28}di {\kf36}casa
+Dialogue: 0,0:01:32.50,0:01:37.72,Karaoke,,0,0,0,,{\k100}{\kf166}Sofia {\kf14}ha {\kf62}lasciato {\kf10}un {\kf86}messaggio {\kf54}vago
+Dialogue: 0,0:01:36.42,0:01:41.36,Karaoke,,0,0,0,,{\k100}{\kf56}Siamo {\kf50}tutti {\kf96}bravi {\kf20}a {\kf80}sparire {\kf28}un {\kf34}po'
+Dialogue: 0,0:01:40.06,0:01:45.50,Karaoke,,0,0,0,,{\k100}{\kf136}Non {\kf20}è {\kf14}che {\kf32}siamo {\kf104}cattivi {\kf108}figli
+Dialogue: 0,0:01:44.26,0:01:49.04,Karaoke,,0,0,0,,{\k100}{\kf76}È {\kf42}quella {\kf50}età {\kf72}strana {\kf30}in {\kf78}mezzo
+Dialogue: 0,0:01:47.74,0:01:52.76,Karaoke,,0,0,0,,{\k100}{\kf102}Troppo {\kf32}grandi {\kf58}per {\kf68}chiedere {\kf112}permesso
+Dialogue: 0,0:01:51.50,0:01:56.54,Karaoke,,0,0,0,,{\k100}{\kf46}Troppo {\kf82}piccoli {\kf52}per {\kf26}non {\kf82}sentirsi {\kf18}in {\kf68}colpa
+Dialogue: 0,0:01:55.24,0:01:59.84,Karaoke,,0,0,0,,{\k100}{\kf88}Non {\kf26}è {\kf24}che {\kf52}voglio {\kf90}nascondere {\kf50}tutto
+Dialogue: 0,0:01:58.92,0:02:04.46,Karaoke,,0,0,0,,{\k100}{\kf22}È {\kf16}che {\kf50}alcune {\kf40}cose {\kf34}sono {\kf128}difficili {\kf32}da {\kf102}spiegare
+Dialogue: 0,0:02:03.16,0:02:07.66,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf58}lei {\kf24}mi {\kf36}ama {\kf78}troppo {\kf42}per {\kf80}capire
+Dialogue: 0,0:02:06.40,0:02:11.58,Karaoke,,0,0,0,,{\k100}{\kf130}O {\kf54}forse {\kf16}io {\kf8}ho {\kf64}paura {\kf20}di {\kf96}provarci
+Dialogue: 0,0:02:10.28,0:02:15.80,Karaoke,,0,0,0,,{\k100}{\kf150}Quello {\kf26}che {\kf42}non {\kf36}ho {\kf58}detto {\kf34}a {\kf16}mia {\kf60}madre
+Dialogue: 0,0:02:14.50,0:02:19.50,Karaoke,,0,0,0,,{\k100}{\kf34}Non {\kf26}è {\kf48}niente {\kf16}di {\kf50}grave, {\kf44}non {\kf26}è {\kf48}niente {\kf14}di {\kf64}strano
+Dialogue: 0,0:02:18.20,0:02:23.26,Karaoke,,0,0,0,,{\k100}{\kf52}È {\kf38}solo {\kf30}che {\kf36}sono {\kf126}diventato {\kf94}qualcuno
+Dialogue: 0,0:02:21.96,0:02:26.64,Karaoke,,0,0,0,,{\k100}{\kf22}Che {\kf32}lei {\kf40}non {\kf22}ha {\kf58}visto {\kf164}diventare
+Dialogue: 0,0:02:25.34,0:02:30.52,Karaoke,,0,0,0,,{\k100}{\kf128}Quello {\kf12}che {\kf52}non {\kf34}ho {\kf60}detto {\kf32}a {\kf16}mia {\kf54}madre
+Dialogue: 0,0:02:29.22,0:02:34.28,Karaoke,,0,0,0,,{\k100}{\kf154}Forse {\kf6}un {\kf42}giorno {\kf94}glielo {\kf80}dico
+Dialogue: 0,0:02:32.98,0:02:36.22,Karaoke,,0,0,0,,{\k100}{\kf58}Forse {\kf24}quando {\kf112}torno
+Dialogue: 0,0:02:34.92,0:02:41.78,Karaoke,,0,0,0,,{\k100}{\kf200}Forse {\kf62}quando {\kf60}so {\kf84}come {\kf150}iniziare
+Dialogue: 0,0:02:40.48,0:02:45.18,Karaoke,,0,0,0,,{\k100}{\kf36}Il {\kf70}telefono {\kf80}suona {\kf14}alle {\kf50}nove {\kf46}di {\kf44}sera
+Dialogue: 0,0:02:43.88,0:02:48.70,Karaoke,,0,0,0,,{\k100}{\kf122}Vedo {\kf6}il {\kf16}suo {\kf60}nome {\kf8}e {\kf78}aspetto {\kf22}un {\kf40}secondo
+Dialogue: 0,0:02:47.40,0:02:52.40,Karaoke,,0,0,0,,{\k100}{\kf78}Poi {\kf56}rispondo {\kf14}e {\kf32}dico {\kf24}che {\kf30}va {\kf50}tutto {\kf86}bene
+Dialogue: 0,0:02:51.10,0:02:56.26,Karaoke,,0,0,0,,{\k100}{\kf44}E {\kf12}va {\kf44}tutto {\kf94}bene, {\kf14}è {\kf40}solo {\kf138}diverso
+Dialogue: 0,0:02:56.64,0:03:01.74,Karaoke,,0,0,0,,{\k100}{\kf140}Quello {\kf16}che {\kf50}non {\kf94}ho {\kf80}detto...
+Dialogue: 0,0:03:00.44,0:03:05.82,Karaoke,,0,0,0,,{\k100}{\kf132}Forse {\kf18}non {\kf84}serve {\kf174}dirlo...
+Dialogue: 0,0:03:06.92,0:03:10.56,Karaoke,,0,0,0,,{\k100}{\kf140}O {\kf68}forse {\kf26}sì...

@@ -1,0 +1,16 @@
+{
+ "luckor": [
+  {
+   "tid": "03:41.70",
+   "bedomning": "säker",
+   "efter_rad": 59,
+   "forslag": [
+    "Sei qui",
+    "Sei qui",
+    "Sei qui"
+   ],
+   "motivering": "Utan ledtråd hördes \"Sei qui\" tre gånger med hög säkerhet, och med ledtråd hördes också \"qui\". Outrot upprepar raden \"Sei qui\" som redan finns i texten, så det är fler upprepningar mellan rad 59 och 60."
+  }
+ ],
+ "svaga_rader": []
+}

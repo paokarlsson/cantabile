@@ -1,0 +1,41 @@
+{
+ "luckor": [
+  {
+   "tid": "03:22.16",
+   "bedomning": "trolig",
+   "efter_rad": 69,
+   "forslag": [
+    "Oh-oh, oh-oh",
+    "Oh-oh, andiamo"
+   ],
+   "motivering": "Med ledtråd hördes bara ”oh”-utrop och utan ledtråd ”Andiamo”. Det passar mönstret efter första refrängen (rad 25–29), där ”Oh-oh, oh-oh” och ”Oh-oh, andiamo” följer på ”andiamo”. Lyssningarna bekräftar var sin halva, så ordningen är inte säker."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "oklart",
+   "motivering": "Det är ett ordlöst ”oh-oh” i introt före första versraden. Whisper missar ofta sådana utrop, men här finns inget som bekräftar att det sjungs."
+  },
+  {
+   "rad": 1,
+   "bedomning": "oklart",
+   "motivering": "Samma sak som rad 0: ett ordlöst intro-utrop som Whisper inte hörde alls."
+  },
+  {
+   "rad": 11,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ”Un anno va” passar ihop med ”Un giorno va” just före och hörs tydligt på andra ställen i låten. Raderna runt omkring hördes fullt ut."
+  },
+  {
+   "rad": 26,
+   "bedomning": "oklart",
+   "motivering": "Raden har bara fått 0,3 s mellan två rader som hördes tydligt, så den hittades troligen inte i ljudet där. Den kan ändå sjungas ihop med ett angränsande ”oh-oh”."
+  },
+  {
+   "rad": 72,
+   "bedomning": "oklart",
+   "motivering": "Raden har bara fått 0,4 s mellan ”Oh-oh, amico mio” och sista raden, och Whisper hörde ingenting där. Det kan vara ett kort utrop eller inget alls."
+  }
+ ]
+}

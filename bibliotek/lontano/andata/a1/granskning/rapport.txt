@@ -1,0 +1,7 @@
+A1: 208/213 ord hörda av Whisper (97 %).
+
+Rader där de flesta ord fick gissade tider – lyssna på dem:
+  [02:33.50] Cento, duecento, trecento   (0/3 ord hörda)
+
+Whisper hörde sång som inte finns i texten (saknas en refräng?):
+  [03:35.88] Grazie a tutti aver guardato il video!

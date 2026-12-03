@@ -1,0 +1,4 @@
+Non parlo (Remix): 102/102 ord hörda av Whisper (100 %).
+
+Whisper hörde sång som inte finns i texten (saknas en refräng?):
+  [02:53.82] Oh, oh, oh, oh, oh

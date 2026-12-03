@@ -1,0 +1,107 @@
+1
+00:00:15,560 --> 00:00:19,000
+Il bar è qui. Ma tu non sei qui
+
+2
+00:00:19,000 --> 00:00:22,700
+Due caffè? No. Solo uno
+
+3
+00:00:22,700 --> 00:00:28,020
+Il pane è buono. Ma non molto
+
+4
+00:00:28,020 --> 00:00:33,300
+Quanto costa un caffè? Tre euro
+
+5
+00:00:33,300 --> 00:00:36,760
+Quanto costa un amico? Non capisco
+
+6
+00:00:36,760 --> 00:00:42,040
+È caro. È molto caro
+
+7
+00:00:42,040 --> 00:00:48,120
+Scusa, è difficile
+
+8
+00:00:48,120 --> 00:00:51,760
+Non parlo bene. È difficile
+
+9
+00:00:56,760 --> 00:01:00,780
+Il bar è vuoto, il bar è vuoto
+
+10
+00:01:00,780 --> 00:01:03,800
+Tu non vieni. Lei non viene
+
+11
+00:01:03,800 --> 00:01:07,620
+Il bar è vuoto, il bar è vuoto
+
+12
+00:01:07,620 --> 00:01:11,900
+E io prendo un caffè, solo
+
+13
+00:01:12,040 --> 00:01:17,300
+Lui non è qui. Lei non è qui
+
+14
+00:01:17,300 --> 00:01:21,200
+La donna al bar non mi capisce
+
+15
+00:01:21,200 --> 00:01:23,840
+Vorrei un'acqua, per favore
+
+16
+00:01:25,720 --> 00:01:27,640
+Grazie. Arrivederci
+
+17
+00:01:27,640 --> 00:01:31,760
+Scusa, è difficile
+
+18
+00:01:33,140 --> 00:01:36,680
+Non parlo bene. È difficile
+
+19
+00:01:41,560 --> 00:01:45,380
+Il bar è vuoto, il bar è vuoto
+
+20
+00:01:45,380 --> 00:01:48,380
+Tu non vieni. Lei non viene
+
+21
+00:01:48,380 --> 00:01:52,180
+Il bar è vuoto, il bar è vuoto
+
+22
+00:01:52,340 --> 00:01:56,160
+E io prendo un caffè, solo
+
+23
+00:02:05,880 --> 00:02:09,180
+Il conto, per favore
+
+24
+00:02:09,180 --> 00:02:11,100
+Grazie. A presto
+
+25
+00:02:18,180 --> 00:02:23,460
+Ma chi viene? Chi viene?
+
+26
+00:02:26,040 --> 00:02:28,080
+Il bar è vuoto
+
+27
+00:02:28,080 --> 00:02:31,520
+Il bar è vuoto

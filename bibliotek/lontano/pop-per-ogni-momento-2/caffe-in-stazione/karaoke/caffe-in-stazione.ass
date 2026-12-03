@@ -1,0 +1,48 @@
+[Script Info]
+Title: Caffè in stazione
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.84,0:00:06.18,Karaoke,,0,0,0,,{\k100}{\kf140}Oh-oh, {\kf64}oh-oh
+Dialogue: 0,0:00:05.54,0:00:30.28,Karaoke,,0,0,0,,{\k100}{\kf1172}Oh-oh, {\kf1172}oh-oh
+Dialogue: 0,0:00:29.00,0:00:35.00,Karaoke,,0,0,0,,{\k100}{\kf226}La {\kf70}mattina {\kf74}prendo {\kf14}il {\kf86}treno
+Dialogue: 0,0:00:33.70,0:00:37.94,Karaoke,,0,0,0,,{\k100}{\kf142}Guardo {\kf46}fuori, {\kf34}piano {\kf72}piano
+Dialogue: 0,0:00:37.22,0:00:42.76,Karaoke,,0,0,0,,{\k100}{\kf86}La {\kf130}città {\kf32}è {\kf58}grande {\kf34}e {\kf84}fredda
+Dialogue: 0,0:00:41.56,0:00:45.68,Karaoke,,0,0,0,,{\k100}{\kf54}Io {\kf118}cammino {\kf38}senza {\kf72}te
+Dialogue: 0,0:00:46.06,0:00:51.28,Karaoke,,0,0,0,,{\k100}{\kf140}Ma {\kf26}la {\kf60}sera {\kf92}penso {\kf74}ancora
+Dialogue: 0,0:00:49.98,0:00:56.52,Karaoke,,0,0,0,,{\k100}{\kf124}Alla {\kf108}strada {\kf188}di {\kf40}casa {\kf64}mia
+Dialogue: 0,0:00:59.00,0:01:03.02,Karaoke,,0,0,0,,{\k100}{\kf56}Oh-oh, {\kf172}torno {\kf14}da {\kf30}te
+Dialogue: 0,0:01:01.72,0:01:06.58,Karaoke,,0,0,0,,{\k100}{\kf204}Oh-oh, {\kf110}voglio {\kf42}vedere
+Dialogue: 0,0:01:05.28,0:01:13.00,Karaoke,,0,0,0,,{\k100}{\kf152}Le {\kf78}luci, {\kf22}il {\kf66}mare, {\kf180}la {\kf44}mia {\kf100}città
+Dialogue: 0,0:01:12.98,0:01:17.62,Karaoke,,0,0,0,,{\k100}{\kf162}Oh-oh, {\kf82}resto {\kf36}con {\kf54}te
+Dialogue: 0,0:01:16.32,0:01:25.78,Karaoke,,0,0,0,,{\k100}{\kf122}Anche {\kf98}se {\kf242}sono {\kf354}lontano
+Dialogue: 0,0:01:27.52,0:01:32.42,Karaoke,,0,0,0,,{\k100}{\kf120}Alla {\kf92}stazione {\kf26}c'è {\kf122}silenzio
+Dialogue: 0,0:01:31.12,0:01:35.62,Karaoke,,0,0,0,,{\k100}{\kf126}Ho {\kf24}una {\kf56}borsa {\kf24}e {\kf16}un {\kf74}caffè
+Dialogue: 0,0:01:34.32,0:01:39.68,Karaoke,,0,0,0,,{\k100}{\kf156}La {\kf38}mia {\kf84}camera {\kf40}è {\kf88}piccola
+Dialogue: 0,0:01:38.60,0:01:43.20,Karaoke,,0,0,0,,{\k100}{\kf94}Ma {\kf12}il {\kf22}mio {\kf86}cuore {\kf58}pensa {\kf34}a {\kf24}te
+Dialogue: 0,0:01:43.80,0:01:48.76,Karaoke,,0,0,0,,{\k100}{\kf120}E {\kf20}la {\kf108}notte {\kf74}sento {\kf44}ancora
+Dialogue: 0,0:01:47.46,0:01:53.90,Karaoke,,0,0,0,,{\k100}{\kf112}Quella {\kf110}voce {\kf230}dentro {\kf62}me
+Dialogue: 0,0:01:55.82,0:02:00.56,Karaoke,,0,0,0,,{\k100}{\kf140}Oh-oh, {\kf140}torno {\kf18}da {\kf46}te
+Dialogue: 0,0:01:59.26,0:02:03.90,Karaoke,,0,0,0,,{\k100}{\kf168}Oh-oh, {\kf124}voglio {\kf42}vedere
+Dialogue: 0,0:02:03.10,0:02:10.24,Karaoke,,0,0,0,,{\k100}{\kf102}Le {\kf78}luci, {\kf24}il {\kf34}mare, {\kf212}la {\kf40}mia {\kf94}città
+Dialogue: 0,0:02:09.76,0:02:14.88,Karaoke,,0,0,0,,{\k100}{\kf208}Oh-oh, {\kf86}resto {\kf36}con {\kf52}te
+Dialogue: 0,0:02:14.14,0:02:22.98,Karaoke,,0,0,0,,{\k100}{\kf106}Anche {\kf114}se {\kf178}sono {\kf356}lontano
+Dialogue: 0,0:02:24.32,0:02:30.14,Karaoke,,0,0,0,,{\k100}{\kf120}Un {\kf80}giorno {\kf130}torno {\kf122}davvero
+Dialogue: 0,0:02:28.84,0:02:33.14,Karaoke,,0,0,0,,{\k100}{\kf64}Con {\kf38}il {\kf56}sole {\kf108}sopra {\kf34}noi
+Dialogue: 0,0:02:31.84,0:02:37.18,Karaoke,,0,0,0,,{\k100}{\kf124}Non {\kf70}voglio {\kf28}più {\kf182}partire
+Dialogue: 0,0:02:36.04,0:02:40.70,Karaoke,,0,0,0,,{\k100}{\kf186}No, {\kf26}non {\kf56}questa {\kf68}volta
+Dialogue: 0,0:02:39.40,0:02:46.78,Karaoke,,0,0,0,,{\k100}{\kf428}Oh-oh, {\kf120}torno {\kf16}da {\kf44}te
+Dialogue: 0,0:02:45.48,0:02:50.40,Karaoke,,0,0,0,,{\k100}{\kf34}Oh-oh, {\kf228}resto {\kf46}con {\kf54}te
+Dialogue: 0,0:02:49.10,0:02:56.72,Karaoke,,0,0,0,,{\k100}{\kf120}Le {\kf74}luci, {\kf26}il {\kf66}mare, {\kf184}la {\kf36}mia {\kf126}città
+Dialogue: 0,0:02:56.36,0:03:01.00,Karaoke,,0,0,0,,{\k100}{\kf90}Oh-oh, {\kf172}canto {\kf22}per {\kf50}te
+Dialogue: 0,0:02:59.70,0:03:09.08,Karaoke,,0,0,0,,{\k100}{\kf124}Anche {\kf90}se {\kf246}sono {\kf348}lontano
+Dialogue: 0,0:03:07.78,0:03:14.60,Karaoke,,0,0,0,,{\k100}{\kf412}Oh-oh, {\kf140}oh-oh
+Dialogue: 0,0:03:13.30,0:03:18.44,Karaoke,,0,0,0,,{\k100}{\kf140}Casa {\kf76}mia, {\kf102}casa {\kf66}mia

@@ -1,0 +1,40 @@
+[Script Info]
+Title: Buongiorno
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:16.42,0:00:20.51,Karaoke,,0,0,0,,{\k100}{\kf127}Buongiorno. {\kf51}Come {\kf25}ti {\kf76}chiami?
+Dialogue: 0,0:00:19.21,0:00:24.40,Karaoke,,0,0,0,,{\k100}{\kf26}Io, {\kf25}mi {\kf76}chiamo {\kf106}non {\kf106}è {\kf50}facile
+Dialogue: 0,0:00:23.10,0:00:27.58,Karaoke,,0,0,0,,{\k100}{\kf188}Parlo {\kf38}un {\kf32}po' {\kf60}italiano
+Dialogue: 0,0:00:26.28,0:00:31.08,Karaoke,,0,0,0,,{\k100}{\kf56}Tu {\kf60}parli {\kf82}italiano? {\kf40}Sì. {\kf32}Sì, {\kf80}parlo
+Dialogue: 0,0:00:30.98,0:00:35.98,Karaoke,,0,0,0,,{\k100}{\kf88}Di {\kf48}dove {\kf76}sei? {\kf64}Sono {\kf94}svedese
+Dialogue: 0,0:00:34.68,0:00:39.14,Karaoke,,0,0,0,,{\k100}{\kf124}Abito {\kf10}a {\kf30}Roma, {\kf34}ma {\kf36}non {\kf42}è {\kf40}casa
+Dialogue: 0,0:00:37.84,0:00:41.20,Karaoke,,0,0,0,,{\k100}{\kf44}E {\kf48}tu, {\kf28}di {\kf38}dove {\kf48}sei?
+Dialogue: 0,0:00:41.28,0:00:45.32,Karaoke,,0,0,0,,{\k100}{\kf18}Non {\kf92}capisco, {\kf60}ma {\kf14}ti {\kf90}capisco
+Dialogue: 0,0:00:44.02,0:00:48.50,Karaoke,,0,0,0,,{\k100}{\kf44}Come {\kf22}ti {\kf66}chiami? {\kf88}Come {\kf30}ti {\kf68}chiami?
+Dialogue: 0,0:00:48.70,0:00:53.36,Karaoke,,0,0,0,,{\k100}{\kf88}Io {\kf54}ti {\kf74}parlo, {\kf16}ma {\kf46}tu {\kf58}vai
+Dialogue: 0,0:00:52.06,0:00:55.58,Karaoke,,0,0,0,,{\k100}{\kf18}Come {\kf9}ti {\kf27}chiami, {\kf64}come {\kf40}ti {\kf64}chiami?
+Dialogue: 0,0:00:55.70,0:01:01.18,Karaoke,,0,0,0,,{\k100}{\kf88}Un {\kf104}buongiorno {\kf16}e {\kf28}poi, {\kf104}non {\kf40}sei {\kf38}qui
+Dialogue: 0,0:00:59.96,0:01:04.38,Karaoke,,0,0,0,,{\k100}{\kf46}Come {\kf26}ti {\kf86}chiami, {\kf58}come {\kf30}ti {\kf66}chiami?
+Dialogue: 0,0:01:03.08,0:01:15.02,Karaoke,,0,0,0,,{\k100}{\kf62}Ti {\kf78}parlo, {\kf12}ti {\kf720}parlo, {\kf112}ma {\kf28}dove {\kf52}sei?
+Dialogue: 0,0:01:20.38,0:01:23.92,Karaoke,,0,0,0,,{\k100}{\kf112}Grazie., {\kf112}Prego
+Dialogue: 0,0:01:22.62,0:01:27.42,Karaoke,,0,0,0,,{\k100}{\kf126}Un {\kf92}caffè, {\kf68}due {\kf64}persone
+Dialogue: 0,0:01:26.12,0:01:31.32,Karaoke,,0,0,0,,{\k100}{\kf130}Tu {\kf96}parli, {\kf18}io {\kf62}capisco {\kf24}un {\kf60}po'
+Dialogue: 0,0:01:30.02,0:01:34.50,Karaoke,,0,0,0,,{\k100}{\kf180}Ma {\kf8}il {\kf30}giorno {\kf18}è {\kf82}piccolo
+Dialogue: 0,0:01:34.42,0:01:39.50,Karaoke,,0,0,0,,{\k100}{\kf96}Come {\kf40}ti {\kf88}chiami, {\kf58}come {\kf30}ti {\kf66}chiami?
+Dialogue: 0,0:01:38.38,0:01:43.28,Karaoke,,0,0,0,,{\k100}{\kf72}Un {\kf74}buongiorno {\kf12}e {\kf22}poi, {\kf100}non {\kf44}sei {\kf36}qui
+Dialogue: 0,0:01:41.98,0:01:46.46,Karaoke,,0,0,0,,{\k100}{\kf58}Come {\kf26}ti {\kf92}chiami, {\kf48}come {\kf32}ti {\kf62}chiami?
+Dialogue: 0,0:01:45.66,0:01:50.12,Karaoke,,0,0,0,,{\k100}{\kf20}Ti {\kf74}parlo, {\kf12}ti {\kf84}parlo, {\kf46}ma {\kf32}dove {\kf48}sei?
+Dialogue: 0,0:01:48.82,0:01:54.04,Karaoke,,0,0,0,,{\k100}{\kf264}Sì, {\kf66}parlo {\kf62}italiano
+Dialogue: 0,0:01:53.18,0:01:57.90,Karaoke,,0,0,0,,{\k100}{\kf182}Sì, {\kf90}abito {\kf70}qui
+Dialogue: 0,0:01:56.60,0:02:02.72,Karaoke,,0,0,0,,{\k100}{\kf232}Sì, {\kf28}ma {\kf24}non {\kf76}bene. {\kf54}Non {\kf68}bene
+Dialogue: 0,0:02:01.42,0:02:05.84,Karaoke,,0,0,0,,{\k100}{\kf214}Come {\kf30}ti {\kf68}chiami?
+Dialogue: 0,0:02:05.48,0:02:07.46,Karaoke,,0,0,0,,{\k100}{\kf68}Prego?

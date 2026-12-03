@@ -1,0 +1,10 @@
+Mattina: 174/202 ord hörda av Whisper (86 %).
+
+Rader där de flesta ord fick gissade tider – lyssna på dem:
+  [00:12.22] Mi sveglio presto, il mare è fermo   (1/7 ord hörda)
+  [00:15.08] Una di quelle mattine d'inverno a Nervi   (1/7 ord hörda)
+  [00:26.21] Quando la luce è così morbida   (0/6 ord hörda)
+  [00:28.18] Che sembra fatta di cotone   (0/5 ord hörda)
+
+Whisper hörde sång som inte finns i texten (saknas en refräng?):
+  [02:59.66] Oh, oh, oh Grazie a tutti.

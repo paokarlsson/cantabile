@@ -1,0 +1,71 @@
+[Script Info]
+Title: Festa Dario
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.10,0:00:18.76,Karaoke,,0,0,0,,{\k100}{\kf104}Qualcuno {\kf74}conosce {\kf62}qualcuno {\kf26}che {\kf50}abita {\kf20}qui
+Dialogue: 0,0:00:17.46,0:00:22.42,Karaoke,,0,0,0,,{\k100}{\kf114}Non {\kf48}è {\kf70}chiaro {\kf14}chi {\kf14}ha {\kf74}invitato {\kf32}chi
+Dialogue: 0,0:00:21.12,0:00:26.44,Karaoke,,0,0,0,,{\k100}{\kf130}Saliamo {\kf22}le {\kf40}scale {\kf54}con {\kf44}una {\kf112}bottiglia
+Dialogue: 0,0:00:25.14,0:00:30.14,Karaoke,,0,0,0,,{\k100}{\kf42}E {\kf64}facciamo {\kf78}finta {\kf24}di {\kf60}essere {\kf34}a {\kf68}posto
+Dialogue: 0,0:00:28.84,0:00:33.14,Karaoke,,0,0,0,,{\k100}{\kf42}La {\kf74}musica {\kf16}si {\kf38}sente {\kf32}già {\kf24}dal {\kf44}terzo {\kf30}piano
+Dialogue: 0,0:00:31.84,0:00:36.76,Karaoke,,0,0,0,,{\k100}{\kf146}La {\kf38}porta {\kf2}è {\kf76}aperta, {\kf58}entriamo {\kf42}dentro
+Dialogue: 0,0:00:35.46,0:00:40.54,Karaoke,,0,0,0,,{\k100}{\kf62}Gente {\kf42}che {\kf26}non {\kf78}conosciamo {\kf50}ci {\kf72}guarda {\kf6}un {\kf42}secondo
+Dialogue: 0,0:00:39.24,0:00:44.30,Karaoke,,0,0,0,,{\k100}{\kf72}Poi {\kf58}torna {\kf10}a {\kf80}parlare {\kf26}con {\kf28}i {\kf46}suoi {\kf56}amici
+Dialogue: 0,0:00:43.00,0:00:48.02,Karaoke,,0,0,0,,{\k100}{\kf114}Per {\kf32}un {\kf52}momento {\kf58}sembra {\kf26}tutto {\kf90}facile
+Dialogue: 0,0:00:47.34,0:00:51.46,Karaoke,,0,0,0,,{\k100}{\kf44}Per {\kf30}un {\kf54}momento {\kf38}siamo {\kf34}anche {\kf34}noi {\kf48}qui
+Dialogue: 0,0:00:50.16,0:00:55.40,Karaoke,,0,0,0,,{\k100}{\kf168}Dario {\kf54}balla {\kf16}già {\kf30}con {\kf126}qualcuno
+Dialogue: 0,0:00:54.10,0:00:58.58,Karaoke,,0,0,0,,{\k100}{\kf18}E {\kf34}io {\kf36}mi {\kf92}chiedo {\kf60}come {\kf78}fa
+Dialogue: 0,0:00:57.28,0:01:02.38,Karaoke,,0,0,0,,{\k100}{\kf168}È {\kf8}la {\kf48}festa {\kf46}di {\kf70}qualcun {\kf40}altro
+Dialogue: 0,0:01:01.08,0:01:06.08,Karaoke,,0,0,0,,{\k100}{\kf46}Ma {\kf62}balliamo {\kf24}lo {\kf78}stesso, {\kf70}balliamo {\kf34}lo {\kf56}stesso
+Dialogue: 0,0:01:04.78,0:01:09.46,Karaoke,,0,0,0,,{\k100}{\kf126}È {\kf18}la {\kf44}festa {\kf48}di {\kf68}qualcun {\kf34}altro
+Dialogue: 0,0:01:08.16,0:01:13.28,Karaoke,,0,0,0,,{\k100}{\kf50}Ma {\kf64}ridiamo {\kf20}lo {\kf84}stesso, {\kf72}ridiamo {\kf28}lo {\kf64}stesso
+Dialogue: 0,0:01:11.98,0:01:16.50,Karaoke,,0,0,0,,{\k100}{\kf54}Per {\kf110}stanotte {\kf50}siamo {\kf64}anche {\kf44}noi
+Dialogue: 0,0:01:15.50,0:01:19.86,Karaoke,,0,0,0,,{\k100}{\kf50}Per {\kf130}stanotte {\kf28}va {\kf48}bene {\kf50}così
+Dialogue: 0,0:01:18.56,0:01:23.82,Karaoke,,0,0,0,,{\k100}{\kf102}Per {\kf120}stanotte {\kf60}non {\kf114}importa
+Dialogue: 0,0:01:22.52,0:01:27.52,Karaoke,,0,0,0,,{\k100}{\kf44}Di {\kf65}chi {\kf22}è {\kf130}questa {\kf109}festa
+Dialogue: 0,0:01:26.22,0:01:31.20,Karaoke,,0,0,0,,{\k100}{\kf96}Giulia {\kf46}parla {\kf20}con {\kf40}una {\kf76}ragazza {\kf18}del {\kf72}posto
+Dialogue: 0,0:01:29.90,0:01:34.58,Karaoke,,0,0,0,,{\k100}{\kf92}Sembrano {\kf76}amiche {\kf24}da {\kf56}sempre, {\kf38}non {\kf14}lo {\kf38}sono
+Dialogue: 0,0:01:33.28,0:01:39.14,Karaoke,,0,0,0,,{\k100}{\kf78}Marco {\kf90}beve {\kf56}qualcosa {\kf74}che {\kf26}non {\kf132}conosce
+Dialogue: 0,0:01:37.84,0:01:41.60,Karaoke,,0,0,0,,{\k100}{\kf64}Sorride {\kf40}ma {\kf76}guarda {\kf18}la {\kf48}porta
+Dialogue: 0,0:01:40.30,0:01:44.60,Karaoke,,0,0,0,,{\k100}{\kf66}Io {\kf26}sono {\kf30}in {\kf18}un {\kf68}angolo {\kf34}con {\kf58}Sofia
+Dialogue: 0,0:01:43.66,0:01:48.22,Karaoke,,0,0,0,,{\k100}{\kf80}Lei {\kf32}dice {\kf36}"non {\kf62}conosco {\kf68}nessuno {\kf48}qui"
+Dialogue: 0,0:01:46.92,0:01:52.14,Karaoke,,0,0,0,,{\k100}{\kf106}Io {\kf44}dico {\kf86}"neanch'io" {\kf54}e {\kf48}lei {\kf54}ride
+Dialogue: 0,0:01:50.84,0:01:55.88,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf60}per {\kf52}un {\kf76}momento {\kf42}è {\kf142}abbastanza
+Dialogue: 0,0:01:54.58,0:01:59.40,Karaoke,,0,0,0,,{\k100}{\kf74}Per {\kf48}un {\kf44}momento {\kf60}sembra {\kf26}tutto {\kf100}facile
+Dialogue: 0,0:01:58.30,0:02:02.64,Karaoke,,0,0,0,,{\k100}{\kf72}Per {\kf30}un {\kf52}momento {\kf40}siamo {\kf40}anche {\kf30}noi {\kf40}qui
+Dialogue: 0,0:02:01.34,0:02:06.52,Karaoke,,0,0,0,,{\k100}{\kf168}Dario {\kf50}balla {\kf18}già {\kf28}con {\kf124}qualcuno
+Dialogue: 0,0:02:05.22,0:02:09.66,Karaoke,,0,0,0,,{\k100}{\kf22}E {\kf26}io {\kf38}mi {\kf82}chiedo {\kf66}come {\kf80}fa
+Dialogue: 0,0:02:09.28,0:02:13.36,Karaoke,,0,0,0,,{\k100}{\kf72}È {\kf6}la {\kf56}festa {\kf36}di {\kf66}qualcun {\kf42}altro
+Dialogue: 0,0:02:12.06,0:02:17.02,Karaoke,,0,0,0,,{\k100}{\kf44}Ma {\kf64}balliamo {\kf24}lo {\kf72}stesso, {\kf72}balliamo {\kf34}lo {\kf56}stesso
+Dialogue: 0,0:02:15.72,0:02:20.38,Karaoke,,0,0,0,,{\k100}{\kf122}È {\kf10}la {\kf56}festa {\kf40}di {\kf70}qualcun {\kf38}altro
+Dialogue: 0,0:02:19.08,0:02:24.04,Karaoke,,0,0,0,,{\k100}{\kf44}Ma {\kf68}ridiamo {\kf18}lo {\kf74}stesso, {\kf74}ridiamo {\kf32}lo {\kf56}stesso
+Dialogue: 0,0:02:22.74,0:02:27.30,Karaoke,,0,0,0,,{\k100}{\kf52}Per {\kf122}stanotte {\kf40}siamo {\kf62}anche {\kf50}noi
+Dialogue: 0,0:02:26.24,0:02:30.54,Karaoke,,0,0,0,,{\k100}{\kf52}Per {\kf128}stanotte {\kf26}va {\kf44}bene {\kf50}così
+Dialogue: 0,0:02:29.24,0:02:34.34,Karaoke,,0,0,0,,{\k100}{\kf102}Per {\kf122}stanotte {\kf58}non {\kf98}importa
+Dialogue: 0,0:02:34.24,0:02:38.04,Karaoke,,0,0,0,,{\k100}{\kf104}Di {\kf20}chi {\kf16}è {\kf44}questa {\kf66}festa
+Dialogue: 0,0:02:37.32,0:02:41.76,Karaoke,,0,0,0,,{\k100}{\kf42}A {\kf78}mezzanotte {\kf30}la {\kf92}musica {\kf72}cambia
+Dialogue: 0,0:02:40.46,0:02:45.08,Karaoke,,0,0,0,,{\k100}{\kf30}E {\kf30}io {\kf20}non {\kf90}conosco {\kf52}questa {\kf110}canzone
+Dialogue: 0,0:02:43.78,0:02:48.76,Karaoke,,0,0,0,,{\k100}{\kf122}Guardo {\kf14}gli {\kf44}altri {\kf26}che {\kf76}cantano {\kf86}insieme
+Dialogue: 0,0:02:47.46,0:02:51.86,Karaoke,,0,0,0,,{\k100}{\kf68}E {\kf86}capisco {\kf34}che {\kf26}non {\kf46}sono {\kf50}loro
+Dialogue: 0,0:02:50.56,0:02:56.54,Karaoke,,0,0,0,,{\k100}{\kf130}Siamo {\kf86}ospiti {\kf44}in {\kf26}una {\kf64}vita {\kf118}diversa
+Dialogue: 0,0:02:55.24,0:02:59.88,Karaoke,,0,0,0,,{\k100}{\kf24}Siamo {\kf58}cinque {\kf78}ragazzi {\kf54}di {\kf120}passaggio
+Dialogue: 0,0:02:58.58,0:03:02.96,Karaoke,,0,0,0,,{\k100}{\kf100}Domani {\kf38}loro {\kf60}si {\kf76}svegliano {\kf34}qui
+Dialogue: 0,0:03:01.66,0:03:05.40,Karaoke,,0,0,0,,{\k100}{\kf42}E {\kf26}noi {\kf34}siamo {\kf52}già {\kf12}in {\kf78}macchina
+Dialogue: 0,0:03:04.10,0:03:09.36,Karaoke,,0,0,0,,{\k100}{\kf190}È {\kf2}la {\kf54}festa {\kf40}di {\kf66}qualcun {\kf44}altro
+Dialogue: 0,0:03:08.06,0:03:13.04,Karaoke,,0,0,0,,{\k100}{\kf44}E {\kf36}lo {\kf124}sapevamo, {\kf52}lo {\kf112}sapevamo
+Dialogue: 0,0:03:11.74,0:03:16.28,Karaoke,,0,0,0,,{\k100}{\kf116}È {\kf8}la {\kf54}festa {\kf40}di {\kf66}qualcun {\kf40}altro
+Dialogue: 0,0:03:14.98,0:03:19.48,Karaoke,,0,0,0,,{\k100}{\kf32}E {\kf10}va {\kf50}bene {\kf76}così, {\kf42}va {\kf52}bene {\kf58}così
+Dialogue: 0,0:03:18.18,0:03:23.12,Karaoke,,0,0,0,,{\k100}{\kf88}Per {\kf122}stanotte {\kf80}eravamo {\kf32}anche {\kf42}noi
+Dialogue: 0,0:03:22.00,0:03:26.30,Karaoke,,0,0,0,,{\k100}{\kf52}Per {\kf124}stanotte {\kf76}bastava {\kf48}così
+Dialogue: 0,0:03:25.00,0:03:30.26,Karaoke,,0,0,0,,{\k100}{\kf96}Per {\kf126}stanotte {\kf32}non {\kf142}importava
+Dialogue: 0,0:03:29.22,0:03:33.68,Karaoke,,0,0,0,,{\k100}{\kf150}Di {\kf22}chi {\kf24}era {\kf34}questa {\kf86}festa
+Dialogue: 0,0:03:34.98,0:03:38.62,Karaoke,,0,0,0,,{\k100}{\kf94}Di {\kf46}chi {\kf14}era {\kf40}questa {\kf40}festa...
+Dialogue: 0,0:03:37.80,0:03:42.02,Karaoke,,0,0,0,,{\k100}{\kf200}Non {\kf92}importa...

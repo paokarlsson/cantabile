@@ -1,0 +1,123 @@
+1
+00:00:10,160 --> 00:00:12,780
+Il ristorante è grande
+
+2
+00:00:12,780 --> 00:00:19,440
+Io sono qui. La camera è bella
+
+3
+00:00:19,440 --> 00:00:24,160
+Ma quale camera? Quale persona?
+
+4
+00:00:25,760 --> 00:00:27,620
+Tu non sei qui
+
+5
+00:00:30,300 --> 00:00:33,160
+Scusi, vorrei la pasta
+
+6
+00:00:33,440 --> 00:00:38,440
+Vorrei il sale. Vorrei acqua
+
+7
+00:00:40,180 --> 00:00:43,360
+Ma non vorrei solo
+
+8
+00:00:43,780 --> 00:00:47,680
+Vorrei te
+
+9
+00:00:49,880 --> 00:00:52,760
+Mio padre è un uomo grande
+
+10
+00:00:54,500 --> 00:00:58,020
+Mio padre non parla molto
+
+11
+00:00:59,440 --> 00:01:02,140
+Ma lui capisce
+
+12
+00:01:02,140 --> 00:01:07,360
+Al ristorante, al ristorante
+
+13
+00:01:09,540 --> 00:01:12,520
+Quale giorno è questo?
+
+14
+00:01:12,520 --> 00:01:17,480
+Al ristorante, al ristorante
+
+15
+00:01:17,480 --> 00:01:23,300
+Io prendo la pasta, ma non è bello
+
+16
+00:01:25,100 --> 00:01:33,160
+Da solo, non è bello
+
+17
+00:01:42,520 --> 00:01:45,360
+Scusi, il conto, per favore
+
+18
+00:01:45,800 --> 00:01:48,100
+L'uomo al bar non capisce
+
+19
+00:01:50,220 --> 00:01:53,320
+Io non parlo bene. Scusi
+
+20
+00:01:53,380 --> 00:01:58,100
+Grazie. Mi dispiace
+
+21
+00:02:02,880 --> 00:02:07,120
+Al ristorante, al ristorante
+
+22
+00:02:07,340 --> 00:02:12,040
+Quale giorno è questo?
+
+23
+00:02:12,520 --> 00:02:16,940
+Al ristorante, al ristorante
+
+24
+00:02:16,940 --> 00:02:22,740
+Io prendo la pasta, ma non è bello
+
+25
+00:02:24,460 --> 00:02:32,500
+Da solo, non è bello
+
+26
+00:02:51,240 --> 00:02:53,720
+Padre, dove sei?
+
+27
+00:02:54,080 --> 00:02:58,600
+Il sale è poco. La pasta è fredda
+
+28
+00:02:58,600 --> 00:03:01,460
+Questo ristorante è grande
+
+29
+00:03:04,160 --> 00:03:06,740
+Io sono piccolo
+
+30
+00:03:14,680 --> 00:03:16,080
+Scusi
+
+31
+00:03:19,840 --> 00:03:21,240
+Scusi

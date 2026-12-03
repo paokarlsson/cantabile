@@ -1,0 +1,42 @@
+{
+ "luckor": [
+  {
+   "tid": "02:19.42",
+   "bedomning": "säker",
+   "efter_rad": 23,
+   "forslag": [
+    "Dove sei? Dove sei?"
+   ],
+   "motivering": "Båda lyssningarna hörde samma sak med hög säkerhet, och raden finns redan i refrängen. Den passar mellan ”Oh-oh” (rad 23) och ”Dove sei? Dove sei?” på 2:29 (rad 24), så slutrefrängen upprepar troligen raden en extra gång."
+  },
+  {
+   "tid": "02:56.02",
+   "bedomning": "inte sång",
+   "efter_rad": 25,
+   "forslag": [],
+   "motivering": "”Grazie a tutti” ligger i låtens sista sekund, efter sista raden, och har ingen koppling till texten. Det är en typisk Whisper-hallucination i utklingande musik eller tystnad."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 5,
+   "bedomning": "sjungs nog",
+   "motivering": "Vokalisen ligger mitt i en refräng där raderna runt omkring hördes helt. Whisper missar ofta ”oh-oh”."
+  },
+  {
+   "rad": 7,
+   "bedomning": "sjungs nog",
+   "motivering": "Samma refrängmönster som rad 5. Raderna före och efter hördes fullt, och Whisper hörde delar av ”oh-oh” i slutrefrängen (rad 21 och 23)."
+  },
+  {
+   "rad": 14,
+   "bedomning": "sjungs nog",
+   "motivering": "Den andra refrängen är uppbyggd precis som den första och raderna runt omkring hördes helt. Vokalisen missas troligen bara av Whisper."
+  },
+  {
+   "rad": 16,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ligger mellan två fullt hörda refrängrader, och Whisper hörde inget annat där. Det är troligen en vokalis som Whisper inte uppfattar."
+  }
+ ]
+}

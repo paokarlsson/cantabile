@@ -1,0 +1,315 @@
+1
+00:00:03,000 --> 00:00:06,160
+Cammino in una strada che non conosco
+
+2
+00:00:06,160 --> 00:00:09,500
+Non so il nome, non importa
+
+3
+00:00:09,500 --> 00:00:12,940
+Guardo i negozi senza entrare
+
+4
+00:00:12,940 --> 00:00:17,680
+Guardo la gente senza vederla
+
+5
+00:00:17,680 --> 00:00:20,620
+Ho il telefono in tasca
+
+6
+00:00:20,620 --> 00:00:22,980
+Non lo prendo
+
+7
+00:00:22,980 --> 00:00:25,560
+Non so cosa scrivere
+
+8
+00:00:25,560 --> 00:00:30,840
+Non so a chi
+
+9
+00:00:30,840 --> 00:00:36,980
+Ho trovato una panchina vicino a una chiesa
+
+10
+00:00:36,980 --> 00:00:40,060
+Mi sono seduto per un'ora
+
+11
+00:00:40,060 --> 00:00:42,980
+Non ho fatto niente
+
+12
+00:00:42,980 --> 00:00:46,020
+Non ho pensato a niente di preciso
+
+13
+00:00:46,020 --> 00:00:50,440
+A volte è più facile
+
+14
+00:00:50,440 --> 00:00:53,800
+Stare da soli tra gli sconosciuti
+
+15
+00:00:54,900 --> 00:00:56,860
+Che stare in silenzio
+
+16
+00:00:56,860 --> 00:01:01,720
+Con qualcuno che conosci
+
+17
+00:01:03,520 --> 00:01:06,480
+Siamo nella stessa città
+
+18
+00:01:06,480 --> 00:01:10,020
+Siamo a pochi chilometri
+
+19
+00:01:11,040 --> 00:01:13,380
+Siamo ancora in cinque
+
+20
+00:01:13,540 --> 00:01:14,580
+Ma oggi no
+
+21
+00:01:14,740 --> 00:01:16,480
+Oggi no
+
+22
+00:01:18,860 --> 00:01:20,780
+Da soli
+
+23
+00:01:20,780 --> 00:01:23,860
+Ognuno nella sua direzione
+
+24
+00:01:25,740 --> 00:01:28,220
+Da soli
+
+25
+00:01:28,220 --> 00:01:31,540
+In una città che non è nostra
+
+26
+00:01:31,540 --> 00:01:35,620
+Da soli
+
+27
+00:01:35,620 --> 00:01:38,620
+Non è una punizione
+
+28
+00:01:40,460 --> 00:01:43,020
+Da soli
+
+29
+00:01:43,020 --> 00:01:46,200
+È solo quello che serve adesso
+
+30
+00:01:46,200 --> 00:01:50,340
+Da soli
+
+31
+00:01:51,340 --> 00:01:54,840
+Ho comprato qualcosa in un mercato
+
+32
+00:01:54,980 --> 00:01:57,160
+Non so perché, non mi serviva
+
+33
+00:01:58,300 --> 00:02:01,300
+L'ho tenuto in mano per un po'
+
+34
+00:02:01,300 --> 00:02:04,940
+Poi l'ho messo in borsa
+
+35
+00:02:06,520 --> 00:02:08,860
+Ho pensato a casa
+
+36
+00:02:09,180 --> 00:02:11,980
+Non con nostalgia
+
+37
+00:02:13,980 --> 00:02:16,800
+Solo come a un posto
+
+38
+00:02:16,800 --> 00:02:19,300
+Che esiste ancora
+
+39
+00:02:20,740 --> 00:02:24,140
+Li ho visti andare ognuno per la sua strada
+
+40
+00:02:24,140 --> 00:02:25,920
+E non ho detto niente
+
+41
+00:02:25,920 --> 00:02:29,480
+A volte il gruppo ha bisogno di rompersi
+
+42
+00:02:29,480 --> 00:02:33,940
+Per capire se vuole restare insieme
+
+43
+00:02:35,440 --> 00:02:38,440
+Ho camminato lungo un fiume
+
+44
+00:02:38,460 --> 00:02:40,180
+Ho guardato l'acqua
+
+45
+00:02:40,180 --> 00:02:43,520
+Non ho cercato nessuno
+
+46
+00:02:43,620 --> 00:02:48,620
+Nessuno ha cercato me
+
+47
+00:02:50,620 --> 00:02:53,700
+Siamo nella stessa città
+
+48
+00:02:53,700 --> 00:02:57,180
+Siamo a pochi chilometri
+
+49
+00:02:57,180 --> 00:03:00,360
+Siamo ancora in cinque
+
+50
+00:03:00,580 --> 00:03:01,520
+Ma oggi no
+
+51
+00:03:01,720 --> 00:03:03,360
+Oggi no
+
+52
+00:03:05,320 --> 00:03:07,520
+Da soli
+
+53
+00:03:07,520 --> 00:03:10,600
+Ognuno nella sua direzione
+
+54
+00:03:12,620 --> 00:03:14,740
+Da soli
+
+55
+00:03:14,740 --> 00:03:18,020
+In una città che non è nostra
+
+56
+00:03:19,820 --> 00:03:22,040
+Da soli
+
+57
+00:03:22,040 --> 00:03:25,040
+Non è una punizione
+
+58
+00:03:27,020 --> 00:03:29,260
+Da soli
+
+59
+00:03:29,260 --> 00:03:32,400
+È solo quello che serve adesso
+
+60
+00:03:34,240 --> 00:03:36,340
+Da soli
+
+61
+00:03:36,340 --> 00:03:38,900
+Io non volevo stare da solo
+
+62
+00:03:38,900 --> 00:03:42,500
+Ma non sapevo come stare con loro
+
+63
+00:03:42,500 --> 00:03:44,940
+Così ho camminato
+
+64
+00:03:44,940 --> 00:03:48,860
+Finché non ero più arrabbiato
+
+65
+00:03:48,860 --> 00:03:50,560
+Ho trovato un bar
+
+66
+00:03:50,800 --> 00:03:51,980
+Ho ordinato qualcosa
+
+67
+00:03:53,060 --> 00:03:54,320
+L'uomo dietro al banco
+
+68
+00:03:54,320 --> 00:03:59,340
+Non sapeva niente di noi
+
+69
+00:04:01,200 --> 00:04:03,360
+Da soli
+
+70
+00:04:03,360 --> 00:04:06,420
+Ognuno nella sua direzione
+
+71
+00:04:08,020 --> 00:04:10,480
+Da soli
+
+72
+00:04:10,480 --> 00:04:13,660
+In una città che non è nostra
+
+73
+00:04:13,660 --> 00:04:17,580
+Da soli
+
+74
+00:04:17,580 --> 00:04:21,080
+Non è la fine di niente
+
+75
+00:04:21,080 --> 00:04:24,720
+Da soli
+
+76
+00:04:24,720 --> 00:04:30,100
+È solo oggi
+
+77
+00:04:30,100 --> 00:04:33,360
+Solo oggi
+
+78
+00:04:38,220 --> 00:04:40,560
+Solo oggi...
+
+79
+00:04:43,620 --> 00:04:45,660
+Domani vediamo...

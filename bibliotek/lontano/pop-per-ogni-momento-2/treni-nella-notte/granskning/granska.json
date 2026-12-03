@@ -1,0 +1,28 @@
+{
+ "luckor": [
+  {
+   "tid": "03:46.46",
+   "bedomning": "inte sång",
+   "efter_rad": 53,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" i låtens sista sekunder är en typisk påhittad Whisper-fras vid tystnad eller utklingande musik. Att båda lyssningarna är överens beror på att de gör samma hallucination, inte på att något sjungs."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "oklart",
+   "motivering": "Whisper missar genomgående \"Oh-oh-oh\" (även på rad 14, 18, 36 och 48), så att raden inte hördes säger lite. Den är dessutom inklämd på 0,6 s precis före rad 2, så tiden är tveksam och raden kan ligga tidigare i introt."
+  },
+  {
+   "rad": 1,
+   "bedomning": "oklart",
+   "motivering": "Samma som rad 0: ett kort \"Oh-oh-oh\" som Whisper inte brukar höra, inklämt på under en sekund före första textraden. Det går inte att avgöra om raden sjungs eller var den i så fall ligger."
+  },
+  {
+   "rad": 52,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ligger i slutrefrängen mellan rader som hördes helt. Det 9 sekunder långa intervallet passar ett utdraget \"Oh-oh-oh\", och sådana missar Whisper genomgående."
+  }
+ ]
+}

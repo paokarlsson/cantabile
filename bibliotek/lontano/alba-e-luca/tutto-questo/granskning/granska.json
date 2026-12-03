@@ -1,0 +1,14 @@
+{
+ "luckor": [
+  {
+   "tid": "03:12.06",
+   "bedomning": "trolig",
+   "efter_rad": 43,
+   "forslag": [
+    "Oh, oh, oh"
+   ],
+   "motivering": "Båda lyssningarna hörde bara utdragna \"oh\" i outrot efter sista raden, så det är troligen en sjungen vokalis och inte ny text. Upprepade ord kan också vara något Whisper hittat på i musiken, så det är inte helt bekräftat."
+  }
+ ],
+ "svaga_rader": []
+}

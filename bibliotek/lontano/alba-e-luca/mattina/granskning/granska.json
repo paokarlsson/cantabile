@@ -1,0 +1,33 @@
+{
+ "luckor": [
+  {
+   "tid": "02:59.66",
+   "bedomning": "inte sång",
+   "efter_rad": 43,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti\" i slutet av låten, efter sista raden, är en typisk påhittad fras från Whisper när det är tyst eller bara musik. \"Oh, oh, oh\" hördes bara när texten användes som ledtråd och är för osäkert för att ta med."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "oklart",
+   "motivering": "Bara 1 av 7 ord hördes i inledningen, och här finns ingen refräng runt omkring som stöder raden. Whisper hörde inte heller något annat här, så kanske missade den bara sången över introt."
+  },
+  {
+   "rad": 1,
+   "bedomning": "oklart",
+   "motivering": "Bara 1 av 7 ord hördes, och raden har sträckts ut över 11 sekunder. Det tyder på att tidsplaceringen är framtvingad. Ingen annan text hördes här, så det går inte att avgöra."
+  },
+  {
+   "rad": 2,
+   "bedomning": "oklart",
+   "motivering": "Inget ord hördes, men Whisper hörde inte heller något annat i tidsluckan. Versen fortsätter tydligt från rad 4, så raden kan finnas men vara svår att höra."
+  },
+  {
+   "rad": 3,
+   "bedomning": "oklart",
+   "motivering": "Inget ord hördes. Raden ligger direkt före rad 4, som hördes helt, så den kan vara sjungen men utan stöd från Whisper. Den kan också saknas i inspelningen."
+  }
+ ]
+}

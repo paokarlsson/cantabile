@@ -1,0 +1,83 @@
+[Script Info]
+Title: Cose che non torneranno
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:13.34,0:00:17.70,Karaoke,,0,0,0,,{\k100}{\kf140}Abbiamo {\kf78}deciso {\kf88}stamattina
+Dialogue: 0,0:00:16.40,0:00:21.32,Karaoke,,0,0,0,,{\k100}{\kf196}Senza {\kf22}una {\kf94}discussione {\kf50}vera
+Dialogue: 0,0:00:21.34,0:00:26.48,Karaoke,,0,0,0,,{\k100}{\kf70}Marco {\kf16}ha {\kf26}detto {\kf38}"non {\kf102}arriviamo {\kf26}in {\kf106}Sicilia"
+Dialogue: 0,0:00:25.18,0:00:29.54,Karaoke,,0,0,0,,{\k100}{\kf94}E {\kf86}nessuno {\kf16}ha {\kf110}protestato
+Dialogue: 0,0:00:28.24,0:00:32.84,Karaoke,,0,0,0,,{\k100}{\kf72}La {\kf58}Sicilia {\kf30}era {\kf46}sempre {\kf30}un {\kf22}po' {\kf72}finta
+Dialogue: 0,0:00:31.70,0:00:36.20,Karaoke,,0,0,0,,{\k100}{\kf72}Era {\kf28}una {\kf96}direzione, {\kf24}non {\kf30}una {\kf70}meta
+Dialogue: 0,0:00:34.90,0:00:39.86,Karaoke,,0,0,0,,{\k100}{\kf82}E {\kf38}adesso {\kf32}che {\kf26}lo {\kf70}diciamo {\kf34}ad {\kf24}alta {\kf60}voce
+Dialogue: 0,0:00:38.64,0:00:43.26,Karaoke,,0,0,0,,{\k100}{\kf112}Sembra {\kf12}che {\kf30}lo {\kf84}sapevamo {\kf28}da {\kf66}sempre
+Dialogue: 0,0:00:42.70,0:00:45.78,Karaoke,,0,0,0,,{\k100}{\kf70}Non {\kf22}è {\kf10}una {\kf76}sconfitta
+Dialogue: 0,0:00:44.66,0:00:47.40,Karaoke,,0,0,0,,{\k100}{\kf22}Non {\kf24}è {\kf44}niente {\kf16}di {\kf38}grave
+Dialogue: 0,0:00:46.10,0:00:49.36,Karaoke,,0,0,0,,{\k100}{\kf30}È {\kf22}solo {\kf38}che {\kf52}alcune {\kf54}cose
+Dialogue: 0,0:00:48.06,0:00:50.78,Karaoke,,0,0,0,,{\k100}{\kf36}Non {\kf106}tornano
+Dialogue: 0,0:00:51.00,0:00:54.52,Karaoke,,0,0,0,,{\k100}{\kf70}Cose {\kf18}che {\kf28}non {\kf106}torneranno
+Dialogue: 0,0:00:53.48,0:00:58.68,Karaoke,,0,0,0,,{\k100}{\kf120}Questi {\kf80}cinque {\kf22}in {\kf40}questa {\kf128}macchina
+Dialogue: 0,0:00:57.38,0:01:01.40,Karaoke,,0,0,0,,{\k100}{\kf130}Cose {\kf24}che {\kf28}non {\kf90}torneranno
+Dialogue: 0,0:01:00.10,0:01:05.30,Karaoke,,0,0,0,,{\k100}{\kf70}Questa {\kf160}estate, {\kf84}questa {\kf76}strada
+Dialogue: 0,0:01:04.00,0:01:07.88,Karaoke,,0,0,0,,{\k100}{\kf74}Marco {\kf30}e {\kf48}Luca {\kf64}come {\kf42}prima
+Dialogue: 0,0:01:06.58,0:01:11.82,Karaoke,,0,0,0,,{\k100}{\kf190}Giulia {\kf30}senza {\kf78}la {\kf26}sua {\kf70}crisi
+Dialogue: 0,0:01:10.52,0:01:15.40,Karaoke,,0,0,0,,{\k100}{\kf146}Dario {\kf22}che {\kf46}non {\kf70}sa {\kf74}ancora
+Dialogue: 0,0:01:14.46,0:01:18.84,Karaoke,,0,0,0,,{\k100}{\kf70}Sofia {\kf40}che {\kf142}guarda {\kf56}tutto
+Dialogue: 0,0:01:18.22,0:01:22.82,Karaoke,,0,0,0,,{\k100}{\kf174}Cose {\kf14}che {\kf28}non {\kf114}torneranno
+Dialogue: 0,0:01:21.52,0:01:24.34,Karaoke,,0,0,0,,{\k100}{\kf56}E {\kf24}lo {\kf72}sappiamo
+Dialogue: 0,0:01:26.18,0:01:30.18,Karaoke,,0,0,0,,{\k100}{\kf84}Giulia {\kf32}dice {\kf30}che {\kf16}si {\kf108}trasferisce
+Dialogue: 0,0:01:28.92,0:01:33.44,Karaoke,,0,0,0,,{\k100}{\kf26}Lo {\kf36}dice {\kf40}come {\kf38}se {\kf40}lo {\kf54}sapesse {\kf38}da {\kf50}tempo
+Dialogue: 0,0:01:32.14,0:01:37.00,Karaoke,,0,0,0,,{\k100}{\kf102}Dario {\kf34}dice {\kf36}che {\kf66}forse {\kf48}cambia {\kf70}città
+Dialogue: 0,0:01:35.78,0:01:40.30,Karaoke,,0,0,0,,{\k100}{\kf102}Luca {\kf36}non {\kf40}dice {\kf58}dove {\kf86}andrà
+Dialogue: 0,0:01:39.00,0:01:43.48,Karaoke,,0,0,0,,{\k100}{\kf54}Io {\kf92}ascolto {\kf12}e {\kf44}penso {\kf32}che {\kf22}tra {\kf16}un {\kf46}anno
+Dialogue: 0,0:01:42.18,0:01:46.90,Karaoke,,0,0,0,,{\k100}{\kf90}Non {\kf68}saremo {\kf22}più {\kf42}così {\kf120}vicini
+Dialogue: 0,0:01:45.60,0:01:51.02,Karaoke,,0,0,0,,{\k100}{\kf122}Non {\kf22}per {\kf82}litigio, {\kf78}non {\kf34}per {\kf74}colpa
+Dialogue: 0,0:01:49.80,0:01:54.68,Karaoke,,0,0,0,,{\k100}{\kf64}Solo {\kf42}perché {\kf38}la {\kf50}vita {\kf104}va {\kf60}così
+Dialogue: 0,0:01:53.38,0:01:56.44,Karaoke,,0,0,0,,{\k100}{\kf50}Non {\kf26}è {\kf16}una {\kf84}sconfitta
+Dialogue: 0,0:01:55.24,0:01:57.98,Karaoke,,0,0,0,,{\k100}{\kf22}Non {\kf26}è {\kf44}niente {\kf16}di {\kf36}grave
+Dialogue: 0,0:01:56.68,0:01:59.94,Karaoke,,0,0,0,,{\k100}{\kf28}È {\kf28}solo {\kf36}che {\kf48}alcune {\kf56}cose
+Dialogue: 0,0:01:58.64,0:02:01.38,Karaoke,,0,0,0,,{\k100}{\kf38}Non {\kf106}tornano
+Dialogue: 0,0:02:01.44,0:02:05.12,Karaoke,,0,0,0,,{\k100}{\kf88}Cose {\kf18}che {\kf26}non {\kf106}torneranno
+Dialogue: 0,0:02:03.88,0:02:09.24,Karaoke,,0,0,0,,{\k100}{\kf136}Questi {\kf82}cinque {\kf22}in {\kf42}questa {\kf124}macchina
+Dialogue: 0,0:02:07.94,0:02:12.08,Karaoke,,0,0,0,,{\k100}{\kf140}Cose {\kf22}che {\kf24}non {\kf98}torneranno
+Dialogue: 0,0:02:11.06,0:02:15.94,Karaoke,,0,0,0,,{\k100}{\kf98}Questa {\kf100}estate, {\kf82}questa {\kf78}strada
+Dialogue: 0,0:02:14.64,0:02:18.38,Karaoke,,0,0,0,,{\k100}{\kf60}Marco {\kf36}e {\kf44}Luca {\kf70}come {\kf34}prima
+Dialogue: 0,0:02:17.58,0:02:22.40,Karaoke,,0,0,0,,{\k100}{\kf156}Giulia {\kf34}senza {\kf66}la {\kf22}sua {\kf74}crisi
+Dialogue: 0,0:02:21.10,0:02:26.28,Karaoke,,0,0,0,,{\k100}{\kf146}Dario {\kf20}che {\kf50}non {\kf58}sa {\kf114}ancora
+Dialogue: 0,0:02:25.26,0:02:29.44,Karaoke,,0,0,0,,{\k100}{\kf58}Sofia {\kf24}che {\kf146}guarda {\kf60}tutto
+Dialogue: 0,0:02:29.44,0:02:33.50,Karaoke,,0,0,0,,{\k100}{\kf104}Cose {\kf18}che {\kf28}non {\kf126}torneranno
+Dialogue: 0,0:02:32.20,0:02:34.90,Karaoke,,0,0,0,,{\k100}{\kf46}E {\kf18}lo {\kf76}sappiamo
+Dialogue: 0,0:02:35.60,0:02:39.72,Karaoke,,0,0,0,,{\k100}{\kf104}Non {\kf26}è {\kf62}triste, {\kf18}è {\kf72}strano
+Dialogue: 0,0:02:38.42,0:02:42.60,Karaoke,,0,0,0,,{\k100}{\kf60}Essere {\kf118}tristi {\kf44}per {\kf66}qualcosa
+Dialogue: 0,0:02:41.30,0:02:44.54,Karaoke,,0,0,0,,{\k100}{\kf82}Che {\kf60}esiste {\kf52}ancora
+Dialogue: 0,0:02:45.48,0:02:48.82,Karaoke,,0,0,0,,{\k100}{\kf104}Che {\kf10}è {\kf38}ancora {\kf52}qui
+Dialogue: 0,0:02:49.32,0:02:53.20,Karaoke,,0,0,0,,{\k100}{\kf42}Siamo {\kf76}ancora {\kf46}in {\kf94}cinque
+Dialogue: 0,0:02:51.98,0:02:56.70,Karaoke,,0,0,0,,{\k100}{\kf78}Siamo {\kf52}ancora {\kf52}in {\kf36}questa {\kf124}macchina
+Dialogue: 0,0:02:55.40,0:02:58.90,Karaoke,,0,0,0,,{\k100}{\kf54}La {\kf50}strada {\kf64}esiste {\kf52}ancora
+Dialogue: 0,0:02:57.60,0:03:03.52,Karaoke,,0,0,0,,{\k100}{\kf304}E {\kf40}già {\kf20}ci {\kf98}manca
+Dialogue: 0,0:03:03.86,0:03:07.84,Karaoke,,0,0,0,,{\k100}{\kf104}Questa {\kf18}è {\kf12}la {\kf32}cosa {\kf32}più {\kf70}difficile
+Dialogue: 0,0:03:06.84,0:03:11.46,Karaoke,,0,0,0,,{\k100}{\kf98}Non {\kf64}perdere {\kf40}qualcosa {\kf52}che {\kf4}è {\kf74}andato
+Dialogue: 0,0:03:10.16,0:03:15.06,Karaoke,,0,0,0,,{\k100}{\kf98}Ma {\kf66}sentire {\kf22}che {\kf78}sta {\kf96}andando
+Dialogue: 0,0:03:13.86,0:03:16.94,Karaoke,,0,0,0,,{\k100}{\kf68}Mentre {\kf32}sei {\kf28}ancora {\kf50}dentro
+Dialogue: 0,0:03:18.46,0:03:22.48,Karaoke,,0,0,0,,{\k100}{\kf120}Cose {\kf20}che {\kf32}non {\kf100}torneranno
+Dialogue: 0,0:03:21.18,0:03:26.62,Karaoke,,0,0,0,,{\k100}{\kf164}Questi {\kf66}cinque {\kf22}in {\kf42}questa {\kf120}macchina
+Dialogue: 0,0:03:25.32,0:03:29.34,Karaoke,,0,0,0,,{\k100}{\kf142}Cose {\kf18}che {\kf28}non {\kf84}torneranno
+Dialogue: 0,0:03:28.04,0:03:33.30,Karaoke,,0,0,0,,{\k100}{\kf144}Questa {\kf88}estate, {\kf82}questa {\kf82}strada
+Dialogue: 0,0:03:32.00,0:03:35.84,Karaoke,,0,0,0,,{\k100}{\kf50}Marco {\kf36}e {\kf60}Luca {\kf60}come {\kf48}prima
+Dialogue: 0,0:03:34.54,0:03:39.72,Karaoke,,0,0,0,,{\k100}{\kf190}Giulia {\kf36}senza {\kf64}la {\kf24}sua {\kf74}crisi
+Dialogue: 0,0:03:39.16,0:03:43.28,Karaoke,,0,0,0,,{\k100}{\kf70}Dario {\kf18}che {\kf56}non {\kf58}sa {\kf80}ancora
+Dialogue: 0,0:03:41.98,0:03:46.70,Karaoke,,0,0,0,,{\k100}{\kf128}Sofia {\kf8}che {\kf148}guarda {\kf58}tutto
+Dialogue: 0,0:03:45.40,0:03:50.54,Karaoke,,0,0,0,,{\k100}{\kf212}Cose {\kf48}che {\kf20}non {\kf104}torneranno
+Dialogue: 0,0:03:49.24,0:03:52.26,Karaoke,,0,0,0,,{\k100}{\kf66}E {\kf22}lo {\kf84}sappiamo
+Dialogue: 0,0:03:50.96,0:03:55.74,Karaoke,,0,0,0,,{\k100}{\kf224}E {\kf34}lo {\kf90}sappiamo...
+Dialogue: 0,0:03:54.44,0:03:58.12,Karaoke,,0,0,0,,{\k100}{\kf112}E {\kf18}va {\kf54}bene {\kf54}così...
+Dialogue: 0,0:03:56.82,0:04:05.20,Karaoke,,0,0,0,,{\k100}{\kf178}E {\kf418}va {\kf50}bene {\kf62}così...
+Dialogue: 0,0:04:13.94,0:04:16.64,Karaoke,,0,0,0,,{\k100}{\kf140}Nord...

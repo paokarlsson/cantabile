@@ -1,0 +1,92 @@
+[Script Info]
+Title: Da soli
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.00,0:00:06.46,Karaoke,,0,0,0,,{\k100}{\kf114}Cammino {\kf12}in {\kf16}una {\kf56}strada {\kf16}che {\kf20}non {\kf82}conosco
+Dialogue: 0,0:00:05.16,0:00:09.80,Karaoke,,0,0,0,,{\k100}{\kf106}Non {\kf22}so {\kf16}il {\kf54}nome, {\kf98}non {\kf38}importa
+Dialogue: 0,0:00:08.50,0:00:13.24,Karaoke,,0,0,0,,{\k100}{\kf176}Guardo {\kf6}i {\kf64}negozi {\kf30}senza {\kf68}entrare
+Dialogue: 0,0:00:11.94,0:00:17.98,Karaoke,,0,0,0,,{\k100}{\kf138}Guardo {\kf10}la {\kf38}gente {\kf98}senza {\kf190}vederla
+Dialogue: 0,0:00:16.68,0:00:20.92,Karaoke,,0,0,0,,{\k100}{\kf136}Ho {\kf16}il {\kf66}telefono {\kf18}in {\kf58}tasca
+Dialogue: 0,0:00:19.62,0:00:23.28,Karaoke,,0,0,0,,{\k100}{\kf132}Non {\kf22}lo {\kf82}prendo
+Dialogue: 0,0:00:21.98,0:00:25.86,Karaoke,,0,0,0,,{\k100}{\kf118}Non {\kf38}so {\kf32}cosa {\kf70}scrivere
+Dialogue: 0,0:00:24.56,0:00:31.14,Karaoke,,0,0,0,,{\k100}{\kf170}Non {\kf176}so {\kf8}a {\kf174}chi
+Dialogue: 0,0:00:29.84,0:00:37.28,Karaoke,,0,0,0,,{\k100}{\kf164}Ho {\kf172}trovato {\kf30}una {\kf70}panchina {\kf70}vicino {\kf2}a {\kf26}una {\kf80}chiesa
+Dialogue: 0,0:00:35.98,0:00:40.36,Karaoke,,0,0,0,,{\k100}{\kf86}Mi {\kf32}sono {\kf82}seduto {\kf60}per {\kf48}un'ora
+Dialogue: 0,0:00:39.06,0:00:43.28,Karaoke,,0,0,0,,{\k100}{\kf162}Non {\kf22}ho {\kf28}fatto {\kf80}niente
+Dialogue: 0,0:00:41.98,0:00:46.32,Karaoke,,0,0,0,,{\k100}{\kf44}Non {\kf14}ho {\kf58}pensato {\kf16}a {\kf68}niente {\kf22}di {\kf82}preciso
+Dialogue: 0,0:00:45.02,0:00:50.74,Karaoke,,0,0,0,,{\k100}{\kf296}A {\kf42}volte {\kf18}è {\kf12}più {\kf74}facile
+Dialogue: 0,0:00:49.44,0:00:54.10,Karaoke,,0,0,0,,{\k100}{\kf104}Stare {\kf34}da {\kf56}soli {\kf16}tra {\kf16}gli {\kf110}sconosciuti
+Dialogue: 0,0:00:53.90,0:00:57.16,Karaoke,,0,0,0,,{\k100}{\kf2}Che {\kf36}stare {\kf18}in {\kf140}silenzio
+Dialogue: 0,0:00:55.86,0:01:02.02,Karaoke,,0,0,0,,{\k100}{\kf232}Con {\kf72}qualcuno {\kf48}che {\kf134}conosci
+Dialogue: 0,0:01:02.52,0:01:06.78,Karaoke,,0,0,0,,{\k100}{\kf96}Siamo {\kf40}nella {\kf70}stessa {\kf90}città
+Dialogue: 0,0:01:05.48,0:01:10.32,Karaoke,,0,0,0,,{\k100}{\kf174}Siamo {\kf20}a {\kf46}pochi {\kf114}chilometri
+Dialogue: 0,0:01:10.04,0:01:13.68,Karaoke,,0,0,0,,{\k100}{\kf96}Siamo {\kf34}ancora {\kf32}in {\kf72}cinque
+Dialogue: 0,0:01:12.54,0:01:14.88,Karaoke,,0,0,0,,{\k100}{\kf46}Ma {\kf20}oggi {\kf38}no
+Dialogue: 0,0:01:13.74,0:01:16.78,Karaoke,,0,0,0,,{\k100}{\kf128}Oggi {\kf46}no
+Dialogue: 0,0:01:17.86,0:01:21.08,Karaoke,,0,0,0,,{\k100}{\kf96}Da {\kf96}soli
+Dialogue: 0,0:01:19.78,0:01:24.16,Karaoke,,0,0,0,,{\k100}{\kf118}Ognuno {\kf30}nella {\kf40}sua {\kf120}direzione
+Dialogue: 0,0:01:24.74,0:01:28.52,Karaoke,,0,0,0,,{\k100}{\kf136}Da {\kf112}soli
+Dialogue: 0,0:01:27.22,0:01:31.84,Karaoke,,0,0,0,,{\k100}{\kf56}In {\kf24}una {\kf82}città {\kf28}che {\kf46}non {\kf30}è {\kf66}nostra
+Dialogue: 0,0:01:30.54,0:01:35.92,Karaoke,,0,0,0,,{\k100}{\kf292}Da {\kf116}soli
+Dialogue: 0,0:01:34.62,0:01:38.92,Karaoke,,0,0,0,,{\k100}{\kf116}Non {\kf32}è {\kf36}una {\kf116}punizione
+Dialogue: 0,0:01:39.46,0:01:43.32,Karaoke,,0,0,0,,{\k100}{\kf136}Da {\kf120}soli
+Dialogue: 0,0:01:42.02,0:01:46.50,Karaoke,,0,0,0,,{\k100}{\kf70}È {\kf34}solo {\kf48}quello {\kf40}che {\kf68}serve {\kf58}adesso
+Dialogue: 0,0:01:45.20,0:01:50.64,Karaoke,,0,0,0,,{\k100}{\kf308}Da {\kf106}soli
+Dialogue: 0,0:01:50.34,0:01:55.14,Karaoke,,0,0,0,,{\k100}{\kf96}Ho {\kf68}comprato {\kf48}qualcosa {\kf64}in {\kf10}un {\kf64}mercato
+Dialogue: 0,0:01:53.98,0:01:57.46,Karaoke,,0,0,0,,{\k100}{\kf34}Non {\kf22}so {\kf34}perché, {\kf38}non {\kf16}mi {\kf74}serviva
+Dialogue: 0,0:01:57.30,0:02:01.60,Karaoke,,0,0,0,,{\k100}{\kf52}L'ho {\kf54}tenuto {\kf18}in {\kf28}mano {\kf34}per {\kf38}un {\kf76}po'
+Dialogue: 0,0:02:00.30,0:02:05.24,Karaoke,,0,0,0,,{\k100}{\kf230}Poi {\kf4}l'ho {\kf56}messo {\kf14}in {\kf60}borsa
+Dialogue: 0,0:02:05.52,0:02:09.16,Karaoke,,0,0,0,,{\k100}{\kf96}Ho {\kf70}pensato {\kf12}a {\kf56}casa
+Dialogue: 0,0:02:08.18,0:02:12.28,Karaoke,,0,0,0,,{\k100}{\kf202}Non {\kf26}con {\kf52}nostalgia
+Dialogue: 0,0:02:12.98,0:02:17.10,Karaoke,,0,0,0,,{\k100}{\kf96}Solo {\kf48}come {\kf26}a {\kf14}un {\kf98}posto
+Dialogue: 0,0:02:15.80,0:02:19.60,Karaoke,,0,0,0,,{\k100}{\kf154}Che {\kf44}esiste {\kf52}ancora
+Dialogue: 0,0:02:19.74,0:02:24.44,Karaoke,,0,0,0,,{\k100}{\kf84}Li {\kf10}ho {\kf22}visti {\kf36}andare {\kf70}ognuno {\kf22}per {\kf24}la {\kf22}sua {\kf50}strada
+Dialogue: 0,0:02:23.14,0:02:26.22,Karaoke,,0,0,0,,{\k100}{\kf28}E {\kf18}non {\kf22}ho {\kf28}detto {\kf82}niente
+Dialogue: 0,0:02:24.92,0:02:29.78,Karaoke,,0,0,0,,{\k100}{\kf26}A {\kf38}volte {\kf20}il {\kf38}gruppo {\kf4}ha {\kf66}bisogno {\kf24}di {\kf140}rompersi
+Dialogue: 0,0:02:28.48,0:02:34.24,Karaoke,,0,0,0,,{\k100}{\kf36}Per {\kf86}capire {\kf96}se {\kf42}vuole {\kf100}restare {\kf86}insieme
+Dialogue: 0,0:02:34.44,0:02:38.74,Karaoke,,0,0,0,,{\k100}{\kf84}Ho {\kf84}camminato {\kf54}lungo {\kf8}un {\kf70}fiume
+Dialogue: 0,0:02:37.46,0:02:40.48,Karaoke,,0,0,0,,{\k100}{\kf34}Ho {\kf90}guardato {\kf48}l'acqua
+Dialogue: 0,0:02:39.18,0:02:43.82,Karaoke,,0,0,0,,{\k100}{\kf66}Non {\kf28}ho {\kf80}cercato {\kf160}nessuno
+Dialogue: 0,0:02:42.62,0:02:48.92,Karaoke,,0,0,0,,{\k100}{\kf174}Nessuno {\kf158}ha {\kf126}cercato {\kf42}me
+Dialogue: 0,0:02:49.62,0:02:54.00,Karaoke,,0,0,0,,{\k100}{\kf110}Siamo {\kf38}nella {\kf66}stessa {\kf94}città
+Dialogue: 0,0:02:52.70,0:02:57.48,Karaoke,,0,0,0,,{\k100}{\kf156}Siamo {\kf26}a {\kf48}pochi {\kf118}chilometri
+Dialogue: 0,0:02:56.18,0:03:00.66,Karaoke,,0,0,0,,{\k100}{\kf186}Siamo {\kf32}ancora {\kf30}in {\kf70}cinque
+Dialogue: 0,0:02:59.58,0:03:01.82,Karaoke,,0,0,0,,{\k100}{\kf36}Ma {\kf22}oggi {\kf36}no
+Dialogue: 0,0:03:00.72,0:03:03.66,Karaoke,,0,0,0,,{\k100}{\kf116}Oggi {\kf48}no
+Dialogue: 0,0:03:04.32,0:03:07.82,Karaoke,,0,0,0,,{\k100}{\kf110}Da {\kf110}soli
+Dialogue: 0,0:03:06.52,0:03:10.90,Karaoke,,0,0,0,,{\k100}{\kf116}Ognuno {\kf32}nella {\kf40}sua {\kf120}direzione
+Dialogue: 0,0:03:11.62,0:03:15.04,Karaoke,,0,0,0,,{\k100}{\kf110}Da {\kf102}soli
+Dialogue: 0,0:03:13.74,0:03:18.32,Karaoke,,0,0,0,,{\k100}{\kf64}In {\kf26}una {\kf76}città {\kf26}che {\kf42}non {\kf32}è {\kf62}nostra
+Dialogue: 0,0:03:18.82,0:03:22.34,Karaoke,,0,0,0,,{\k100}{\kf112}Da {\kf110}soli
+Dialogue: 0,0:03:21.04,0:03:25.34,Karaoke,,0,0,0,,{\k100}{\kf114}Non {\kf30}è {\kf38}una {\kf118}punizione
+Dialogue: 0,0:03:26.02,0:03:29.56,Karaoke,,0,0,0,,{\k100}{\kf112}Da {\kf112}soli
+Dialogue: 0,0:03:28.26,0:03:32.70,Karaoke,,0,0,0,,{\k100}{\kf70}È {\kf34}solo {\kf44}quello {\kf38}che {\kf62}serve {\kf66}adesso
+Dialogue: 0,0:03:33.24,0:03:36.64,Karaoke,,0,0,0,,{\k100}{\kf112}Da {\kf98}soli
+Dialogue: 0,0:03:35.34,0:03:39.20,Karaoke,,0,0,0,,{\k100}{\kf6}Io {\kf18}non {\kf60}volevo {\kf48}stare {\kf70}da {\kf54}solo
+Dialogue: 0,0:03:37.90,0:03:42.80,Karaoke,,0,0,0,,{\k100}{\kf56}Ma {\kf46}non {\kf90}sapevo {\kf34}come {\kf38}stare {\kf42}con {\kf54}loro
+Dialogue: 0,0:03:41.50,0:03:45.24,Karaoke,,0,0,0,,{\k100}{\kf84}Così {\kf16}ho {\kf144}camminato
+Dialogue: 0,0:03:43.94,0:03:49.16,Karaoke,,0,0,0,,{\k100}{\kf102}Finché {\kf26}non {\kf46}ero {\kf18}più {\kf200}arrabbiato
+Dialogue: 0,0:03:47.86,0:03:50.86,Karaoke,,0,0,0,,{\k100}{\kf62}Ho {\kf68}trovato {\kf14}un {\kf26}bar
+Dialogue: 0,0:03:49.80,0:03:52.28,Karaoke,,0,0,0,,{\k100}{\kf10}Ho {\kf58}ordinato {\kf50}qualcosa
+Dialogue: 0,0:03:52.06,0:03:54.62,Karaoke,,0,0,0,,{\k100}{\kf30}L'uomo {\kf48}dietro {\kf4}al {\kf44}banco
+Dialogue: 0,0:03:53.32,0:03:59.64,Karaoke,,0,0,0,,{\k100}{\kf146}Non {\kf74}sapeva {\kf68}niente {\kf176}di {\kf38}noi
+Dialogue: 0,0:04:00.20,0:04:03.66,Karaoke,,0,0,0,,{\k100}{\kf108}Da {\kf108}soli
+Dialogue: 0,0:04:02.36,0:04:06.72,Karaoke,,0,0,0,,{\k100}{\kf112}Ognuno {\kf34}nella {\kf38}sua {\kf122}direzione
+Dialogue: 0,0:04:07.02,0:04:10.78,Karaoke,,0,0,0,,{\k100}{\kf140}Da {\kf106}soli
+Dialogue: 0,0:04:09.48,0:04:13.96,Karaoke,,0,0,0,,{\k100}{\kf58}In {\kf28}una {\kf74}città {\kf28}che {\kf44}non {\kf32}è {\kf54}nostra
+Dialogue: 0,0:04:12.66,0:04:17.88,Karaoke,,0,0,0,,{\k100}{\kf288}Da {\kf104}soli
+Dialogue: 0,0:04:16.58,0:04:21.38,Karaoke,,0,0,0,,{\k100}{\kf76}Non {\kf28}è {\kf12}la {\kf44}fine {\kf76}di {\kf114}niente
+Dialogue: 0,0:04:20.08,0:04:25.02,Karaoke,,0,0,0,,{\k100}{\kf258}Da {\kf106}soli
+Dialogue: 0,0:04:23.72,0:04:30.40,Karaoke,,0,0,0,,{\k100}{\kf180}È {\kf276}solo {\kf82}oggi
+Dialogue: 0,0:04:29.10,0:04:33.66,Karaoke,,0,0,0,,{\k100}{\kf248}Solo {\kf78}oggi
+Dialogue: 0,0:04:37.22,0:04:40.86,Karaoke,,0,0,0,,{\k100}{\kf140}Solo {\kf94}oggi...
+Dialogue: 0,0:04:42.62,0:04:45.96,Karaoke,,0,0,0,,{\k100}{\kf140}Domani {\kf64}vediamo...

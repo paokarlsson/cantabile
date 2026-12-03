@@ -1,0 +1,12 @@
+{
+ "luckor": [
+  {
+   "tid": "03:48.70",
+   "bedomning": "inte sång",
+   "efter_rad": 57,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" i slutet av låten efter sista raden är en typisk Whisper-hallucination i tystnad eller utklingande musik. Det finns inte i texten och passar inte låten."
+  }
+ ],
+ "svaga_rader": []
+}

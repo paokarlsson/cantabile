@@ -1,0 +1,8 @@
+Che cosa fai: 139/147 ord hörda av Whisper (94 %).
+
+Rader där de flesta ord fick gissade tider – lyssna på dem:
+  [00:28.84] Oh-oh, oh-oh   (0/2 ord hörda)
+  [02:08.48] Oh-oh, oh-oh   (0/2 ord hörda)
+
+Whisper hörde sång som inte finns i texten (saknas en refräng?):
+  [02:23.32] Oh oh oh oh oh oh oh oh Because I'm fine

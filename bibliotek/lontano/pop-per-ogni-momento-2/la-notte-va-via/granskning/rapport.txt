@@ -1,0 +1,11 @@
+La notte va via: 209/229 ord hörda av Whisper (91 %).
+
+Rader där de flesta ord fick gissade tider – lyssna på dem:
+  [00:00.00] Oh-oh-oh   (0/1 ord hörda)
+  [00:01.62] Oh-oh-oh   (0/1 ord hörda)
+  [00:23.00] Oh-oh-oh   (0/1 ord hörda)
+  [03:11.42] Oh-oh-oh   (0/1 ord hörda)
+  [03:18.10] Oh-oh-oh   (0/1 ord hörda)
+
+Whisper hörde sång som inte finns i texten (saknas en refräng?):
+  [00:04.98] notte va via Oh -oh -oh, la

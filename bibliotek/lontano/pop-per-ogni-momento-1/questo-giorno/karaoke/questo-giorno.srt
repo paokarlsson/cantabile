@@ -1,0 +1,103 @@
+1
+00:00:09,100 --> 00:00:11,280
+Questo giorno è bello
+
+2
+00:00:11,280 --> 00:00:15,040
+Il caffè è caldo
+
+3
+00:00:15,040 --> 00:00:19,320
+Tu sei qui, e io sono felice
+
+4
+00:00:19,320 --> 00:00:22,500
+Ma il giorno non è grande, è piccolo
+
+5
+00:00:22,500 --> 00:00:26,800
+Un giorno, solo un giorno
+
+6
+00:00:26,800 --> 00:00:31,080
+Come stai? Io sto bene, adesso
+
+7
+00:00:31,080 --> 00:00:35,480
+Questo giorno, questo giorno
+
+8
+00:00:35,580 --> 00:00:37,660
+Tu e io, qui
+
+9
+00:00:37,660 --> 00:00:42,840
+Questo giorno, questo giorno
+
+10
+00:00:43,060 --> 00:00:45,520
+Non è molto, ma è bello
+
+11
+00:00:45,520 --> 00:00:48,640
+La casa è calda
+
+12
+00:00:48,660 --> 00:00:52,620
+Tu parli, io capisco
+
+13
+00:00:52,620 --> 00:00:56,380
+Un caffè, un pane, e noi
+
+14
+00:00:57,760 --> 00:01:00,040
+Ma il giorno è poco
+
+15
+00:01:00,200 --> 00:01:04,020
+Un giorno, solo un giorno
+
+16
+00:01:04,020 --> 00:01:07,620
+Come stai? Io sto bene, adesso
+
+17
+00:01:08,800 --> 00:01:12,720
+Questo giorno, questo giorno
+
+18
+00:01:12,860 --> 00:01:14,820
+Tu e io, qui
+
+19
+00:01:16,080 --> 00:01:20,060
+Questo giorno, questo giorno
+
+20
+00:01:20,320 --> 00:01:22,700
+Non è molto, ma è bello
+
+21
+00:01:22,700 --> 00:01:26,240
+Uno, due, tre
+
+22
+00:01:26,240 --> 00:01:29,160
+I giorni sono piccoli
+
+23
+00:01:29,160 --> 00:01:35,140
+Ma questo, questo è mio
+
+24
+00:01:49,000 --> 00:01:53,580
+Questo giorno, questo giorno
+
+25
+00:01:53,580 --> 00:01:55,760
+Tu e io, qui
+
+26
+00:01:55,760 --> 00:01:59,680
+Tu e io, qui

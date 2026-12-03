@@ -1,0 +1,39 @@
+{
+ "luckor": [
+  {
+   "tid": "03:03.12",
+   "bedomning": "säker",
+   "efter_rad": 44,
+   "forslag": [
+    "Noi",
+    "Noi",
+    "Noi"
+   ],
+   "motivering": "Båda lyssningarna hör tre \"noi\" (utan ledtråd hör den dessutom slutet av rad 44, \"da dire\"). \"Noi\" finns redan som rad i texten, och upprepningen passar med outrots \"Noi\"-rader."
+  },
+  {
+   "tid": "03:27.86",
+   "bedomning": "inte sång",
+   "efter_rad": 47,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" i slutet av spåret, efter sista sångraden, är en typisk påhittad Whisper-fras i tystnad eller utklingande musik."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 9,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden är tio sekunder lång, så slutet hålls troligen ut eller går över i musik. Raderna runt omkring hörs fullt, och Whisper hörde inget annat där."
+  },
+  {
+   "rad": 38,
+   "bedomning": "sjungs nog inte",
+   "motivering": "Raden är bara en platshållare (\"...\") utan riktig text, och Whisper hörde ingenting mellan 2:42 och 2:45. Den bör tas bort eller ersättas med det som faktiskt sjungs."
+  },
+  {
+   "rad": 41,
+   "bedomning": "oklart",
+   "motivering": "Raden har bara 0,3 sekunder mellan \"Dopo tutto\" och \"Stasera\" och hördes inte. Mönstret \"Noi\" + rad gör den rimlig, men det korta utrymmet tyder på att den kanske inte sjungs just där."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+[Script Info]
+Title: Due luci nella notte
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.50,0:00:07.16,Karaoke,,0,0,0,,{\k100}{\kf68}Piano, {\kf68}piano
+Dialogue: 0,0:00:05.86,0:00:10.46,Karaoke,,0,0,0,,{\k100}{\kf140}Io {\kf16}ti {\kf116}sento {\kf58}ancora
+Dialogue: 0,0:00:09.16,0:00:14.28,Karaoke,,0,0,0,,{\k100}{\kf284}Nella {\kf98}notte
+Dialogue: 0,0:00:29.52,0:00:33.64,Karaoke,,0,0,0,,{\k100}{\kf96}Tu {\kf30}sei {\kf20}qui, {\kf18}ma {\kf24}sei {\kf94}lontana
+Dialogue: 0,0:00:32.52,0:00:36.62,Karaoke,,0,0,0,,{\k100}{\kf172}Parli {\kf20}poco {\kf48}con {\kf40}me
+Dialogue: 0,0:00:36.36,0:00:40.66,Karaoke,,0,0,0,,{\k100}{\kf96}La {\kf28}tua {\kf42}voce {\kf2}è {\kf24}come {\kf30}il {\kf78}vento
+Dialogue: 0,0:00:39.36,0:00:43.44,Karaoke,,0,0,0,,{\k100}{\kf62}Va {\kf50}via {\kf106}piano {\kf36}da {\kf24}me
+Dialogue: 0,0:00:43.32,0:00:47.30,Karaoke,,0,0,0,,{\k100}{\kf96}Io {\kf18}ti {\kf56}guardo {\kf24}ogni {\kf74}sera
+Dialogue: 0,0:00:46.00,0:00:50.40,Karaoke,,0,0,0,,{\k100}{\kf148}Ma {\kf26}non {\kf38}so {\kf46}cosa {\kf52}dire
+Dialogue: 0,0:00:50.30,0:00:54.16,Karaoke,,0,0,0,,{\k100}{\kf96}Nella {\kf50}stessa {\kf28}casa {\kf82}insieme
+Dialogue: 0,0:00:52.86,0:00:57.32,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf86}non {\kf50}posso {\kf178}capire
+Dialogue: 0,0:00:56.02,0:01:01.40,Karaoke,,0,0,0,,{\k100}{\kf220}Dimmi {\kf28}adesso {\kf44}cosa {\kf116}senti
+Dialogue: 0,0:01:00.10,0:01:05.26,Karaoke,,0,0,0,,{\k100}{\kf104}Perché {\kf38}tutto {\kf114}cambia {\kf130}così?
+Dialogue: 0,0:01:03.96,0:01:08.82,Karaoke,,0,0,0,,{\k100}{\kf126}Oh-oh, {\kf160}resta {\kf20}con {\kf50}me
+Dialogue: 0,0:01:07.88,0:01:12.28,Karaoke,,0,0,0,,{\k100}{\kf92}Oh-oh, {\kf74}non {\kf76}andare {\kf68}via
+Dialogue: 0,0:01:10.98,0:01:16.06,Karaoke,,0,0,0,,{\k100}{\kf106}Anche {\kf50}se {\kf28}il {\kf80}tempo {\kf94}cambia {\kf20}noi
+Dialogue: 0,0:01:15.28,0:01:19.50,Karaoke,,0,0,0,,{\k100}{\kf74}Io {\kf16}ti {\kf96}porto {\kf38}ancora {\kf68}qui
+Dialogue: 0,0:01:18.20,0:01:22.50,Karaoke,,0,0,0,,{\k100}{\kf150}Oh-oh, {\kf90}guardami {\kf60}adesso
+Dialogue: 0,0:01:21.68,0:01:26.26,Karaoke,,0,0,0,,{\k100}{\kf126}Oh-oh, {\kf166}parlami {\kf36}ancora
+Dialogue: 0,0:01:24.96,0:01:30.48,Karaoke,,0,0,0,,{\k100}{\kf58}Siamo {\kf80}due {\kf124}luci {\kf34}nella {\kf126}notte
+Dialogue: 0,0:01:29.18,0:01:33.18,Karaoke,,0,0,0,,{\k100}{\kf76}Che {\kf26}non {\kf92}brillano {\kf76}più
+Dialogue: 0,0:01:33.54,0:01:39.10,Karaoke,,0,0,0,,{\k100}{\kf140}La {\kf140}mattina {\kf44}fai {\kf102}colazione
+Dialogue: 0,0:01:37.92,0:01:42.26,Karaoke,,0,0,0,,{\k100}{\kf126}Poi {\kf56}lavori {\kf32}fino {\kf18}a {\kf72}tardi
+Dialogue: 0,0:01:41.86,0:01:46.00,Karaoke,,0,0,0,,{\k100}{\kf70}Io {\kf68}cammino {\kf22}nella {\kf124}pioggia
+Dialogue: 0,0:01:44.70,0:01:49.16,Karaoke,,0,0,0,,{\k100}{\kf132}Con {\kf22}i {\kf42}nostri {\kf44}vecchi {\kf76}giorni
+Dialogue: 0,0:01:47.86,0:01:52.88,Karaoke,,0,0,0,,{\k100}{\kf154}Le {\kf92}fotografie {\kf18}sul {\kf108}tavolo
+Dialogue: 0,0:01:51.58,0:01:55.74,Karaoke,,0,0,0,,{\k100}{\kf164}Parlano {\kf28}più {\kf38}di {\kf56}noi
+Dialogue: 0,0:01:54.44,0:01:59.40,Karaoke,,0,0,0,,{\k100}{\kf176}Ma {\kf18}il {\kf56}silenzio {\kf28}nella {\kf88}stanza
+Dialogue: 0,0:01:58.10,0:02:02.48,Karaoke,,0,0,0,,{\k100}{\kf76}Fa {\kf46}più {\kf136}rumore {\kf50}ormai
+Dialogue: 0,0:02:01.18,0:02:06.48,Karaoke,,0,0,0,,{\k100}{\kf216}Dimmi {\kf28}adesso {\kf44}cosa {\kf112}senti
+Dialogue: 0,0:02:05.18,0:02:10.76,Karaoke,,0,0,0,,{\k100}{\kf100}Perché {\kf42}tutto {\kf206}cambia {\kf80}così?
+Dialogue: 0,0:02:09.46,0:02:13.92,Karaoke,,0,0,0,,{\k100}{\kf2}Oh-oh, {\kf248}resta {\kf16}con {\kf50}me
+Dialogue: 0,0:02:12.62,0:02:17.34,Karaoke,,0,0,0,,{\k100}{\kf42}Oh-oh, {\kf160}non {\kf72}andare {\kf68}via
+Dialogue: 0,0:02:16.04,0:02:21.36,Karaoke,,0,0,0,,{\k100}{\kf110}Anche {\kf52}se {\kf22}il {\kf84}tempo {\kf96}cambia {\kf38}noi
+Dialogue: 0,0:02:20.40,0:02:24.60,Karaoke,,0,0,0,,{\k100}{\kf72}Io {\kf16}ti {\kf94}porto {\kf36}ancora {\kf72}qui
+Dialogue: 0,0:02:23.30,0:02:27.70,Karaoke,,0,0,0,,{\k100}{\kf2}Oh-oh, {\kf240}guardami {\kf68}adesso
+Dialogue: 0,0:02:26.40,0:02:30.94,Karaoke,,0,0,0,,{\k100}{\kf70}Oh-oh, {\kf214}parlami {\kf40}ancora
+Dialogue: 0,0:02:29.64,0:02:35.54,Karaoke,,0,0,0,,{\k100}{\kf122}Siamo {\kf54}due {\kf124}luci {\kf36}nella {\kf124}notte
+Dialogue: 0,0:02:34.24,0:02:38.24,Karaoke,,0,0,0,,{\k100}{\kf76}Che {\kf30}non {\kf90}brillano {\kf74}più
+Dialogue: 0,0:02:50.26,0:02:53.92,Karaoke,,0,0,0,,{\k100}{\kf104}Forse {\kf8}un {\kf28}giorno {\kf96}capirai
+Dialogue: 0,0:02:52.62,0:02:57.46,Karaoke,,0,0,0,,{\k100}{\kf200}Quanto {\kf56}manca {\kf34}dentro {\kf64}noi
+Dialogue: 0,0:02:56.16,0:03:00.92,Karaoke,,0,0,0,,{\k100}{\kf178}Io {\kf22}non {\kf62}voglio {\kf20}un'altra {\kf64}vita
+Dialogue: 0,0:02:59.62,0:03:04.06,Karaoke,,0,0,0,,{\k100}{\kf172}Io {\kf66}volevo {\kf28}solo {\kf48}te
+Dialogue: 0,0:03:02.76,0:03:08.66,Karaoke,,0,0,0,,{\k100}{\kf236}Oh-oh, {\kf140}resta {\kf32}con {\kf52}me
+Dialogue: 0,0:03:07.36,0:03:12.36,Karaoke,,0,0,0,,{\k100}{\kf32}Oh-oh, {\kf218}almeno {\kf120}stanotte
+Dialogue: 0,0:03:11.06,0:03:16.48,Karaoke,,0,0,0,,{\k100}{\kf90}Anche {\kf48}se {\kf66}siamo {\kf92}già {\kf116}lontani
+Dialogue: 0,0:03:15.42,0:03:21.00,Karaoke,,0,0,0,,{\k100}{\kf70}Io {\kf20}ti {\kf88}sento {\kf130}ancora {\kf120}qui
+Dialogue: 0,0:03:31.04,0:03:35.26,Karaoke,,0,0,0,,{\k100}{\kf160}Piano, {\kf132}piano
+Dialogue: 0,0:03:34.14,0:03:40.04,Karaoke,,0,0,0,,{\k100}{\kf142}Tu {\kf102}vai {\kf84}via {\kf86}da {\kf46}me

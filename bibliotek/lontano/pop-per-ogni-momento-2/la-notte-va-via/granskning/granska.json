@@ -1,0 +1,64 @@
+{
+ "luckor": [
+  {
+   "tid": "00:00.00",
+   "bedomning": "trolig",
+   "efter_rad": -1,
+   "forslag": [],
+   "motivering": "Luckan sammanfaller med rad 0–1 (Oh-oh-oh) som redan finns i texten. Bara lyssningen med ledtråd hörde något, och med låg säkerhet, så inget ska läggas till."
+  },
+  {
+   "tid": "00:04.98",
+   "bedomning": "trolig",
+   "efter_rad": 2,
+   "forslag": [
+    "Oh-oh-oh",
+    "La notte va via"
+   ],
+   "motivering": "Rad 2 är 20 s lång, så introt upprepar troligen \"La notte va via\" med Oh-oh-oh emellan. Båda lyssningarna hörde \"la notte va via\" (\"avvia\" är en felhörning), men bara lyssningen med ledtråd hörde Oh-oh-oh."
+  },
+  {
+   "tid": "00:23.00",
+   "bedomning": "säker",
+   "efter_rad": 3,
+   "forslag": [
+    "La notte va via"
+   ],
+   "motivering": "Båda lyssningarna hörde \"la notte va via\" direkt före \"Tu prendi sempre questo autobus\", och med ledtråd även med Oh-oh-oh före. Det är en upprepning av introraden efter rad 3."
+  },
+  {
+   "tid": "01:21.56",
+   "bedomning": "säker",
+   "efter_rad": 19,
+   "forslag": [],
+   "motivering": "Lyssningen utan ledtråd hörde \"Oh oh oh, resta qui\", alltså rad 20 som redan står på rätt plats. Inget behöver läggas till."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "oklart",
+   "motivering": "Bara ett svagt \"Oh-oh-oh\" hördes, och bara med ledtråd. Utan ledtråd hördes inget alls."
+  },
+  {
+   "rad": 1,
+   "bedomning": "oklart",
+   "motivering": "Whisper hörde bara ett enda Oh-oh-oh i början. Det är osäkert om det sjungs två gånger."
+  },
+  {
+   "rad": 3,
+   "bedomning": "sjungs nog",
+   "motivering": "Med ledtråd hördes \"Oh-oh-oh, la notte va via\" med hög säkerhet just här."
+  },
+  {
+   "rad": 52,
+   "bedomning": "sjungs nog",
+   "motivering": "Outrot speglar introt, där Oh-oh-oh och \"La notte va via\" hörs ihop, och rad 53 hördes tydligt."
+  },
+  {
+   "rad": 54,
+   "bedomning": "oklart",
+   "motivering": "Raden är bara 0,6 s lång och ligger sist. Det går inte att avgöra om det sjungs eller om det bara är musik som klingar ut."
+  }
+ ]
+}

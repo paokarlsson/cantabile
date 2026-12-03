@@ -1,0 +1,42 @@
+[Script Info]
+Title: Casa mia
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.18,0:00:14.78,Karaoke,,0,0,0,,{\k100}{\kf84}Casa {\kf52}mia {\kf14}è {\kf80}piccola
+Dialogue: 0,0:00:13.48,0:00:18.38,Karaoke,,0,0,0,,{\k100}{\kf120}La {\kf74}mamma {\kf2}è {\kf36}lì. {\kf34}Il {\kf50}papà {\kf2}è {\kf42}lì
+Dialogue: 0,0:00:17.08,0:00:23.80,Karaoke,,0,0,0,,{\k100}{\kf126}Io {\kf20}non {\kf36}sono {\kf52}lì, {\kf244}sono {\kf64}qui
+Dialogue: 0,0:00:22.50,0:00:29.10,Karaoke,,0,0,0,,{\k100}{\kf370}Qui {\kf8}è {\kf42}bello, {\kf20}ma {\kf12}è {\kf78}freddo
+Dialogue: 0,0:00:29.30,0:00:33.00,Karaoke,,0,0,0,,{\k100}{\kf108}Qui {\kf108}parlo {\kf24}poco
+Dialogue: 0,0:00:32.08,0:00:38.58,Karaoke,,0,0,0,,{\k100}{\kf66}Qui {\kf28}non {\kf26}ho {\kf14}la {\kf62}mamma, {\kf208}non {\kf26}ho {\kf10}il {\kf80}papà
+Dialogue: 0,0:00:39.06,0:00:42.84,Karaoke,,0,0,0,,{\k100}{\kf108}Dove {\kf8}è {\kf30}casa {\kf102}mia?
+Dialogue: 0,0:00:42.60,0:00:46.86,Karaoke,,0,0,0,,{\k100}{\kf108}Dove {\kf18}è {\kf38}casa {\kf132}mia?
+Dialogue: 0,0:00:47.14,0:00:51.40,Karaoke,,0,0,0,,{\k100}{\kf54}Casa {\kf82}mia, {\kf90}casa {\kf70}mia
+Dialogue: 0,0:00:50.24,0:00:54.88,Karaoke,,0,0,0,,{\k100}{\kf74}Io {\kf38}sono {\kf50}lì, {\kf52}ma {\kf50}sono {\kf70}qui
+Dialogue: 0,0:00:53.58,0:00:58.58,Karaoke,,0,0,0,,{\k100}{\kf126}Casa {\kf80}mia, {\kf96}casa {\kf68}mia
+Dialogue: 0,0:00:57.44,0:01:03.68,Karaoke,,0,0,0,,{\k100}{\kf80}È {\kf124}piccola, {\kf236}ma {\kf18}è {\kf36}mia
+Dialogue: 0,0:01:02.38,0:01:11.32,Karaoke,,0,0,0,,{\k100}{\kf146}La {\kf554}città {\kf10}è {\kf54}grande
+Dialogue: 0,0:01:10.24,0:01:15.14,Karaoke,,0,0,0,,{\k100}{\kf202}Io {\kf48}sono {\kf110}piccolo
+Dialogue: 0,0:01:13.84,0:01:19.18,Karaoke,,0,0,0,,{\k100}{\kf170}Un {\kf62}caffè, {\kf26}una {\kf66}strada, {\kf16}un {\kf28}nome {\kf36}nuovo
+Dialogue: 0,0:01:17.88,0:01:21.64,Karaoke,,0,0,0,,{\k100}{\kf38}Ma {\kf22}la {\kf42}casa {\kf52}non {\kf48}è {\kf44}qui
+Dialogue: 0,0:01:22.08,0:01:25.80,Karaoke,,0,0,0,,{\k100}{\kf128}Dove {\kf12}è {\kf32}casa {\kf70}mia?
+Dialogue: 0,0:01:25.76,0:01:30.02,Karaoke,,0,0,0,,{\k100}{\kf118}Dove {\kf18}è {\kf40}casa {\kf120}mia?
+Dialogue: 0,0:01:29.60,0:01:34.56,Karaoke,,0,0,0,,{\k100}{\kf120}Casa {\kf84}mia, {\kf94}casa {\kf68}mia
+Dialogue: 0,0:01:33.44,0:01:38.04,Karaoke,,0,0,0,,{\k100}{\kf74}Io {\kf42}sono {\kf42}lì, {\kf54}ma {\kf46}sono {\kf72}qui
+Dialogue: 0,0:01:36.74,0:01:41.70,Karaoke,,0,0,0,,{\k100}{\kf136}Casa {\kf72}mia, {\kf92}casa {\kf66}mia
+Dialogue: 0,0:01:40.62,0:01:46.86,Karaoke,,0,0,0,,{\k100}{\kf76}È {\kf128}piccola, {\kf230}ma {\kf26}è {\kf34}mia
+Dialogue: 0,0:02:08.92,0:02:13.92,Karaoke,,0,0,0,,{\k100}{\kf136}Mamma, {\kf68}papà, {\kf114}come {\kf52}state?
+Dialogue: 0,0:02:12.62,0:02:18.04,Karaoke,,0,0,0,,{\k100}{\kf106}Io {\kf32}sto {\kf106}bene. {\kf52}Sto {\kf116}bene
+Dialogue: 0,0:02:16.88,0:02:22.90,Karaoke,,0,0,0,,{\k100}{\kf302}Ma {\kf48}mi {\kf122}dispiace
+Dialogue: 0,0:02:23.54,0:02:28.44,Karaoke,,0,0,0,,{\k100}{\kf114}Casa {\kf76}mia, {\kf90}casa {\kf80}mia
+Dialogue: 0,0:02:27.26,0:02:31.80,Karaoke,,0,0,0,,{\k100}{\kf70}Io {\kf38}sono {\kf52}lì, {\kf48}ma {\kf46}sono {\kf70}qui
+Dialogue: 0,0:02:30.50,0:02:35.40,Karaoke,,0,0,0,,{\k100}{\kf140}Casa {\kf66}mia, {\kf92}casa {\kf62}mia
+Dialogue: 0,0:02:34.46,0:02:40.98,Karaoke,,0,0,0,,{\k100}{\kf64}A {\kf160}presto. {\kf50}A {\kf248}presto

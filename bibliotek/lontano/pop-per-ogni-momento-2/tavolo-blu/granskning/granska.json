@@ -1,0 +1,33 @@
+{
+ "luckor": [
+  {
+   "tid": "00:01.86",
+   "bedomning": "osäker",
+   "efter_rad": -1,
+   "forslag": [],
+   "motivering": "Luckan sammanfaller exakt med rad 0–1 (Oh-oh-oh) som redan finns i texten, så inget nytt behöver läggas till. Utan ledtråd hörde Whisper bara \"Musica\", ett typiskt tecken på instrumentalt intro, och med ledtråd upprepade Whisper bara texten med låg säkerhet."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "oklart",
+   "motivering": "Utan ledtråd hörde Whisper bara \"Musica\", vilket tyder på musik. Men Whisper missar \"Oh-oh-oh\" genomgående även i refrängerna, så det kan ändå sjungas."
+  },
+  {
+   "rad": 1,
+   "bedomning": "oklart",
+   "motivering": "Samma som rad 0: introt kan vara rent instrumentalt (\"Musica\"), men Whisper brukar ändå inte uppfatta vokaliseringar som \"Oh-oh-oh\"."
+  },
+  {
+   "rad": 52,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ligger i outrot mellan rader med \"Casa mia\" som hördes helt. Whisper missar \"Oh-oh-oh\" i alla refränger, så det är troligen bara en vokalisering som inte uppfattas."
+  },
+  {
+   "rad": 54,
+   "bedomning": "sjungs nog",
+   "motivering": "Som rad 52: den omges av helt hörda \"Casa mia\"-rader i ett upprepat outro-mönster, och \"Oh-oh-oh\" uppfattas genomgående dåligt av Whisper."
+  }
+ ]
+}

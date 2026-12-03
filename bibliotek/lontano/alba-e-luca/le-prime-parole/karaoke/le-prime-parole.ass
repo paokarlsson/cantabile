@@ -1,0 +1,63 @@
+[Script Info]
+Title: Le prime parole
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.34,0:00:10.28,Karaoke,,0,0,0,,{\k100}{\kf92}Lei {\kf24}è {\kf62}seduta {\kf94}vicino {\kf14}alla {\kf78}cucina
+Dialogue: 0,0:00:08.98,0:00:13.62,Karaoke,,0,0,0,,{\k100}{\kf86}Un {\kf40}libro {\kf70}aperto, {\kf12}un {\kf64}bicchiere {\kf16}di {\kf46}vino
+Dialogue: 0,0:00:12.32,0:00:17.06,Karaoke,,0,0,0,,{\k100}{\kf122}Io {\kf42}porto {\kf8}il {\kf42}dolce, {\kf14}non {\kf20}lo {\kf58}faccio {\kf38}mai
+Dialogue: 0,0:00:15.76,0:00:20.50,Karaoke,,0,0,0,,{\k100}{\kf62}Ma {\kf60}stasera {\kf16}è {\kf86}diverso {\kf14}e {\kf18}non {\kf32}so {\kf56}perché
+Dialogue: 0,0:00:19.20,0:00:22.94,Karaoke,,0,0,0,,{\k100}{\kf104}Mi {\kf48}chiede {\kf22}cosa {\kf70}leggo
+Dialogue: 0,0:00:21.64,0:00:28.38,Karaoke,,0,0,0,,{\k100}{\kf76}Rispondo {\kf22}in {\kf82}italiano, {\kf38}lui {\kf24}non {\kf202}capisce {\kf100}l'accento
+Dialogue: 0,0:00:27.08,0:00:31.84,Karaoke,,0,0,0,,{\k100}{\kf92}Dice {\kf92}"francese?", {\kf34}io {\kf42}dico {\kf86}"svedese"
+Dialogue: 0,0:00:30.54,0:00:36.36,Karaoke,,0,0,0,,{\k100}{\kf72}E {\kf48}lui {\kf20}mi {\kf52}guarda {\kf24}come {\kf36}se {\kf112}parlassi {\kf88}cinese
+Dialogue: 0,0:00:35.06,0:00:39.54,Karaoke,,0,0,0,,{\k100}{\kf116}Non {\kf48}è {\kf154}perfetto
+Dialogue: 0,0:00:38.28,0:00:42.62,Karaoke,,0,0,0,,{\k100}{\kf58}Le {\kf52}parole {\kf46}sono {\kf30}un {\kf16}po' {\kf102}sbagliate
+Dialogue: 0,0:00:41.32,0:00:46.18,Karaoke,,0,0,0,,{\k100}{\kf162}Ma {\kf86}qualcosa {\kf46}è {\kf62}giusto
+Dialogue: 0,0:00:44.88,0:00:47.74,Karaoke,,0,0,0,,{\k100}{\kf52}Le {\kf40}prime {\kf64}parole
+Dialogue: 0,0:00:46.92,0:00:53.42,Karaoke,,0,0,0,,{\k100}{\kf120}Non {\kf32}sai {\kf34}ancora {\kf66}cosa {\kf268}diventeranno
+Dialogue: 0,0:00:52.12,0:00:54.90,Karaoke,,0,0,0,,{\k100}{\kf50}Le {\kf34}prime {\kf64}parole
+Dialogue: 0,0:00:53.60,0:00:59.20,Karaoke,,0,0,0,,{\k100}{\kf146}Sono {\kf50}sempre {\kf42}un {\kf24}po' {\kf58}strane, {\kf6}un {\kf44}po' {\kf60}belle
+Dialogue: 0,0:00:58.90,0:01:02.48,Karaoke,,0,0,0,,{\k100}{\kf74}Come {\kf22}un {\kf30}passo {\kf34}nel {\kf68}buio
+Dialogue: 0,0:01:01.18,0:01:06.10,Karaoke,,0,0,0,,{\k100}{\kf178}Che {\kf42}trova {\kf12}il {\kf130}pavimento
+Dialogue: 0,0:01:06.22,0:01:09.48,Karaoke,,0,0,0,,{\k100}{\kf74}Le {\kf38}prime {\kf84}parole
+Dialogue: 0,0:01:08.18,0:01:13.36,Karaoke,,0,0,0,,{\k100}{\kf198}E {\kf20}già {\kf22}non {\kf50}voglio {\kf14}che {\kf84}finisca
+Dialogue: 0,0:01:13.98,0:01:18.26,Karaoke,,0,0,0,,{\k100}{\kf74}Vuoi {\kf14}un {\kf64}caffè?, {\kf38}No, {\kf38}dopo {\kf18}le {\kf26}sei {\kf26}no
+Dialogue: 0,0:01:16.96,0:01:22.22,Karaoke,,0,0,0,,{\k100}{\kf54}È {\kf26}la {\kf52}cosa {\kf28}meno {\kf98}italiana {\kf24}che {\kf8}ho {\kf106}sentito
+Dialogue: 0,0:01:20.92,0:01:25.94,Karaoke,,0,0,0,,{\k100}{\kf100}Lei {\kf86}ride, {\kf40}un {\kf50}vero {\kf96}sorriso
+Dialogue: 0,0:01:24.64,0:01:30.00,Karaoke,,0,0,0,,{\k100}{\kf72}E {\kf32}io {\kf82}dimentico {\kf42}cosa {\kf120}volevo {\kf58}dire
+Dialogue: 0,0:01:28.70,0:01:33.06,Karaoke,,0,0,0,,{\k100}{\kf118}Dice {\kf66}qualcosa {\kf60}sui {\kf24}miei {\kf38}occhi
+Dialogue: 0,0:01:31.76,0:01:34.94,Karaoke,,0,0,0,,{\k100}{\kf48}Troppo, {\kf42}troppo {\kf98}presto
+Dialogue: 0,0:01:33.64,0:01:38.08,Karaoke,,0,0,0,,{\k100}{\kf126}Divento {\kf48}rossa, {\kf34}pago {\kf12}e {\kf38}vado {\kf56}via
+Dialogue: 0,0:01:36.78,0:01:41.62,Karaoke,,0,0,0,,{\k100}{\kf126}Ma {\kf22}sul {\kf74}treno {\kf76}sorrido {\kf56}ancora
+Dialogue: 0,0:01:43.44,0:01:47.88,Karaoke,,0,0,0,,{\k100}{\kf112}Non {\kf52}è {\kf150}perfetto
+Dialogue: 0,0:01:46.64,0:01:51.02,Karaoke,,0,0,0,,{\k100}{\kf60}Le {\kf52}parole {\kf46}sono {\kf24}un {\kf20}po' {\kf106}sbagliate
+Dialogue: 0,0:01:49.72,0:01:54.52,Karaoke,,0,0,0,,{\k100}{\kf150}Ma {\kf94}qualcosa {\kf48}è {\kf58}giusto
+Dialogue: 0,0:01:53.22,0:01:56.06,Karaoke,,0,0,0,,{\k100}{\kf54}Le {\kf32}prime {\kf68}parole
+Dialogue: 0,0:01:54.76,0:02:01.70,Karaoke,,0,0,0,,{\k100}{\kf106}Non {\kf96}sai {\kf36}ancora {\kf66}cosa {\kf260}diventeranno
+Dialogue: 0,0:02:00.40,0:02:03.28,Karaoke,,0,0,0,,{\k100}{\kf60}Le {\kf34}prime {\kf64}parole
+Dialogue: 0,0:02:01.98,0:02:07.56,Karaoke,,0,0,0,,{\k100}{\kf152}Sono {\kf48}sempre {\kf40}un {\kf24}po' {\kf56}strane, {\kf10}un {\kf42}po' {\kf56}belle
+Dialogue: 0,0:02:06.26,0:02:10.92,Karaoke,,0,0,0,,{\k100}{\kf172}Come {\kf34}un {\kf26}passo {\kf36}nel {\kf68}buio
+Dialogue: 0,0:02:09.62,0:02:14.22,Karaoke,,0,0,0,,{\k100}{\kf172}Che {\kf46}trova {\kf14}il {\kf98}pavimento
+Dialogue: 0,0:02:14.38,0:02:17.72,Karaoke,,0,0,0,,{\k100}{\kf102}Le {\kf38}prime {\kf64}parole
+Dialogue: 0,0:02:17.50,0:02:21.82,Karaoke,,0,0,0,,{\k100}{\kf106}E {\kf24}già {\kf28}non {\kf48}voglio {\kf14}che {\kf82}finisca
+Dialogue: 0,0:02:20.52,0:02:27.74,Karaoke,,0,0,0,,{\k100}{\kf246}(Alba) {\kf106}Venti {\kf90}minuti, {\kf116}sembravano {\kf34}due
+Dialogue: 0,0:02:26.44,0:02:31.60,Karaoke,,0,0,0,,{\k100}{\kf118}(Luca) {\kf8}Il {\kf18}mio {\kf70}collega {\kf42}mi {\kf130}guardava
+Dialogue: 0,0:02:30.30,0:02:35.32,Karaoke,,0,0,0,,{\k100}{\kf2}(Alba) {\kf48}Ho {\kf58}preso {\kf12}il {\kf80}treno {\kf42}delle {\kf130}dieci
+Dialogue: 0,0:02:34.02,0:02:38.80,Karaoke,,0,0,0,,{\k100}{\kf2}(Luca) {\kf54}E {\kf32}non {\kf22}ho {\kf60}lavato {\kf14}i {\kf38}piatti {\kf46}quella {\kf80}sera
+Dialogue: 0,0:02:37.50,0:02:41.22,Karaoke,,0,0,0,,{\k100}{\kf146}Le {\kf34}prime {\kf62}parole
+Dialogue: 0,0:02:39.92,0:02:47.04,Karaoke,,0,0,0,,{\k100}{\kf186}Adesso {\kf20}so {\kf58}cosa {\kf50}sono {\kf268}diventate
+Dialogue: 0,0:02:45.74,0:02:48.52,Karaoke,,0,0,0,,{\k100}{\kf50}Le {\kf28}prime {\kf70}parole
+Dialogue: 0,0:02:47.22,0:02:53.16,Karaoke,,0,0,0,,{\k100}{\kf162}Erano {\kf78}strane, {\kf114}erano {\kf110}belle
+Dialogue: 0,0:02:52.70,0:02:56.26,Karaoke,,0,0,0,,{\k100}{\kf70}Come {\kf16}un {\kf34}passo {\kf34}nel {\kf72}buio
+Dialogue: 0,0:02:54.96,0:02:59.38,Karaoke,,0,0,0,,{\k100}{\kf168}Che {\kf18}ha {\kf86}trovato {\kf40}te
+Dialogue: 0,0:02:58.08,0:03:03.16,Karaoke,,0,0,0,,{\k100}{\kf220}Le {\kf84}prime {\kf74}parole
+Dialogue: 0,0:03:01.86,0:03:07.04,Karaoke,,0,0,0,,{\k100}{\kf312}Erano {\kf36}già {\kf40}tutto

@@ -1,0 +1,38 @@
+# Bygger karaokespelaren och publicerar den på GitHub Pages vid varje push till main.
+# Kräver en gång: Settings → Pages → Source: "GitHub Actions".
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # bara standardbiblioteket behövs; ljudet (drive/) finns inte i repot och behövs inte
+      - run: python3 spelare.py --bygg _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publicera:
+    needs: bygg
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicera.outputs.page_url }}
+    steps:
+      - id: publicera
+        uses: actions/deploy-pages@v4

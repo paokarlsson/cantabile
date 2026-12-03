@@ -1,0 +1,155 @@
+:root {
+  --platta: #4a4038;
+  --farg: #6b5a3f;
+  --ljus: #ffe6b0;
+  --accent: #ffd166;
+  --bild: none;
+  font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #0a0a0d; color: #fff; overflow: hidden; }
+button, input { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; }
+body.lugn { cursor: none; }
+
+/* ---------- ramen runt rullen ---------- */
+.ui { transition: opacity .5s, transform .5s; }
+body.lugn .ui { opacity: 0; pointer-events: none; }
+body.lugn .topp { transform: translateY(-8px); }
+body.lugn .kontroll { transform: translateY(8px); }
+
+.topp { position: fixed; z-index: 10; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 14px; padding: 16px 20px 28px; background: linear-gradient(rgba(0,0,0,.35), transparent); }
+.knapp { display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 16px; border-radius: 500px; background: rgba(0,0,0,.35); backdrop-filter: blur(12px); font-weight: 650; font-size: 15px; transition: background .2s; }
+.knapp:hover { background: rgba(0,0,0,.55); }
+.knapp.rund { width: 38px; padding: 0; justify-content: center; }
+.omslag { width: 44px; height: 44px; border-radius: 6px; object-fit: cover; box-shadow: 0 4px 14px rgba(0,0,0,.35); flex: none; cursor: pointer; }
+.omslag[hidden] { display: none; }
+.nu-spelas { flex: 1; min-width: 0; text-shadow: 0 1px 8px rgba(0,0,0,.3); }
+.nu-spelas .titel { font-weight: 800; font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nu-spelas .under { font-size: 13px; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.segment { display: flex; padding: 3px; border-radius: 500px; background: rgba(0,0,0,.35); backdrop-filter: blur(12px); }
+.segment button { height: 32px; padding: 0 16px; border-radius: 500px; font-weight: 650; font-size: 14px; color: rgba(255,255,255,.75); transition: background .2s, color .2s; }
+.segment button:hover { color: #fff; }
+.segment button.vald { background: #fff; color: #000; }
+
+/* ---------- kontrollerna nere ---------- */
+.kontroll { position: fixed; z-index: 10; left: 20px; right: 20px; bottom: 18px; display: flex; align-items: flex-end; justify-content: center; gap: 14px; pointer-events: none; }
+.kontroll > * { pointer-events: auto; }
+.pille { display: flex; align-items: center; gap: 8px; height: 80px; padding: 0 14px; border-radius: 12px; background: rgba(12,12,14,.6); backdrop-filter: blur(16px); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+.ikon { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; color: rgba(255,255,255,.8); transition: color .15s, transform .15s; }
+.ikon:hover { color: #fff; transform: scale(1.06); }
+.spotify-ruta { width: 320px; flex: none; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+.spotify-ruta iframe { display: block; }
+@media (max-width: 900px) {
+  .spotify-ruta { flex: 1; width: auto; max-width: 480px; }
+}
+
+.linje { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,.08); }
+.linje i { display: block; height: 100%; width: 0; background: rgba(255,255,255,.55); }
+
+.toast { position: fixed; z-index: 30; left: 50%; top: 80px; transform: translate(-50%, -10px); padding: 10px 18px; border-radius: 500px; background: rgba(0,0,0,.75); backdrop-filter: blur(10px); font-weight: 650; font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
+.toast.synlig { opacity: 1; transform: translate(-50%, 0); }
+
+.smakprov { position: fixed; z-index: 15; left: 50%; top: 84px; transform: translateX(-50%); width: min(560px, calc(100% - 40px)); padding: 14px 18px; border-radius: 14px; background: rgba(0,0,0,.72); backdrop-filter: blur(12px); font-size: 14px; line-height: 1.5; }
+.smakprov a { color: #1ed760; font-weight: 700; }
+
+.valkommen { position: fixed; inset: 0; display: grid; place-content: center; text-align: center; background: radial-gradient(ellipse at 50% 40%, #3a3026, #0a0a0d 70%); }
+.valkommen[hidden], .smakprov[hidden] { display: none; }
+.valkommen h1 { position: relative; font-size: clamp(56px, 10vw, 140px); margin: 0; letter-spacing: -.04em; font-weight: 900; text-shadow: 0 4px 40px rgba(0,0,0,.45); }
+.valkommen p { position: relative; font-size: 20px; opacity: .8; margin: 8px 0 0; text-shadow: 0 2px 16px rgba(0,0,0,.6); }
+/* bildspelet: låtarnas bilder tonar över i varandra bakom rubriken */
+.bildspel { position: absolute; inset: 0; overflow: hidden; }
+.bildspel div { position: absolute; inset: 0; background: center / cover no-repeat; opacity: 0; transition: opacity 2.5s ease; }
+.bildspel div.syns { opacity: 1; animation: kenburns 16s ease-out both; }
+.bildspel::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 45%, rgba(10,10,13,.25), rgba(10,10,13,.7) 75%); }
+
+/* ---------- låtlistan ---------- */
+.latar { position: fixed; z-index: 20; top: 0; bottom: 0; left: 0; width: min(400px, 92vw); display: flex; flex-direction: column; background: rgba(14,14,16,.88); backdrop-filter: blur(24px); box-shadow: 20px 0 60px rgba(0,0,0,.4); transform: translateX(-105%); transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+body.visa-latar .latar { transform: none; }
+.latar-huvud { display: flex; gap: 10px; padding: 16px; }
+.latar-huvud input { flex: 1; min-width: 0; height: 38px; padding: 0 16px; border-radius: 500px; border: 0; outline: 0; background: rgba(255,255,255,.1); font-size: 15px; }
+.latar-huvud input:focus { background: rgba(255,255,255,.16); box-shadow: 0 0 0 2px rgba(255,255,255,.5); }
+.latar-huvud .knapp { background: rgba(255,255,255,.08); }
+.latar-lista { flex: 1; overflow-y: auto; padding: 0 8px 24px; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.2) transparent; }
+.album { margin-bottom: 18px; }
+.album-huvud { display: flex; align-items: center; gap: 12px; padding: 8px; position: sticky; top: 0; background: rgba(14,14,16,.95); z-index: 1; }
+.album-huvud img { width: 56px; height: 56px; border-radius: 6px; object-fit: cover; }
+.album-huvud .namn { font-weight: 800; }
+.album-huvud .under { font-size: 13px; opacity: .6; }
+.lat { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 9px 8px; border-radius: 8px; transition: background .15s; }
+.lat:hover { background: rgba(255,255,255,.08); }
+.lat.aktiv { background: rgba(255,255,255,.12); }
+.lat .nr { text-align: right; font-size: 13px; opacity: .5; font-variant-numeric: tabular-nums; }
+.lat.aktiv .nr, .lat.aktiv .namn { color: var(--accent); opacity: 1; }
+.lat .namn { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lat .langd { font-size: 13px; opacity: .5; font-variant-numeric: tabular-nums; }
+/* låtar med bild: en tumnagel i stället för numret, albumet blir en bildremsa */
+.lat.med-bild { grid-template-columns: 72px minmax(0, 1fr) auto; padding: 6px 8px; }
+.lat .tumme { display: block; width: 72px; aspect-ratio: 16 / 9; border-radius: 4px; object-fit: cover; background: rgba(255,255,255,.06); opacity: .85; transition: opacity .15s; }
+.lat:hover .tumme, .lat.aktiv .tumme { opacity: 1; }
+.lat.aktiv .tumme { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* ---------- gemensamt för rullarna ---------- */
+.rulle { position: fixed; inset: 0; overflow: hidden; }
+.ord { white-space: pre; }
+.paus { display: flex; gap: 12px; }
+.paus i { width: 14px; height: 14px; border-radius: 50%; background: currentColor; opacity: .3; transition: opacity .2s, transform .2s; }
+.paus i.pa { opacity: 1; transform: scale(1.2); }
+
+/* ========== PLATTA ========== */
+.v-platta { background: var(--platta); transition: background .8s; }
+.v-platta .lista { position: absolute; left: 0; right: 0; top: 0; padding: 0 max(8vw, 28px); transition: transform .7s cubic-bezier(.2,.75,.2,1); }
+.v-platta .rad { font-size: clamp(28px, 3.8vw, 56px); font-weight: 800; line-height: 1.22; letter-spacing: -.02em; margin: 0 0 .5em; max-width: 22ch; color: rgba(0,0,0,.55); transition: color .3s; cursor: pointer; }
+.v-platta .rad:hover { color: rgba(255,255,255,.95); }
+.v-platta .rad.sjungen { color: rgba(255,255,255,.85); }
+.v-platta .rad.aktiv { color: #fff; }
+.v-platta .rad.aktiv .ord { color: transparent; background: linear-gradient(90deg, #fff calc(var(--p,0)*100%), rgba(0,0,0,.55) calc(var(--p,0)*100%)); -webkit-background-clip: text; background-clip: text; }
+.v-platta .paus { color: #fff; height: 0; overflow: hidden; transition: height .3s, margin .3s; }
+.v-platta .paus.aktiv { height: 40px; margin: 0 0 .6em; align-items: center; }
+.v-platta .slut { height: 60vh; }
+
+/* ========== PULS ========== */
+.v-puls { background: #0a0a0d; }
+.v-puls .glod { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 50% at 50% 50%, var(--farg), transparent 70%); opacity: calc(.35 + var(--puls, 0) * .45); }
+.v-puls .scen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 6vw; gap: 4vh; }
+.v-puls .forra { font-size: clamp(16px, 1.6vw, 24px); font-weight: 700; opacity: .28; min-height: 1.2em; }
+.v-puls .nu { font-size: clamp(44px, 7vw, 128px); font-weight: 900; line-height: 1.08; letter-spacing: -.03em; max-width: 16ch; cursor: pointer; }
+.v-puls .nasta { font-size: clamp(18px, 2vw, 30px); font-weight: 700; opacity: .42; min-height: 1.2em; }
+.v-puls .nu .ord { display: inline-block; opacity: .2; transition: opacity .2s, transform .3s cubic-bezier(.3,1.6,.5,1), color .3s, text-shadow .3s; }
+.v-puls .nu .ord.klar { opacity: .92; }
+.v-puls .nu .ord.nu-ord { opacity: 1; color: var(--ljus); transform: scale(1.1); text-shadow: 0 0 40px var(--farg), 0 0 12px rgba(255,255,255,.4); }
+.v-puls .nu.vilar .ord { opacity: .2; }
+.v-puls .in { animation: upp .5s cubic-bezier(.2,.8,.2,1); }
+@keyframes upp { from { opacity: 0; transform: translateY(40px) scale(.96); } }
+.v-puls .paus { color: var(--ljus); justify-content: center; min-height: 14px; }
+.v-puls .titelkort { font-size: clamp(20px, 2.4vw, 34px); font-weight: 800; opacity: .6; }
+
+/* ========== BILD ========== */
+/* låtens bild fyller skärmen och zoomar sakta; texten ligger i nedre tredjedelen,
+   där bilderna har en lugn yta för den */
+.v-bild { background: #0a0a0d; }
+.v-bild .bakgrund { position: absolute; inset: 0; background: center / cover no-repeat; animation: kenburns 70s ease-in-out infinite alternate; }
+.v-bild .bakgrund.tom { background: radial-gradient(ellipse 70% 60% at 50% 35%, var(--farg), #0a0a0d 75%); animation: none; }
+.v-bild .ton { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.8) 0%, rgba(0,0,0,.5) 26%, rgba(0,0,0,0) 52%); }
+.v-bild .text { position: absolute; left: max(6vw, 28px); right: max(6vw, 28px); bottom: max(124px, 14vh); filter: drop-shadow(0 2px 14px rgba(0,0,0,.55)); transition: opacity .9s ease, bottom .6s ease; }
+.v-bild .text.vilar { opacity: 0; }
+body.lugn .v-bild .text { bottom: max(48px, 7vh); }
+.v-bild .nu { font-size: clamp(30px, 4.2vw, 64px); font-weight: 800; line-height: 1.15; letter-spacing: -.02em; max-width: 24ch; cursor: pointer; transition: opacity .6s; }
+.v-bild .nu .ord { color: transparent; background: linear-gradient(90deg, #fff calc(var(--p,0)*100%), rgba(255,255,255,.42) calc(var(--p,0)*100%)); -webkit-background-clip: text; background-clip: text; }
+.v-bild .nasta { font-size: clamp(18px, 2.1vw, 30px); font-weight: 700; opacity: .55; margin-top: .45em; min-height: 1.2em; max-width: 36ch; transition: opacity .6s; }
+.v-bild .nu.in { animation: upp .5s cubic-bezier(.2,.8,.2,1); }
+.v-bild .titelkort { position: absolute; left: 0; bottom: 0; opacity: 0; transition: opacity .9s; pointer-events: none; }
+.v-bild .titelkort b { display: block; font-size: clamp(34px, 5vw, 76px); font-weight: 900; letter-spacing: -.03em; line-height: 1.05; }
+.v-bild .titelkort span { display: block; font-size: clamp(15px, 1.4vw, 20px); font-weight: 650; opacity: .75; margin-top: .5em; }
+.v-bild .text.intro .titelkort { opacity: 1; }
+.v-bild .text.intro .nu, .v-bild .text.intro .nasta { opacity: 0; }
+
+@keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.12) translate(-1.5%, -1%); } }
+@media (prefers-reduced-motion: reduce) {
+  .v-bild .bakgrund, .bildspel div.syns { animation: none; }
+}
+
+/* AI-märkningen: knappt synlig, nere till höger på bilderna */
+.ai-stampel { position: absolute; right: 14px; bottom: 11px; font-size: 11px; font-weight: 600; letter-spacing: .06em; color: rgba(255,255,255,.32); text-shadow: 0 1px 3px rgba(0,0,0,.35); pointer-events: none; user-select: none; }

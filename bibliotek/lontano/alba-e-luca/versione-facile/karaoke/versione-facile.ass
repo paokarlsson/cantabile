@@ -1,0 +1,53 @@
+[Script Info]
+Title: Versione facile
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.50,0:00:19.12,Karaoke,,0,0,0,,{\k100}{\kf72}Tre {\kf72}volte {\kf28}ci {\kf42}siamo {\kf118}visti
+Dialogue: 0,0:00:17.82,0:00:22.06,Karaoke,,0,0,0,,{\k100}{\kf34}Una {\kf134}passeggiata, {\kf16}una {\kf34}cena, {\kf24}un {\kf52}caffè
+Dialogue: 0,0:00:20.76,0:00:26.08,Karaoke,,0,0,0,,{\k100}{\kf170}Mi {\kf36}piace {\kf36}come {\kf66}parla, {\kf20}come {\kf74}ascolta
+Dialogue: 0,0:00:24.78,0:00:29.16,Karaoke,,0,0,0,,{\k100}{\kf66}Mi {\kf64}piace, {\kf26}e {\kf36}questo {\kf26}mi {\kf22}fa {\kf68}paura
+Dialogue: 0,0:00:29.00,0:00:32.86,Karaoke,,0,0,0,,{\k100}{\kf80}Conosco {\kf40}questa {\kf136}storia
+Dialogue: 0,0:00:31.94,0:00:36.20,Karaoke,,0,0,0,,{\k100}{\kf2}L'ho {\kf20}già {\kf76}vissuta, {\kf42}so {\kf40}come {\kf116}finisce
+Dialogue: 0,0:00:34.90,0:00:39.40,Karaoke,,0,0,0,,{\k100}{\kf138}Quattro {\kf26}anni {\kf34}con {\kf24}un {\kf36}uomo {\kf62}buono
+Dialogue: 0,0:00:38.16,0:00:42.78,Karaoke,,0,0,0,,{\k100}{\kf14}Che {\kf12}un {\kf26}giorno {\kf14}ha {\kf40}detto {\kf40}"non {\kf18}ti {\kf16}ho {\kf26}mai {\kf126}conosciuta"
+Dialogue: 0,0:00:42.96,0:00:46.48,Karaoke,,0,0,0,,{\k100}{\kf80}E {\kf58}aveva {\kf84}ragione
+Dialogue: 0,0:00:45.24,0:00:49.88,Karaoke,,0,0,0,,{\k100}{\kf94}Perché {\kf30}io {\kf44}mostro {\kf34}solo {\kf28}la {\kf68}versione {\kf36}facile
+Dialogue: 0,0:00:51.38,0:00:58.68,Karaoke,,0,0,0,,{\k100}{\kf80}Quella {\kf48}che {\kf64}tutti {\kf172}possono {\kf236}amare
+Dialogue: 0,0:00:57.38,0:01:00.18,Karaoke,,0,0,0,,{\k100}{\kf46}Hai {\kf26}il {\kf78}coraggio
+Dialogue: 0,0:00:58.88,0:01:03.68,Karaoke,,0,0,0,,{\k100}{\kf80}Di {\kf30}essere {\kf50}quella {\kf34}che {\kf34}sei {\kf122}davvero?
+Dialogue: 0,0:01:03.66,0:01:07.20,Karaoke,,0,0,0,,{\k100}{\kf92}Hai {\kf44}il {\kf88}coraggio
+Dialogue: 0,0:01:05.90,0:01:10.50,Karaoke,,0,0,0,,{\k100}{\kf96}Di {\kf52}restare {\kf34}quando {\kf46}lui {\kf18}ti {\kf84}vede?
+Dialogue: 0,0:01:09.20,0:01:13.90,Karaoke,,0,0,0,,{\k100}{\kf178}Perché {\kf32}una {\kf32}cosa {\kf22}è {\kf76}cadere
+Dialogue: 0,0:01:12.60,0:01:17.06,Karaoke,,0,0,0,,{\k100}{\kf58}E {\kf26}un'altra {\kf16}è {\kf56}cadere {\kf40}senza {\kf120}maschera
+Dialogue: 0,0:01:16.96,0:01:20.80,Karaoke,,0,0,0,,{\k100}{\kf92}Hai {\kf86}il {\kf76}coraggio
+Dialogue: 0,0:01:19.50,0:01:23.98,Karaoke,,0,0,0,,{\k100}{\kf214}O {\kf30}fai {\kf24}come {\kf50}sempre?
+Dialogue: 0,0:01:24.36,0:01:27.96,Karaoke,,0,0,0,,{\k100}{\kf72}Lui {\kf10}mi {\kf72}racconta {\kf36}cose {\kf40}vere
+Dialogue: 0,0:01:26.84,0:01:31.34,Karaoke,,0,0,0,,{\k100}{\kf120}Io {\kf48}scelgo {\kf30}cosa {\kf42}dire {\kf12}e {\kf30}cosa {\kf38}no
+Dialogue: 0,0:01:31.10,0:01:37.36,Karaoke,,0,0,0,,{\k100}{\kf72}Sorrido {\kf14}un {\kf26}po' {\kf16}di {\kf62}più, {\kf38}mi {\kf76}lamento {\kf32}un {\kf46}po' {\kf52}di {\kf62}meno
+Dialogue: 0,0:01:37.66,0:01:44.42,Karaoke,,0,0,0,,{\k100}{\kf72}La {\kf66}versione {\kf120}leggera, {\kf182}quella {\kf30}che {\kf24}so {\kf52}fare
+Dialogue: 0,0:01:44.00,0:01:47.98,Karaoke,,0,0,0,,{\k100}{\kf72}Ma {\kf28}lui {\kf24}non {\kf82}vuole {\kf62}quella
+Dialogue: 0,0:01:46.68,0:01:49.34,Karaoke,,0,0,0,,{\k100}{\kf28}E {\kf36}io {\kf20}lo {\kf26}so {\kf26}già
+Dialogue: 0,0:01:48.04,0:01:53.98,Karaoke,,0,0,0,,{\k100}{\kf70}Perché {\kf26}mi {\kf54}guarda {\kf36}come {\kf146}nessuno {\kf18}ha {\kf50}fatto {\kf64}prima
+Dialogue: 0,0:01:52.68,0:01:56.84,Karaoke,,0,0,0,,{\k100}{\kf68}Hai {\kf2}il {\kf216}coraggio
+Dialogue: 0,0:01:55.54,0:02:00.42,Karaoke,,0,0,0,,{\k100}{\kf56}Di {\kf40}essere {\kf56}quella {\kf32}che {\kf36}sei {\kf138}davvero?
+Dialogue: 0,0:01:59.12,0:02:02.12,Karaoke,,0,0,0,,{\k100}{\kf50}Hai {\kf2}il {\kf118}coraggio
+Dialogue: 0,0:02:00.82,0:02:05.32,Karaoke,,0,0,0,,{\k100}{\kf86}Di {\kf54}restare {\kf34}quando {\kf46}lui {\kf18}ti {\kf82}vede?
+Dialogue: 0,0:02:04.02,0:02:08.66,Karaoke,,0,0,0,,{\k100}{\kf174}Perché {\kf38}una {\kf32}cosa {\kf20}è {\kf70}cadere
+Dialogue: 0,0:02:07.36,0:02:11.88,Karaoke,,0,0,0,,{\k100}{\kf64}E {\kf26}un'altra {\kf16}è {\kf58}cadere {\kf40}senza {\kf118}maschera
+Dialogue: 0,0:02:12.34,0:02:15.72,Karaoke,,0,0,0,,{\k100}{\kf104}Hai {\kf2}il {\kf102}coraggio
+Dialogue: 0,0:02:14.42,0:02:19.18,Karaoke,,0,0,0,,{\k100}{\kf196}O {\kf40}fai {\kf20}come {\kf90}sempre?
+Dialogue: 0,0:02:20.88,0:02:26.46,Karaoke,,0,0,0,,{\k100}{\kf50}L'ultima {\kf62}volta {\kf18}ho {\kf74}chiuso {\kf18}la {\kf52}porta {\kf76}prima {\kf46}di {\kf32}lui
+Dialogue: 0,0:02:26.94,0:02:34.22,Karaoke,,0,0,0,,{\k100}{\kf128}L'ultima {\kf56}volta {\kf38}ho {\kf130}aspettato {\kf34}che {\kf46}se {\kf56}ne {\kf110}andasse
+Dialogue: 0,0:02:32.92,0:02:38.04,Karaoke,,0,0,0,,{\k100}{\kf104}Per {\kf58}poter {\kf22}dire, {\kf94}lo {\kf104}sapevo
+Dialogue: 0,0:02:36.74,0:02:41.08,Karaoke,,0,0,0,,{\k100}{\kf90}Lo {\kf66}sapevo {\kf18}che {\kf110}finiva {\kf20}così
+Dialogue: 0,0:02:39.78,0:02:42.86,Karaoke,,0,0,0,,{\k100}{\kf88}Ho {\kf22}il {\kf68}coraggio
+Dialogue: 0,0:02:41.56,0:02:45.80,Karaoke,,0,0,0,,{\k100}{\kf222}Di {\kf72}essere

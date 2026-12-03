@@ -1,0 +1,26 @@
+{
+ "luckor": [
+  {
+   "tid": "02:23.32",
+   "bedomning": "trolig",
+   "efter_rad": 28,
+   "forslag": [
+    "Oh-oh, oh-oh",
+    "Che cosa fai?"
+   ],
+   "motivering": "Båda lyssningarna hör en rad oh-ljud och sedan ”Because I'm fine”, som låter mycket likt ”Che cosa fai”. Det är troligen en upprepning av outrot på rad 27–28."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 8,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ligger mellan rad 7 och 9, som Whisper hörde tydligt. Whisper missar oh-oh även på rad 13 och 21, så den saknade träffen beror nog på att Whisper inte skriver ut vokalljud."
+  },
+  {
+   "rad": 27,
+   "bedomning": "sjungs nog",
+   "motivering": "Raden ligger i slutrefrängen mellan två tydligt hörda ”Che cosa fai?”. Whisper hör dessutom oh-oh i luckan strax efter, så ljudet finns i outrot."
+  }
+ ]
+}

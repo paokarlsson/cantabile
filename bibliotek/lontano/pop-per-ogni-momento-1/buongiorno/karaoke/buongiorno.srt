@@ -1,0 +1,107 @@
+1
+00:00:17,420 --> 00:00:20,210
+Buongiorno. Come ti chiami?
+
+2
+00:00:20,210 --> 00:00:24,100
+Io, mi chiamo non è facile
+
+3
+00:00:24,100 --> 00:00:27,280
+Parlo un po' italiano
+
+4
+00:00:27,280 --> 00:00:30,780
+Tu parli italiano? Sì. Sì, parlo
+
+5
+00:00:31,980 --> 00:00:35,680
+Di dove sei? Sono svedese
+
+6
+00:00:35,680 --> 00:00:38,840
+Abito a Roma, ma non è casa
+
+7
+00:00:38,840 --> 00:00:40,900
+E tu, di dove sei?
+
+8
+00:00:42,280 --> 00:00:45,020
+Non capisco, ma ti capisco
+
+9
+00:00:45,020 --> 00:00:48,200
+Come ti chiami? Come ti chiami?
+
+10
+00:00:49,700 --> 00:00:53,060
+Io ti parlo, ma tu vai
+
+11
+00:00:53,060 --> 00:00:55,280
+Come ti chiami, come ti chiami?
+
+12
+00:00:56,700 --> 00:01:00,880
+Un buongiorno e poi, non sei qui
+
+13
+00:01:00,960 --> 00:01:04,080
+Come ti chiami, come ti chiami?
+
+14
+00:01:04,080 --> 00:01:14,720
+Ti parlo, ti parlo, ma dove sei?
+
+15
+00:01:21,380 --> 00:01:23,620
+Grazie., Prego
+
+16
+00:01:23,620 --> 00:01:27,120
+Un caffè, due persone
+
+17
+00:01:27,120 --> 00:01:31,020
+Tu parli, io capisco un po'
+
+18
+00:01:31,020 --> 00:01:34,200
+Ma il giorno è piccolo
+
+19
+00:01:35,420 --> 00:01:39,200
+Come ti chiami, come ti chiami?
+
+20
+00:01:39,380 --> 00:01:42,980
+Un buongiorno e poi, non sei qui
+
+21
+00:01:42,980 --> 00:01:46,160
+Come ti chiami, come ti chiami?
+
+22
+00:01:46,660 --> 00:01:49,820
+Ti parlo, ti parlo, ma dove sei?
+
+23
+00:01:49,820 --> 00:01:53,740
+Sì, parlo italiano
+
+24
+00:01:54,180 --> 00:01:57,600
+Sì, abito qui
+
+25
+00:01:57,600 --> 00:02:02,420
+Sì, ma non bene. Non bene
+
+26
+00:02:02,420 --> 00:02:05,540
+Come ti chiami?
+
+27
+00:02:06,480 --> 00:02:07,160
+Prego?

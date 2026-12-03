@@ -1,0 +1,12 @@
+{
+ "luckor": [
+  {
+   "tid": "02:51.44",
+   "bedomning": "inte sång",
+   "efter_rad": 26,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" är en vanlig Whisper-hallucination i slutet av en inspelning. Den ligger 20 sekunder efter sista textraden och bara några sekunder före låtens slut, alltså troligen i utklingande musik eller tystnad. Att båda lyssningarna är överens visar bara att samma typiska utfyllnadsfras kommer tillbaka, inte att något sjungs."
+  }
+ ],
+ "svaga_rader": []
+}

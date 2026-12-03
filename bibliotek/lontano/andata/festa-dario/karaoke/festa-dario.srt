@@ -1,0 +1,231 @@
+1
+00:00:15,100 --> 00:00:18,460
+Qualcuno conosce qualcuno che abita qui
+
+2
+00:00:18,460 --> 00:00:22,120
+Non è chiaro chi ha invitato chi
+
+3
+00:00:22,120 --> 00:00:26,140
+Saliamo le scale con una bottiglia
+
+4
+00:00:26,140 --> 00:00:29,840
+E facciamo finta di essere a posto
+
+5
+00:00:29,840 --> 00:00:32,840
+La musica si sente già dal terzo piano
+
+6
+00:00:32,840 --> 00:00:36,460
+La porta è aperta, entriamo dentro
+
+7
+00:00:36,460 --> 00:00:40,240
+Gente che non conosciamo ci guarda un secondo
+
+8
+00:00:40,240 --> 00:00:44,000
+Poi torna a parlare con i suoi amici
+
+9
+00:00:44,000 --> 00:00:47,720
+Per un momento sembra tutto facile
+
+10
+00:00:48,340 --> 00:00:51,160
+Per un momento siamo anche noi qui
+
+11
+00:00:51,160 --> 00:00:55,100
+Dario balla già con qualcuno
+
+12
+00:00:55,100 --> 00:00:58,280
+E io mi chiedo come fa
+
+13
+00:00:58,280 --> 00:01:02,080
+È la festa di qualcun altro
+
+14
+00:01:02,080 --> 00:01:05,780
+Ma balliamo lo stesso, balliamo lo stesso
+
+15
+00:01:05,780 --> 00:01:09,160
+È la festa di qualcun altro
+
+16
+00:01:09,160 --> 00:01:12,980
+Ma ridiamo lo stesso, ridiamo lo stesso
+
+17
+00:01:12,980 --> 00:01:16,200
+Per stanotte siamo anche noi
+
+18
+00:01:16,500 --> 00:01:19,560
+Per stanotte va bene così
+
+19
+00:01:19,560 --> 00:01:23,520
+Per stanotte non importa
+
+20
+00:01:23,520 --> 00:01:27,220
+Di chi è questa festa
+
+21
+00:01:27,220 --> 00:01:30,900
+Giulia parla con una ragazza del posto
+
+22
+00:01:30,900 --> 00:01:34,280
+Sembrano amiche da sempre, non lo sono
+
+23
+00:01:34,280 --> 00:01:38,840
+Marco beve qualcosa che non conosce
+
+24
+00:01:38,840 --> 00:01:41,300
+Sorride ma guarda la porta
+
+25
+00:01:41,300 --> 00:01:44,300
+Io sono in un angolo con Sofia
+
+26
+00:01:44,660 --> 00:01:47,920
+Lei dice "non conosco nessuno qui"
+
+27
+00:01:47,920 --> 00:01:51,840
+Io dico "neanch'io" e lei ride
+
+28
+00:01:51,840 --> 00:01:55,580
+E per un momento è abbastanza
+
+29
+00:01:55,580 --> 00:01:59,100
+Per un momento sembra tutto facile
+
+30
+00:01:59,300 --> 00:02:02,340
+Per un momento siamo anche noi qui
+
+31
+00:02:02,340 --> 00:02:06,220
+Dario balla già con qualcuno
+
+32
+00:02:06,220 --> 00:02:09,360
+E io mi chiedo come fa
+
+33
+00:02:10,280 --> 00:02:13,060
+È la festa di qualcun altro
+
+34
+00:02:13,060 --> 00:02:16,720
+Ma balliamo lo stesso, balliamo lo stesso
+
+35
+00:02:16,720 --> 00:02:20,080
+È la festa di qualcun altro
+
+36
+00:02:20,080 --> 00:02:23,740
+Ma ridiamo lo stesso, ridiamo lo stesso
+
+37
+00:02:23,740 --> 00:02:27,000
+Per stanotte siamo anche noi
+
+38
+00:02:27,240 --> 00:02:30,240
+Per stanotte va bene così
+
+39
+00:02:30,240 --> 00:02:34,040
+Per stanotte non importa
+
+40
+00:02:35,240 --> 00:02:37,740
+Di chi è questa festa
+
+41
+00:02:38,320 --> 00:02:41,460
+A mezzanotte la musica cambia
+
+42
+00:02:41,460 --> 00:02:44,780
+E io non conosco questa canzone
+
+43
+00:02:44,780 --> 00:02:48,460
+Guardo gli altri che cantano insieme
+
+44
+00:02:48,460 --> 00:02:51,560
+E capisco che non sono loro
+
+45
+00:02:51,560 --> 00:02:56,240
+Siamo ospiti in una vita diversa
+
+46
+00:02:56,240 --> 00:02:59,580
+Siamo cinque ragazzi di passaggio
+
+47
+00:02:59,580 --> 00:03:02,660
+Domani loro si svegliano qui
+
+48
+00:03:02,660 --> 00:03:05,100
+E noi siamo già in macchina
+
+49
+00:03:05,100 --> 00:03:09,060
+È la festa di qualcun altro
+
+50
+00:03:09,060 --> 00:03:12,740
+E lo sapevamo, lo sapevamo
+
+51
+00:03:12,740 --> 00:03:15,980
+È la festa di qualcun altro
+
+52
+00:03:15,980 --> 00:03:19,180
+E va bene così, va bene così
+
+53
+00:03:19,180 --> 00:03:22,820
+Per stanotte eravamo anche noi
+
+54
+00:03:23,000 --> 00:03:26,000
+Per stanotte bastava così
+
+55
+00:03:26,000 --> 00:03:29,960
+Per stanotte non importava
+
+56
+00:03:30,220 --> 00:03:33,380
+Di chi era questa festa
+
+57
+00:03:35,980 --> 00:03:38,320
+Di chi era questa festa...
+
+58
+00:03:38,800 --> 00:03:41,720
+Non importa...

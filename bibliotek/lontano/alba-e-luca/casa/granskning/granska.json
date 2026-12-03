@@ -1,0 +1,12 @@
+{
+ "luckor": [
+  {
+   "tid": "02:28.08",
+   "bedomning": "inte sång",
+   "efter_rad": 35,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" är en typisk Whisper-hallucination i musik eller tystnad i slutet av ett spår och liknar ingen rad i texten. Att båda lyssningarna hörde samma fras stärker snarare bilden av ett inlärt utfyllnadsmönster än att det sjungs."
+  }
+ ],
+ "svaga_rader": []
+}

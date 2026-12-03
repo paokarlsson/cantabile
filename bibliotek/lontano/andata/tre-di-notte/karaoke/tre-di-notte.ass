@@ -1,0 +1,79 @@
+[Script Info]
+Title: Tre di notte
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.30,0:00:09.32,Karaoke,,0,0,0,,{\k100}{\kf64}Gli {\kf14}altri {\kf64}dormono {\kf30}già
+Dialogue: 0,0:00:08.02,0:00:13.38,Karaoke,,0,0,0,,{\k100}{\kf224}Io {\kf16}e {\kf30}Dario {\kf28}siamo {\kf108}fuori
+Dialogue: 0,0:00:12.08,0:00:16.64,Karaoke,,0,0,0,,{\k100}{\kf178}Seduti {\kf24}sui {\kf62}gradini {\kf30}di {\kf32}qualcosa
+Dialogue: 0,0:00:15.34,0:00:20.22,Karaoke,,0,0,0,,{\k100}{\kf238}Non {\kf20}so {\kf56}neanche {\kf44}cosa
+Dialogue: 0,0:00:18.92,0:00:25.04,Karaoke,,0,0,0,,{\k100}{\kf226}Lui {\kf26}dice {\kf34}"non {\kf18}lo {\kf44}dico {\kf30}mai {\kf2}a {\kf102}nessuno
+Dialogue: 0,0:00:23.74,0:00:28.36,Karaoke,,0,0,0,,{\k100}{\kf98}Ma {\kf12}non {\kf32}so {\kf28}cosa {\kf130}faccio {\kf32}dopo"
+Dialogue: 0,0:00:27.06,0:00:31.90,Karaoke,,0,0,0,,{\k100}{\kf118}Io {\kf26}non {\kf88}rispondo {\kf122}subito
+Dialogue: 0,0:00:30.60,0:00:34.66,Karaoke,,0,0,0,,{\k100}{\kf140}Perché {\kf46}anch'io {\kf32}non {\kf22}lo {\kf36}so
+Dialogue: 0,0:00:34.78,0:00:38.92,Karaoke,,0,0,0,,{\k100}{\kf80}Sono {\kf34}le {\kf26}tre {\kf22}di {\kf122}notte
+Dialogue: 0,0:00:37.70,0:00:42.52,Karaoke,,0,0,0,,{\k100}{\kf108}È {\kf18}l'ora {\kf20}in {\kf16}cui {\kf18}si {\kf48}dice {\kf26}il {\kf98}vero
+Dialogue: 0,0:00:41.88,0:00:45.54,Karaoke,,0,0,0,,{\k100}{\kf40}Non {\kf46}perché {\kf40}sei {\kf110}coraggioso
+Dialogue: 0,0:00:44.24,0:00:49.40,Karaoke,,0,0,0,,{\k100}{\kf54}Perché {\kf40}sei {\kf38}troppo {\kf96}stanco {\kf24}per {\kf134}mentire
+Dialogue: 0,0:00:49.48,0:00:52.98,Karaoke,,0,0,0,,{\k100}{\kf80}Le {\kf30}tre {\kf40}di {\kf70}notte
+Dialogue: 0,0:00:51.74,0:00:55.98,Karaoke,,0,0,0,,{\k100}{\kf90}Quando {\kf76}finisce {\kf32}la {\kf96}recita
+Dialogue: 0,0:00:57.06,0:01:00.26,Karaoke,,0,0,0,,{\k100}{\kf50}Le {\kf20}tre {\kf42}di {\kf78}notte
+Dialogue: 0,0:00:58.96,0:01:03.48,Karaoke,,0,0,0,,{\k100}{\kf88}Quando {\kf36}sei {\kf40}solo {\kf66}quello {\kf54}che {\kf38}sei
+Dialogue: 0,0:01:04.38,0:01:07.36,Karaoke,,0,0,0,,{\k100}{\kf84}Senza {\kf84}spiegare
+Dialogue: 0,0:01:06.24,0:01:11.12,Karaoke,,0,0,0,,{\k100}{\kf178}Senza {\kf180}sorridere
+Dialogue: 0,0:01:11.02,0:01:14.68,Karaoke,,0,0,0,,{\k100}{\kf84}Le {\kf30}tre {\kf46}di {\kf76}notte
+Dialogue: 0,0:01:13.40,0:01:18.14,Karaoke,,0,0,0,,{\k100}{\kf72}Si {\kf40}dice {\kf42}quello {\kf58}che {\kf36}si {\kf96}pensa
+Dialogue: 0,0:01:18.84,0:01:22.26,Karaoke,,0,0,0,,{\k100}{\kf84}Dario {\kf18}dice {\kf18}che {\kf2}ha {\kf36}paura {\kf20}del {\kf34}futuro
+Dialogue: 0,0:01:21.20,0:01:25.06,Karaoke,,0,0,0,,{\k100}{\kf18}Non {\kf30}della {\kf64}morte, {\kf18}delle {\kf42}cose {\kf84}normali
+Dialogue: 0,0:01:23.76,0:01:28.16,Karaoke,,0,0,0,,{\k100}{\kf34}Il {\kf28}lavoro, {\kf12}la {\kf50}città, {\kf78}diventare {\kf108}adulto
+Dialogue: 0,0:01:26.86,0:01:32.58,Karaoke,,0,0,0,,{\k100}{\kf88}Tutte {\kf16}le {\kf50}cose {\kf38}che {\kf80}sembrano {\kf94}facili {\kf32}agli {\kf44}altri
+Dialogue: 0,0:01:32.84,0:01:37.08,Karaoke,,0,0,0,,{\k100}{\kf68}Io {\kf10}gli {\kf22}dico {\kf12}che {\kf50}sembra {\kf34}sempre {\kf98}sicuro
+Dialogue: 0,0:01:35.78,0:01:40.30,Karaoke,,0,0,0,,{\k100}{\kf50}Lui {\kf38}ride {\kf6}e {\kf30}dice {\kf28}"lo {\kf52}so, {\kf22}è {\kf20}il {\kf76}problema"
+Dialogue: 0,0:01:39.00,0:01:43.02,Karaoke,,0,0,0,,{\k100}{\kf122}Restiamo {\kf14}in {\kf90}silenzio {\kf10}un {\kf36}po'
+Dialogue: 0,0:01:41.80,0:01:47.56,Karaoke,,0,0,0,,{\k100}{\kf190}Il {\kf110}silenzio {\kf24}non {\kf122}pesa
+Dialogue: 0,0:01:46.26,0:01:50.78,Karaoke,,0,0,0,,{\k100}{\kf130}Sono {\kf32}le {\kf30}tre {\kf20}di {\kf110}notte
+Dialogue: 0,0:01:49.48,0:01:54.42,Karaoke,,0,0,0,,{\k100}{\kf124}È {\kf22}l'ora {\kf18}in {\kf14}cui {\kf20}si {\kf46}dice {\kf28}il {\kf92}vero
+Dialogue: 0,0:01:53.76,0:01:57.48,Karaoke,,0,0,0,,{\k100}{\kf54}Non {\kf42}perché {\kf40}sei {\kf106}coraggioso
+Dialogue: 0,0:01:56.18,0:02:01.34,Karaoke,,0,0,0,,{\k100}{\kf56}Perché {\kf42}sei {\kf38}troppo {\kf94}stanco {\kf24}per {\kf132}mentire
+Dialogue: 0,0:02:00.04,0:02:04.98,Karaoke,,0,0,0,,{\k100}{\kf220}Le {\kf28}tre {\kf42}di {\kf74}notte
+Dialogue: 0,0:02:03.70,0:02:07.84,Karaoke,,0,0,0,,{\k100}{\kf90}Quando {\kf74}finisce {\kf32}la {\kf88}recita
+Dialogue: 0,0:02:08.22,0:02:12.20,Karaoke,,0,0,0,,{\k100}{\kf112}Le {\kf38}tre {\kf44}di {\kf74}notte
+Dialogue: 0,0:02:10.90,0:02:15.40,Karaoke,,0,0,0,,{\k100}{\kf92}Quando {\kf30}sei {\kf40}solo {\kf64}quello {\kf56}che {\kf38}sei
+Dialogue: 0,0:02:15.96,0:02:19.32,Karaoke,,0,0,0,,{\k100}{\kf112}Senza {\kf94}spiegare
+Dialogue: 0,0:02:18.10,0:02:23.26,Karaoke,,0,0,0,,{\k100}{\kf184}Senza {\kf202}sorridere
+Dialogue: 0,0:02:23.76,0:02:26.56,Karaoke,,0,0,0,,{\k100}{\kf10}Le {\kf24}tre {\kf40}di {\kf76}notte
+Dialogue: 0,0:02:25.26,0:02:29.82,Karaoke,,0,0,0,,{\k100}{\kf78}Si {\kf42}dice {\kf44}quello {\kf56}che {\kf36}si {\kf70}pensa
+Dialogue: 0,0:02:29.80,0:02:35.38,Karaoke,,0,0,0,,{\k100}{\kf112}Ho {\kf42}fatto {\kf22}il {\kf108}buffone {\kf22}per {\kf26}tutto {\kf44}il {\kf52}viaggio
+Dialogue: 0,0:02:34.08,0:02:38.94,Karaoke,,0,0,0,,{\k100}{\kf66}Perché {\kf58}non {\kf82}sapevo {\kf58}fare {\kf92}altro
+Dialogue: 0,0:02:37.64,0:02:41.30,Karaoke,,0,0,0,,{\k100}{\kf32}Ma {\kf68}stanotte {\kf20}non {\kf18}ho {\kf98}voglia
+Dialogue: 0,0:02:40.00,0:02:45.12,Karaoke,,0,0,0,,{\k100}{\kf172}Stanotte {\kf38}sono {\kf60}solo {\kf112}io
+Dialogue: 0,0:02:43.82,0:02:48.38,Karaoke,,0,0,0,,{\k100}{\kf108}Non {\kf56}so {\kf32}se {\kf2}è {\kf128}abbastanza
+Dialogue: 0,0:02:47.08,0:02:52.10,Karaoke,,0,0,0,,{\k100}{\kf92}Non {\kf50}so {\kf24}se {\kf34}sono {\kf172}abbastanza
+Dialogue: 0,0:02:50.80,0:02:55.16,Karaoke,,0,0,0,,{\k100}{\kf124}Ma {\kf42}almeno {\kf36}adesso {\kf44}lo {\kf60}dico
+Dialogue: 0,0:02:54.00,0:02:58.74,Karaoke,,0,0,0,,{\k100}{\kf124}Almeno {\kf6}a {\kf40}te, {\kf78}almeno {\kf96}stanotte
+Dialogue: 0,0:02:59.36,0:03:02.84,Karaoke,,0,0,0,,{\k100}{\kf100}Prima {\kf20}che {\kf70}faccia {\kf28}giorno
+Dialogue: 0,0:03:01.98,0:03:06.64,Karaoke,,0,0,0,,{\k100}{\kf92}Lui {\kf32}dice {\kf50}"grazie {\kf20}di {\kf20}aver {\kf122}ascoltato"
+Dialogue: 0,0:03:05.34,0:03:09.94,Karaoke,,0,0,0,,{\k100}{\kf108}Io {\kf38}dico {\kf26}"non {\kf26}ho {\kf26}fatto {\kf106}niente"
+Dialogue: 0,0:03:09.24,0:03:12.98,Karaoke,,0,0,0,,{\k100}{\kf98}Lui {\kf58}dice {\kf88}"appunto"
+Dialogue: 0,0:03:11.68,0:03:14.86,Karaoke,,0,0,0,,{\k100}{\kf134}Poi {\kf54}entriamo
+Dialogue: 0,0:03:13.56,0:03:18.66,Karaoke,,0,0,0,,{\k100}{\kf78}E {\kf100}domani {\kf50}sarà {\kf36}di {\kf36}nuovo {\kf80}Dario
+Dialogue: 0,0:03:17.36,0:03:22.20,Karaoke,,0,0,0,,{\k100}{\kf84}Quello {\kf26}che {\kf62}ride, {\kf86}quello {\kf30}che {\kf66}balla
+Dialogue: 0,0:03:20.90,0:03:23.76,Karaoke,,0,0,0,,{\k100}{\kf26}Ma {\kf28}io {\kf24}so {\kf78}adesso
+Dialogue: 0,0:03:23.70,0:03:27.42,Karaoke,,0,0,0,,{\k100}{\kf100}Le {\kf30}tre {\kf42}di {\kf70}notte
+Dialogue: 0,0:03:26.14,0:03:30.58,Karaoke,,0,0,0,,{\k100}{\kf92}Quando {\kf76}finisce {\kf32}la {\kf114}recita
+Dialogue: 0,0:03:30.84,0:03:34.64,Karaoke,,0,0,0,,{\k100}{\kf100}Le {\kf34}tre {\kf44}di {\kf72}notte
+Dialogue: 0,0:03:33.36,0:03:37.80,Karaoke,,0,0,0,,{\k100}{\kf92}Quando {\kf28}sei {\kf40}solo {\kf64}quello {\kf56}che {\kf34}sei
+Dialogue: 0,0:03:38.50,0:03:41.68,Karaoke,,0,0,0,,{\k100}{\kf100}Senza {\kf88}spiegare
+Dialogue: 0,0:03:40.56,0:03:45.60,Karaoke,,0,0,0,,{\k100}{\kf180}Senza {\kf194}sorridere
+Dialogue: 0,0:03:45.26,0:03:48.92,Karaoke,,0,0,0,,{\k100}{\kf88}Le {\kf34}tre {\kf42}di {\kf72}notte
+Dialogue: 0,0:03:47.62,0:03:52.16,Karaoke,,0,0,0,,{\k100}{\kf78}Si {\kf46}dice {\kf36}quello {\kf58}che {\kf36}si {\kf70}pensa
+Dialogue: 0,0:03:54.24,0:03:59.08,Karaoke,,0,0,0,,{\k100}{\kf88}Si {\kf88}dice {\kf42}quello {\kf56}che {\kf38}si {\kf42}pensa...
+Dialogue: 0,0:04:00.20,0:04:03.18,Karaoke,,0,0,0,,{\k100}{\kf88}Poi {\kf44}viene {\kf36}giorno...

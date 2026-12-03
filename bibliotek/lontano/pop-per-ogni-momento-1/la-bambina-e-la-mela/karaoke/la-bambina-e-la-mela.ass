@@ -1,0 +1,42 @@
+[Script Info]
+Title: La bambina e la mela
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.88,0:00:19.62,Karaoke,,0,0,0,,{\k100}{\kf114}La {\kf114}bambina {\kf24}è {\kf92}piccola
+Dialogue: 0,0:00:18.32,0:00:25.08,Karaoke,,0,0,0,,{\k100}{\kf166}La {\kf126}camera {\kf34}è {\kf112}calda. {\kf14}Il {\kf60}bagno {\kf6}è {\kf28}lì
+Dialogue: 0,0:00:23.78,0:00:29.98,Karaoke,,0,0,0,,{\k100}{\kf114}La {\kf62}mamma {\kf20}fa {\kf28}il {\kf84}latte. {\kf22}Il {\kf54}latte {\kf26}è {\kf80}caldo
+Dialogue: 0,0:00:28.68,0:00:33.68,Karaoke,,0,0,0,,{\k100}{\kf38}La {\kf52}bambina {\kf24}non {\kf84}parla, {\kf84}solo {\kf88}capisce
+Dialogue: 0,0:00:34.74,0:00:38.10,Karaoke,,0,0,0,,{\k100}{\kf80}La {\kf36}sua {\kf42}amica {\kf16}è {\kf32}qui
+Dialogue: 0,0:00:37.02,0:00:42.58,Karaoke,,0,0,0,,{\k100}{\kf218}Due {\kf122}bambine, {\kf34}una {\kf52}mela
+Dialogue: 0,0:00:43.10,0:00:48.92,Karaoke,,0,0,0,,{\k100}{\kf80}La {\kf54}frutta {\kf20}è {\kf102}buona. {\kf32}Lo {\kf80}zucchero {\kf10}è {\kf74}buono
+Dialogue: 0,0:00:47.68,0:00:50.80,Karaoke,,0,0,0,,{\k100}{\kf26}Due {\kf60}amiche, {\kf36}è {\kf60}facile
+Dialogue: 0,0:00:51.22,0:00:55.12,Karaoke,,0,0,0,,{\k100}{\kf104}Ma {\kf30}dove {\kf28}è {\kf38}la {\kf60}camera?
+Dialogue: 0,0:00:55.78,0:01:00.32,Karaoke,,0,0,0,,{\k100}{\kf104}Dove {\kf16}è {\kf10}il {\kf44}latte {\kf150}caldo?
+Dialogue: 0,0:00:59.24,0:01:04.56,Karaoke,,0,0,0,,{\k100}{\kf104}La {\kf108}bambina {\kf6}e {\kf22}la {\kf162}mela,
+Dialogue: 0,0:01:03.26,0:01:08.66,Karaoke,,0,0,0,,{\k100}{\kf94}La {\kf138}bambina {\kf6}e {\kf16}la {\kf156}mela
+Dialogue: 0,0:01:07.36,0:01:12.20,Karaoke,,0,0,0,,{\k100}{\kf66}È {\kf80}poco, {\kf22}è {\kf92}piccolo, {\kf22}è {\kf72}bello
+Dialogue: 0,0:01:10.90,0:01:16.34,Karaoke,,0,0,0,,{\k100}{\kf192}La {\kf116}bambina {\kf10}e {\kf16}la {\kf80}mela
+Dialogue: 0,0:01:15.04,0:01:19.72,Karaoke,,0,0,0,,{\k100}{\kf94}Dove {\kf66}sei? {\kf128}Dove {\kf50}sei?
+Dialogue: 0,0:01:18.42,0:01:24.68,Karaoke,,0,0,0,,{\k100}{\kf292}Io {\kf34}non {\kf46}sono {\kf124}bambina
+Dialogue: 0,0:01:24.42,0:01:30.14,Karaoke,,0,0,0,,{\k100}{\kf92}Io {\kf46}sono {\kf102}grande. {\kf26}La {\kf60}camera {\kf68}non {\kf18}è {\kf30}qui
+Dialogue: 0,0:01:28.84,0:01:34.92,Karaoke,,0,0,0,,{\k100}{\kf138}Il {\kf60}bagno {\kf18}non {\kf20}è {\kf64}qui. {\kf52}Il {\kf34}latte {\kf34}non {\kf24}è {\kf34}qui
+Dialogue: 0,0:01:33.62,0:01:40.66,Karaoke,,0,0,0,,{\k100}{\kf104}Solo {\kf42}la {\kf70}mela, {\kf158}una {\kf90}mela {\kf68}è {\kf42}qui
+Dialogue: 0,0:01:39.36,0:01:46.70,Karaoke,,0,0,0,,{\k100}{\kf298}La {\kf110}bambina {\kf10}e {\kf14}la {\kf172}mela,
+Dialogue: 0,0:01:45.40,0:01:50.82,Karaoke,,0,0,0,,{\k100}{\kf76}La {\kf150}bambina {\kf8}e {\kf16}la {\kf162}mela
+Dialogue: 0,0:01:49.52,0:01:54.32,Karaoke,,0,0,0,,{\k100}{\kf56}È {\kf86}poco, {\kf22}è {\kf96}piccolo, {\kf14}è {\kf76}bello
+Dialogue: 0,0:01:53.02,0:01:58.58,Karaoke,,0,0,0,,{\k100}{\kf190}La {\kf110}bambina {\kf14}e {\kf14}la {\kf98}mela
+Dialogue: 0,0:01:57.28,0:02:01.76,Karaoke,,0,0,0,,{\k100}{\kf80}Dove {\kf86}sei? {\kf112}Dove {\kf40}sei?
+Dialogue: 0,0:02:01.46,0:02:05.98,Karaoke,,0,0,0,,{\k100}{\kf112}Amica, {\kf100}amica, {\kf60}dove {\kf50}sei?
+Dialogue: 0,0:02:04.68,0:02:09.96,Karaoke,,0,0,0,,{\k100}{\kf110}La {\kf96}frutta, {\kf24}lo {\kf102}zucchero, {\kf12}il {\kf54}latte
+Dialogue: 0,0:02:08.66,0:02:16.94,Karaoke,,0,0,0,,{\k100}{\kf70}Non {\kf114}sono {\kf100}qui. {\kf172}Ma {\kf54}io {\kf94}sono {\kf94}qui
+Dialogue: 0,0:02:15.74,0:02:20.18,Karaoke,,0,0,0,,{\k100}{\kf24}La {\kf110}bambina {\kf10}e {\kf18}la {\kf152}mela
+Dialogue: 0,0:02:18.88,0:02:24.70,Karaoke,,0,0,0,,{\k100}{\kf120}La {\kf124}bambina {\kf10}e {\kf16}la {\kf182}mela

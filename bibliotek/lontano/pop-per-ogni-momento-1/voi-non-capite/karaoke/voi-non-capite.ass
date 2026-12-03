@@ -1,0 +1,42 @@
+[Script Info]
+Title: Voi non capite
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.66,0:00:03.88,Karaoke,,0,0,0,,{\k100}{\kf72}Voi {\kf38}non {\kf82}capite
+Dialogue: 0,0:00:02.58,0:00:08.42,Karaoke,,0,0,0,,{\k100}{\kf176}Io {\kf70}parlo, {\kf44}ma {\kf44}voi {\kf40}non {\kf80}capite
+Dialogue: 0,0:00:07.12,0:00:13.04,Karaoke,,0,0,0,,{\k100}{\kf236}Sono {\kf84}cattivo? {\kf34}No. {\kf52}Sono {\kf56}solo
+Dialogue: 0,0:00:11.74,0:00:18.30,Karaoke,,0,0,0,,{\k100}{\kf236}Sono {\kf94}cattivo? {\kf46}No. {\kf64}Sono {\kf86}stanco
+Dialogue: 0,0:00:17.00,0:00:24.06,Karaoke,,0,0,0,,{\k100}{\kf346}Voi {\kf30}siete {\kf78}grandi. {\kf16}Io {\kf22}sono {\kf84}piccolo
+Dialogue: 0,0:00:22.76,0:00:28.38,Karaoke,,0,0,0,,{\k100}{\kf200}Voi {\kf76}parlate {\kf50}molto. {\kf22}Io {\kf44}parlo {\kf40}poco
+Dialogue: 0,0:00:27.08,0:00:33.08,Karaoke,,0,0,0,,{\k100}{\kf168}È {\kf98}cattivo? {\kf56}No. {\kf74}È {\kf74}difficile
+Dialogue: 0,0:00:32.06,0:00:35.34,Karaoke,,0,0,0,,{\k100}{\kf100}Molto {\kf98}difficile
+Dialogue: 0,0:00:37.68,0:00:43.32,Karaoke,,0,0,0,,{\k100}{\kf116}Voi {\kf18}dove {\kf118}siete? {\kf116}Voi {\kf6}chi {\kf60}siete?
+Dialogue: 0,0:00:42.60,0:00:49.24,Karaoke,,0,0,0,,{\k100}{\kf66}Io {\kf32}sono {\kf54}qui, {\kf280}e {\kf102}voi?
+Dialogue: 0,0:00:49.16,0:00:52.76,Karaoke,,0,0,0,,{\k100}{\kf78}Voi {\kf54}non {\kf74}capite, {\kf20}voi {\kf2}non {\kf2}capite
+Dialogue: 0,0:00:51.46,0:00:57.20,Karaoke,,0,0,0,,{\k100}{\kf34}Io {\kf34}non {\kf38}sono {\kf130}cattivo, {\kf26}solo {\kf182}stanco
+Dialogue: 0,0:00:55.90,0:01:01.82,Karaoke,,0,0,0,,{\k100}{\kf100}Voi {\kf44}non {\kf102}capite, {\kf74}voi {\kf48}non {\kf94}capite
+Dialogue: 0,0:01:00.52,0:01:07.36,Karaoke,,0,0,0,,{\k100}{\kf96}Ma {\kf32}io {\kf110}capisco. {\kf138}Io {\kf178}capisco
+Dialogue: 0,0:01:06.06,0:01:09.84,Karaoke,,0,0,0,,{\k100}{\kf62}Il {\kf46}padre {\kf42}non {\kf98}capisce
+Dialogue: 0,0:01:08.54,0:01:12.02,Karaoke,,0,0,0,,{\k100}{\kf42}La {\kf52}madre {\kf36}non {\kf88}capisce
+Dialogue: 0,0:01:11.20,0:01:14.46,Karaoke,,0,0,0,,{\k100}{\kf52}L'amico {\kf38}non {\kf106}capisce
+Dialogue: 0,0:01:13.16,0:01:17.60,Karaoke,,0,0,0,,{\k100}{\kf38}Ma {\kf32}io {\kf28}non {\kf42}sono {\kf174}cattivo
+Dialogue: 0,0:01:18.44,0:01:24.52,Karaoke,,0,0,0,,{\k100}{\kf140}Voi {\kf22}non {\kf114}capite, {\kf74}voi {\kf52}non {\kf76}capite
+Dialogue: 0,0:01:23.22,0:01:29.10,Karaoke,,0,0,0,,{\k100}{\kf58}Io {\kf34}non {\kf42}sono {\kf102}cattivo, {\kf54}solo {\kf168}stanco
+Dialogue: 0,0:01:27.80,0:01:33.74,Karaoke,,0,0,0,,{\k100}{\kf114}Voi {\kf36}non {\kf108}capite, {\kf72}voi {\kf50}non {\kf84}capite
+Dialogue: 0,0:01:32.44,0:01:39.36,Karaoke,,0,0,0,,{\k100}{\kf110}Ma {\kf34}io {\kf126}capisco. {\kf164}Io {\kf128}capisco
+Dialogue: 0,0:02:14.90,0:02:18.44,Karaoke,,0,0,0,,{\k100}{\kf112}Scusa. {\kf2}Mi {\kf110}dispiace
+Dialogue: 0,0:02:17.32,0:02:24.90,Karaoke,,0,0,0,,{\k100}{\kf60}Io {\kf54}sono {\kf310}qui. {\kf96}Voi {\kf56}siete {\kf52}lì
+Dialogue: 0,0:02:23.60,0:02:28.64,Karaoke,,0,0,0,,{\k100}{\kf24}Non {\kf28}è {\kf94}bello. {\kf110}Non {\kf24}è {\kf94}brutto
+Dialogue: 0,0:02:27.34,0:02:32.52,Karaoke,,0,0,0,,{\k100}{\kf100}È {\kf28}solo {\kf260}così
+Dialogue: 0,0:02:40.84,0:02:44.60,Karaoke,,0,0,0,,{\k100}{\kf140}Voi {\kf20}non {\kf86}capite
+Dialogue: 0,0:02:45.18,0:02:49.32,Karaoke,,0,0,0,,{\k100}{\kf140}Ma {\kf38}io {\kf106}capisco
+Dialogue: 0,0:02:48.02,0:02:52.48,Karaoke,,0,0,0,,{\k100}{\kf196}Io {\kf120}capisco

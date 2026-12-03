@@ -1,0 +1,231 @@
+1
+00:00:12,660 --> 00:00:16,380
+Sono stato io a comprare i biglietti
+
+2
+00:00:16,380 --> 00:00:20,060
+Sono stato io a scegliere il percorso
+
+3
+00:00:20,060 --> 00:00:23,360
+Ho mandato i messaggi a tutti
+
+4
+00:00:23,360 --> 00:00:27,040
+Ho aspettato le risposte per settimane
+
+5
+00:00:28,340 --> 00:00:31,100
+Pensavo che volevano venire
+
+6
+00:00:31,100 --> 00:00:35,100
+Pensavo che era un'idea bellissima
+
+7
+00:00:35,100 --> 00:00:38,380
+Adesso non sono più sicuro
+
+8
+00:00:38,380 --> 00:00:42,520
+Forse volevano solo non deludermi
+
+9
+00:00:42,520 --> 00:00:45,640
+Luca non parla come prima
+
+10
+00:00:45,640 --> 00:00:49,360
+Risponde poco, guarda fuori
+
+11
+00:00:49,360 --> 00:00:53,060
+Non so cosa ho fatto di sbagliato
+
+12
+00:00:53,060 --> 00:00:56,380
+O forse non ho fatto niente
+
+13
+00:00:56,380 --> 00:01:01,280
+Marco ha organizzato tutto
+
+14
+00:01:01,280 --> 00:01:05,220
+Marco sa sempre cosa fare
+
+15
+00:01:05,220 --> 00:01:10,260
+Ma stanotte Marco non sa
+
+16
+00:01:10,260 --> 00:01:16,020
+Perché Luca è così lontano
+
+17
+00:01:16,020 --> 00:01:19,000
+Anche qui, anche adesso
+
+18
+00:01:19,000 --> 00:01:23,860
+Anche in questa macchina piccola
+
+19
+00:01:26,380 --> 00:01:29,280
+Quanto si può essere lontani
+
+20
+00:01:29,280 --> 00:01:33,540
+Da qualcuno che conosci da sempre
+
+21
+00:01:36,140 --> 00:01:39,800
+Da piccoli eravamo sempre insieme
+
+22
+00:01:39,920 --> 00:01:43,220
+Abitavamo nella stessa strada
+
+23
+00:01:43,220 --> 00:01:46,940
+Andavamo a scuola con lo stesso zaino
+
+24
+00:01:46,940 --> 00:01:50,220
+Adesso non so più cosa pensa
+
+25
+00:01:50,220 --> 00:01:53,380
+Ho provato a chiedergli come sta
+
+26
+00:01:53,580 --> 00:01:57,420
+Lui ha detto "bene" e ha cambiato argomento
+
+27
+00:01:57,420 --> 00:02:00,180
+Forse è normale, forse cresciamo
+
+28
+00:02:00,500 --> 00:02:04,780
+Forse è questo che non riesco ad accettare
+
+29
+00:02:04,780 --> 00:02:08,380
+Luca non parla come prima
+
+30
+00:02:08,880 --> 00:02:12,020
+Risponde poco, guarda fuori
+
+31
+00:02:12,020 --> 00:02:15,820
+Non so cosa ho fatto di sbagliato
+
+32
+00:02:15,880 --> 00:02:18,940
+O forse non ho fatto niente
+
+33
+00:02:18,940 --> 00:02:23,860
+Marco ha organizzato tutto
+
+34
+00:02:24,540 --> 00:02:27,480
+Marco sa sempre cosa fare
+
+35
+00:02:27,480 --> 00:02:32,600
+Ma stanotte Marco non sa
+
+36
+00:02:32,600 --> 00:02:38,260
+Perché Luca è così lontano
+
+37
+00:02:38,260 --> 00:02:41,240
+Anche qui, anche adesso
+
+38
+00:02:41,700 --> 00:02:45,760
+Anche in questa macchina piccola
+
+39
+00:02:48,020 --> 00:02:51,240
+Quanto si può essere lontani
+
+40
+00:02:51,240 --> 00:02:55,440
+Da qualcuno che conosci da sempre
+
+41
+00:02:55,440 --> 00:02:58,200
+Forse questo viaggio era un errore
+
+42
+00:02:58,240 --> 00:03:01,960
+Forse volevo salvare qualcosa
+
+43
+00:03:01,960 --> 00:03:05,760
+Che stava già cambiando da solo
+
+44
+00:03:05,760 --> 00:03:08,500
+E non si può fermare
+
+45
+00:03:08,500 --> 00:03:12,020
+Ho paura che quando torniamo
+
+46
+00:03:12,020 --> 00:03:15,740
+Tutto sarà diverso per sempre
+
+47
+00:03:15,740 --> 00:03:18,640
+E io sarò ancora qui
+
+48
+00:03:18,640 --> 00:03:22,240
+Con i biglietti in mano
+
+49
+00:03:22,240 --> 00:03:27,480
+Marco ha organizzato tutto
+
+50
+00:03:28,140 --> 00:03:31,000
+Marco sa sempre cosa fare
+
+51
+00:03:31,000 --> 00:03:36,140
+Ma stanotte Marco non sa
+
+52
+00:03:36,140 --> 00:03:41,880
+Perché Luca è così lontano
+
+53
+00:03:41,880 --> 00:03:44,680
+Anche qui, anche adesso
+
+54
+00:03:44,680 --> 00:03:49,200
+Anche in questa macchina piccola
+
+55
+00:03:51,200 --> 00:03:54,700
+Quanto si può essere lontani
+
+56
+00:03:54,700 --> 00:03:58,820
+Da qualcuno che conosci da sempre
+
+57
+00:04:02,620 --> 00:04:12,240
+Da qualcuno che conosci da sempre...
+
+58
+00:04:12,240 --> 00:04:16,440
+Da sempre...

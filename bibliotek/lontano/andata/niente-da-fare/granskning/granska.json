@@ -1,0 +1,27 @@
+{
+ "luckor": [
+  {
+   "tid": "02:23.58",
+   "bedomning": "trolig",
+   "efter_rad": 38,
+   "forslag": [
+    "Il viaggio vero"
+   ],
+   "motivering": "Båda lyssningarna hör \"il viaggio vero\" direkt efter \"Forse è questo\", så raden sjungs troligen redan här. Rad 39 är misstänkt lång (7,8 s) och kan vara en upprepning eller en utdragen ton. Kontrollera att raden inte blir dubblerad."
+  },
+  {
+   "tid": "04:03.96",
+   "bedomning": "inte sång",
+   "efter_rad": 58,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti.\" efter sista raden är en typisk Whisper-hallucination i utklingning eller tystnad, inte sångtext."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 0,
+   "bedomning": "sjungs nog",
+   "motivering": "Det är versens första rad, och vers 1 har lika många rader (8) som vers 2. Whisper missar ofta första raden efter ett intro och hörde inget annat där, medan rad 1 och framåt hörs helt."
+  }
+ ]
+}

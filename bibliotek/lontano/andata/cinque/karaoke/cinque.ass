@@ -1,0 +1,54 @@
+[Script Info]
+Title: Cinque
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:15.70,0:00:20.16,Karaoke,,0,0,0,,{\k100}{\kf88}Il {\kf74}parcheggio {\kf8}è {\kf34}vuoto {\kf6}e {\kf16}fa {\kf90}freddo
+Dialogue: 0,0:00:18.86,0:00:23.64,Karaoke,,0,0,0,,{\k100}{\kf76}La {\kf106}macchina {\kf50}parte {\kf64}piano, {\kf52}piano
+Dialogue: 0,0:00:23.00,0:00:26.88,Karaoke,,0,0,0,,{\k100}{\kf64}Quattro {\kf44}mesi {\kf18}per {\kf108}arrivare {\kf24}qui
+Dialogue: 0,0:00:25.58,0:00:30.28,Karaoke,,0,0,0,,{\k100}{\kf152}E {\kf36}adesso {\kf34}non {\kf32}so {\kf42}cosa {\kf44}sento
+Dialogue: 0,0:00:28.98,0:00:33.58,Karaoke,,0,0,0,,{\k100}{\kf110}Ho {\kf46}detto {\kf36}"sì" {\kf76}quattro {\kf42}mesi {\kf20}fa
+Dialogue: 0,0:00:32.28,0:00:37.86,Karaoke,,0,0,0,,{\k100}{\kf152}Ma {\kf88}stanotte {\kf26}non {\kf62}riesco {\kf8}a {\kf92}dormire
+Dialogue: 0,0:00:36.56,0:00:40.72,Karaoke,,0,0,0,,{\k100}{\kf132}Guardo {\kf28}Marco {\kf30}che {\kf74}carica {\kf22}tutto
+Dialogue: 0,0:00:39.42,0:00:43.86,Karaoke,,0,0,0,,{\k100}{\kf82}Sembra {\kf72}sicuro, {\kf30}forse {\kf32}anche {\kf48}lui {\kf50}mente
+Dialogue: 0,0:00:44.12,0:00:48.04,Karaoke,,0,0,0,,{\k100}{\kf20}C'è {\kf80}qualcosa {\kf70}che {\kf48}non {\kf44}va
+Dialogue: 0,0:00:46.74,0:00:51.66,Karaoke,,0,0,0,,{\k100}{\kf110}Non {\kf44}so {\kf74}cosa, {\kf36}non {\kf44}so {\kf54}ancora
+Dialogue: 0,0:00:50.36,0:00:55.00,Karaoke,,0,0,0,,{\k100}{\kf152}Forse {\kf6}è {\kf40}solo {\kf136}stanchezza
+Dialogue: 0,0:00:53.70,0:00:58.06,Karaoke,,0,0,0,,{\k100}{\kf172}Forse {\kf10}è {\kf96}solo {\kf28}l'ora
+Dialogue: 0,0:00:58.98,0:01:03.90,Karaoke,,0,0,0,,{\k100}{\kf66}Siamo {\kf34}in {\kf72}cinque {\kf20}in {\kf40}questa {\kf130}macchina
+Dialogue: 0,0:01:02.60,0:01:10.96,Karaoke,,0,0,0,,{\k100}{\kf414}Siamo {\kf38}in {\kf72}cinque {\kf10}e {\kf32}non {\kf34}si {\kf106}parla
+Dialogue: 0,0:01:12.66,0:01:17.16,Karaoke,,0,0,0,,{\k100}{\kf64}L'Italia {\kf12}è {\kf72}lunga, {\kf54}il {\kf40}cielo {\kf10}è {\kf68}grigio
+Dialogue: 0,0:01:15.86,0:01:28.20,Karaoke,,0,0,0,,{\k100}{\kf240}Partiamo {\kf66}lo {\kf500}stesso, {\kf132}partiamo {\kf78}lo {\kf88}stesso
+Dialogue: 0,0:01:29.98,0:01:34.70,Karaoke,,0,0,0,,{\k100}{\kf100}Luca {\kf64}dorme {\kf18}già {\kf70}sul {\kf90}sedile
+Dialogue: 0,0:01:33.40,0:01:37.92,Karaoke,,0,0,0,,{\k100}{\kf132}Giulia {\kf34}cerca {\kf64}una {\kf92}canzone
+Dialogue: 0,0:01:36.62,0:01:41.78,Karaoke,,0,0,0,,{\k100}{\kf158}Dario {\kf36}dice {\kf32}che {\kf30}sarà {\kf130}bellissimo
+Dialogue: 0,0:01:40.48,0:01:45.20,Karaoke,,0,0,0,,{\k100}{\kf48}Sofia {\kf82}guarda {\kf52}fuori, {\kf54}non {\kf106}risponde
+Dialogue: 0,0:01:43.90,0:01:47.56,Karaoke,,0,0,0,,{\k100}{\kf40}Io {\kf8}ho {\kf56}voglia {\kf18}di {\kf58}tornare {\kf8}a {\kf48}casa
+Dialogue: 0,0:01:46.26,0:01:51.44,Karaoke,,0,0,0,,{\k100}{\kf126}Ma {\kf22}non {\kf18}lo {\kf64}dico, {\kf72}non {\kf24}lo {\kf62}dico
+Dialogue: 0,0:01:50.14,0:01:54.92,Karaoke,,0,0,0,,{\k100}{\kf62}Ho {\kf70}aspettato {\kf70}troppo {\kf34}questo {\kf112}viaggio
+Dialogue: 0,0:01:53.62,0:01:58.54,Karaoke,,0,0,0,,{\k100}{\kf74}Per {\kf134}ammettere {\kf22}che {\kf14}ho {\kf118}paura
+Dialogue: 0,0:01:58.64,0:02:02.60,Karaoke,,0,0,0,,{\k100}{\kf30}C'è {\kf70}qualcosa {\kf70}che {\kf48}non {\kf48}va
+Dialogue: 0,0:02:01.42,0:02:06.22,Karaoke,,0,0,0,,{\k100}{\kf90}Non {\kf48}so {\kf54}cosa, {\kf58}non {\kf42}so {\kf58}ancora
+Dialogue: 0,0:02:04.92,0:02:09.56,Karaoke,,0,0,0,,{\k100}{\kf144}Forse {\kf10}è {\kf36}solo {\kf144}stanchezza
+Dialogue: 0,0:02:08.44,0:02:12.54,Karaoke,,0,0,0,,{\k100}{\kf148}Forse {\kf8}è {\kf98}solo {\kf26}l'ora
+Dialogue: 0,0:02:13.00,0:02:18.28,Karaoke,,0,0,0,,{\k100}{\kf116}Siamo {\kf26}in {\kf76}cinque {\kf24}in {\kf42}questa {\kf114}macchina
+Dialogue: 0,0:02:20.14,0:02:25.32,Karaoke,,0,0,0,,{\k100}{\kf112}Siamo {\kf26}in {\kf78}cinque {\kf6}e {\kf36}non {\kf34}si {\kf96}parla
+Dialogue: 0,0:02:26.80,0:02:31.54,Karaoke,,0,0,0,,{\k100}{\kf96}L'Italia {\kf8}è {\kf70}lunga, {\kf58}il {\kf42}cielo {\kf6}è {\kf64}grigio
+Dialogue: 0,0:02:30.24,0:02:42.10,Karaoke,,0,0,0,,{\k100}{\kf238}Partiamo {\kf68}lo {\kf512}stesso, {\kf122}partiamo {\kf72}lo {\kf44}stesso
+Dialogue: 0,0:02:41.25,0:02:45.58,Karaoke,,0,0,0,,{\k100}{\kf61}La {\kf70}macchina {\kf22}non {\kf46}parte {\kf104}subito
+Dialogue: 0,0:02:44.28,0:02:48.50,Karaoke,,0,0,0,,{\k100}{\kf124}Fa {\kf20}un {\kf46}rumore {\kf56}strano, {\kf14}poi {\kf32}va
+Dialogue: 0,0:02:48.68,0:02:52.46,Karaoke,,0,0,0,,{\k100}{\kf42}L'odore {\kf46}di {\kf92}plastica {\kf68}calda
+Dialogue: 0,0:02:51.16,0:02:55.54,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf16}la {\kf84}strada {\kf28}che {\kf154}comincia {\kf24}già
+Dialogue: 0,0:02:54.24,0:03:00.58,Karaoke,,0,0,0,,{\k100}{\kf222}Siamo {\kf32}in {\kf74}cinque {\kf20}in {\kf42}questa {\kf114}macchina
+Dialogue: 0,0:02:59.28,0:03:07.64,Karaoke,,0,0,0,,{\k100}{\kf420}Siamo {\kf38}in {\kf72}cinque {\kf10}e {\kf30}non {\kf36}si {\kf100}parla
+Dialogue: 0,0:03:08.72,0:03:13.82,Karaoke,,0,0,0,,{\k100}{\kf128}L'Italia {\kf12}è {\kf70}lunga, {\kf58}il {\kf38}cielo {\kf8}è {\kf66}grigio
+Dialogue: 0,0:03:20.48,0:03:24.86,Karaoke,,0,0,0,,{\k100}{\kf140}Partiamo {\kf74}lo {\kf94}stesso
+Dialogue: 0,0:03:23.56,0:03:31.98,Karaoke,,0,0,0,,{\k100}{\kf538}Partiamo {\kf74}lo {\kf100}stesso...

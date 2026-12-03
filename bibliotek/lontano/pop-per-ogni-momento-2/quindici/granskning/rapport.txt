@@ -1,0 +1,5 @@
+Quindici: 124/126 ord hörda av Whisper (98 %).
+
+Rader där de flesta ord fick gissade tider – lyssna på dem:
+  [02:21.74] Quindici   (0/1 ord hörda)
+  [02:25.62] Quindici   (0/1 ord hörda)

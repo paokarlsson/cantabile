@@ -1,0 +1,41 @@
+[Script Info]
+Title: Ancora qui
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.46,0:00:15.88,Karaoke,,0,0,0,,{\k100}{\kf96}Io {\kf30}sono {\kf38}ancora {\kf48}qui
+Dialogue: 0,0:00:14.58,0:00:19.32,Karaoke,,0,0,0,,{\k100}{\kf194}La {\kf74}scuola {\kf28}non {\kf22}è {\kf26}qui
+Dialogue: 0,0:00:18.02,0:00:22.74,Karaoke,,0,0,0,,{\k100}{\kf136}La {\kf116}famiglia {\kf24}non {\kf38}è {\kf28}qui
+Dialogue: 0,0:00:21.44,0:00:26.14,Karaoke,,0,0,0,,{\k100}{\kf106}Ma {\kf38}io, {\kf68}sono {\kf58}ancora {\kf70}qui
+Dialogue: 0,0:00:24.84,0:00:29.62,Karaoke,,0,0,0,,{\k100}{\kf260}Sono {\kf62}vecchio? {\kf26}No
+Dialogue: 0,0:00:29.00,0:00:32.98,Karaoke,,0,0,0,,{\k100}{\kf184}Sono {\kf62}nuovo? {\kf22}No
+Dialogue: 0,0:00:31.88,0:00:39.86,Karaoke,,0,0,0,,{\k100}{\kf228}Sono {\kf58}solo {\kf76}io, {\kf246}ancora {\kf60}qui
+Dialogue: 0,0:00:40.46,0:00:46.90,Karaoke,,0,0,0,,{\k100}{\kf126}Ancora {\kf78}qui, {\kf230}ancora {\kf80}qui
+Dialogue: 0,0:00:45.60,0:00:57.10,Karaoke,,0,0,0,,{\k100}{\kf228}Tu {\kf56}dove {\kf162}sei? {\kf126}Io {\kf408}sono {\kf40}qui
+Dialogue: 0,0:00:56.14,0:01:00.52,Karaoke,,0,0,0,,{\k100}{\kf2}Ancora {\kf2}qui, {\kf124}ancora {\kf180}qui
+Dialogue: 0,0:01:00.46,0:01:06.08,Karaoke,,0,0,0,,{\k100}{\kf106}Non {\kf72}è {\kf80}bello, {\kf62}non {\kf28}è {\kf84}brutto
+Dialogue: 0,0:01:04.80,0:01:07.16,Karaoke,,0,0,0,,{\k100}{\kf54}Sono {\kf52}qui
+Dialogue: 0,0:01:08.08,0:01:12.80,Karaoke,,0,0,0,,{\k100}{\kf106}Ho {\kf26}un {\kf58}nome. {\kf48}Ho {\kf20}un {\kf84}paese
+Dialogue: 0,0:01:11.56,0:01:16.02,Karaoke,,0,0,0,,{\k100}{\kf96}Ho {\kf12}un {\kf80}fratello {\kf6}e {\kf14}una {\kf108}sorella
+Dialogue: 0,0:01:14.72,0:01:19.04,Karaoke,,0,0,0,,{\k100}{\kf148}Ma {\kf28}loro {\kf40}non {\kf46}sono {\kf40}qui
+Dialogue: 0,0:01:17.74,0:01:22.46,Karaoke,,0,0,0,,{\k100}{\kf106}E {\kf32}io, {\kf78}sono {\kf58}ancora {\kf68}qui
+Dialogue: 0,0:01:21.16,0:01:27.80,Karaoke,,0,0,0,,{\k100}{\kf142}Ancora {\kf82}qui, {\kf122}ancora {\kf188}qui
+Dialogue: 0,0:01:26.82,0:01:34.38,Karaoke,,0,0,0,,{\k100}{\kf190}Tu {\kf60}dove {\kf146}sei? {\kf140}Io {\kf46}sono {\kf44}qui
+Dialogue: 0,0:01:33.62,0:01:41.42,Karaoke,,0,0,0,,{\k100}{\kf226}Ancora {\kf122}qui, {\kf188}ancora {\kf114}qui
+Dialogue: 0,0:01:40.72,0:01:46.92,Karaoke,,0,0,0,,{\k100}{\kf70}Non {\kf168}è {\kf84}bello, {\kf58}non {\kf26}è {\kf84}brutto
+Dialogue: 0,0:01:45.64,0:01:48.12,Karaoke,,0,0,0,,{\k100}{\kf98}Sono {\kf20}qui
+Dialogue: 0,0:01:46.82,0:01:51.36,Karaoke,,0,0,0,,{\k100}{\kf56}Uno, {\kf82}due, {\kf70}tre, {\kf54}quattro, {\kf62}cinque
+Dialogue: 0,0:01:50.10,0:01:53.98,Karaoke,,0,0,0,,{\k100}{\kf28}Gli {\kf40}anni {\kf58}sono {\kf132}tanti
+Dialogue: 0,0:01:52.76,0:01:58.20,Karaoke,,0,0,0,,{\k100}{\kf106}Ma {\kf104}io {\kf80}sono {\kf56}ancora {\kf68}qui
+Dialogue: 0,0:02:09.06,0:02:15.44,Karaoke,,0,0,0,,{\k100}{\kf56}Ancora {\kf138}qui. {\kf234}Ancora {\kf80}qui
+Dialogue: 0,0:02:14.14,0:02:18.86,Karaoke,,0,0,0,,{\k100}{\kf222}Tu {\kf62}dove {\kf58}sei?
+Dialogue: 0,0:02:18.02,0:02:22.04,Karaoke,,0,0,0,,{\k100}{\kf184}Io {\kf48}sono {\kf40}qui
+Dialogue: 0,0:02:21.08,0:02:25.40,Karaoke,,0,0,0,,{\k100}{\kf248}Sono {\kf54}qui

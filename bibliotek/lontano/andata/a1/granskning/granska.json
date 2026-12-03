@@ -1,0 +1,25 @@
+{
+ "luckor": [
+  {
+   "tid": "02:33.50",
+   "bedomning": "säker",
+   "efter_rad": 43,
+   "forslag": [],
+   "motivering": "Luckan har samma tid som rad 44. Båda lyssningarna hörde ”100, 200, 300”, alltså raden ”Cento, duecento, trecento” skriven med siffror. Raden finns redan i texten, så inget ska läggas till."
+  },
+  {
+   "tid": "03:35.88",
+   "bedomning": "inte sång",
+   "efter_rad": 57,
+   "forslag": [],
+   "motivering": "”Grazie a tutti (per aver guardato il video)” är en typisk fras som Whisper hittar på i tystnad eller utklingande musik efter sista raden. Det är inte sång."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 44,
+   "bedomning": "sjungs nog",
+   "motivering": "Båda lyssningarna hörde ”100, 200, 300” precis på radens tid. Orden matchade bara inte eftersom Whisper skrev talen med siffror."
+  }
+ ]
+}

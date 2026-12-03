@@ -1,0 +1,87 @@
+[Script Info]
+Title: Buonasera città
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.42,0:00:17.00,Karaoke,,0,0,0,,{\k100}{\kf64}Oh-oh, {\kf64}oh-oh
+Dialogue: 0,0:00:15.70,0:00:18.28,Karaoke,,0,0,0,,{\k100}{\kf64}Oh-oh, {\kf64}oh-oh
+Dialogue: 0,0:00:16.98,0:00:20.62,Karaoke,,0,0,0,,{\k100}{\kf140}Buonasera, {\kf94}città
+Dialogue: 0,0:00:19.32,0:00:23.78,Karaoke,,0,0,0,,{\k100}{\kf78}La {\kf186}strada {\kf16}è {\kf36}grande
+Dialogue: 0,0:00:22.48,0:00:27.32,Karaoke,,0,0,0,,{\k100}{\kf254}Io {\kf34}sono {\kf66}qui
+Dialogue: 0,0:00:26.02,0:00:31.04,Karaoke,,0,0,0,,{\k100}{\kf296}Tu {\kf22}sei {\kf54}lì
+Dialogue: 0,0:00:29.74,0:00:35.04,Karaoke,,0,0,0,,{\k100}{\kf262}Ho {\kf28}un {\kf110}telefono
+Dialogue: 0,0:00:33.80,0:00:38.48,Karaoke,,0,0,0,,{\k100}{\kf190}Ma {\kf26}tu {\kf26}non {\kf96}parli
+Dialogue: 0,0:00:37.20,0:00:41.94,Karaoke,,0,0,0,,{\k100}{\kf220}Io {\kf36}non {\kf88}parlo
+Dialogue: 0,0:00:40.76,0:00:45.36,Karaoke,,0,0,0,,{\k100}{\kf202}Mi {\kf128}dispiace
+Dialogue: 0,0:00:44.16,0:00:48.62,Karaoke,,0,0,0,,{\k100}{\kf218}Un {\kf44}giorno {\kf54}va
+Dialogue: 0,0:00:47.52,0:00:50.34,Karaoke,,0,0,0,,{\k100}{\kf84}Un {\kf45}anno {\kf23}va
+Dialogue: 0,0:00:49.26,0:00:52.32,Karaoke,,0,0,0,,{\k100}{\kf72}Noi {\kf30}siamo {\kf74}grandi
+Dialogue: 0,0:00:51.40,0:00:54.00,Karaoke,,0,0,0,,{\k100}{\kf48}Sì, {\kf28}va {\kf54}bene
+Dialogue: 0,0:00:52.78,0:00:55.98,Karaoke,,0,0,0,,{\k100}{\kf134}Tu {\kf56}vai
+Dialogue: 0,0:00:54.74,0:00:56.90,Karaoke,,0,0,0,,{\k100}{\kf34}Io {\kf52}vado
+Dialogue: 0,0:00:55.72,0:00:58.62,Karaoke,,0,0,0,,{\k100}{\kf44}La {\kf40}casa {\kf26}è {\kf50}lì
+Dialogue: 0,0:00:57.32,0:01:01.44,Karaoke,,0,0,0,,{\k100}{\kf126}La {\kf46}strada {\kf42}è {\kf68}qui
+Dialogue: 0,0:01:00.14,0:01:05.58,Karaoke,,0,0,0,,{\k100}{\kf186}Oh-oh, {\kf170}amico {\kf58}mio
+Dialogue: 0,0:01:04.68,0:01:09.04,Karaoke,,0,0,0,,{\k100}{\kf118}Oh-oh, {\kf64}io {\kf62}sono {\kf62}qui
+Dialogue: 0,0:01:08.06,0:01:12.70,Karaoke,,0,0,0,,{\k100}{\kf140}Oh-oh, {\kf88}tu {\kf60}sei {\kf46}lì
+Dialogue: 0,0:01:11.58,0:01:16.58,Karaoke,,0,0,0,,{\k100}{\kf116}Oh-oh, {\kf162}amico {\kf92}mio
+Dialogue: 0,0:01:16.00,0:01:19.70,Karaoke,,0,0,0,,{\k100}{\kf30}Oh-oh, {\kf94}un {\kf58}giorno {\kf58}va
+Dialogue: 0,0:01:18.72,0:01:23.24,Karaoke,,0,0,0,,{\k100}{\kf198}Oh-oh, {\kf16}un {\kf44}anno {\kf64}va
+Dialogue: 0,0:01:22.22,0:01:27.00,Karaoke,,0,0,0,,{\k100}{\kf152}Oh-oh, {\kf48}noi {\kf70}siamo {\kf78}grandi
+Dialogue: 0,0:01:26.06,0:01:30.26,Karaoke,,0,0,0,,{\k100}{\kf82}Oh-oh, {\kf208}andiamo
+Dialogue: 0,0:01:28.96,0:01:30.60,Karaoke,,0,0,0,,{\k100}{\kf17}Oh-oh, {\kf17}oh-oh
+Dialogue: 0,0:01:29.30,0:01:34.06,Karaoke,,0,0,0,,{\k100}{\kf116}Oh-oh, {\kf172}amico {\kf58}mio
+Dialogue: 0,0:01:32.82,0:01:37.38,Karaoke,,0,0,0,,{\k100}{\kf130}Oh-oh, {\kf196}oh-oh
+Dialogue: 0,0:01:36.52,0:01:40.88,Karaoke,,0,0,0,,{\k100}{\kf98}Oh-oh, {\kf208}andiamo
+Dialogue: 0,0:01:42.52,0:01:45.68,Karaoke,,0,0,0,,{\k100}{\kf76}Ciao, {\kf76}amico {\kf34}mio
+Dialogue: 0,0:01:44.54,0:01:46.60,Karaoke,,0,0,0,,{\k100}{\kf26}Come {\kf50}stai?
+Dialogue: 0,0:01:45.52,0:01:48.46,Karaoke,,0,0,0,,{\k100}{\kf76}Io {\kf18}sto {\kf70}bene
+Dialogue: 0,0:01:47.20,0:01:50.16,Karaoke,,0,0,0,,{\k100}{\kf16}E {\kf42}tu, {\kf64}come {\kf44}stai?
+Dialogue: 0,0:01:49.12,0:01:52.52,Karaoke,,0,0,0,,{\k100}{\kf70}La {\kf62}città {\kf30}è {\kf48}grande
+Dialogue: 0,0:01:51.66,0:01:54.84,Karaoke,,0,0,0,,{\k100}{\kf36}La {\kf38}casa {\kf22}è {\kf92}piccola
+Dialogue: 0,0:01:53.62,0:01:56.10,Karaoke,,0,0,0,,{\k100}{\kf38}Tu {\kf30}sei {\kf50}lì
+Dialogue: 0,0:01:54.90,0:01:57.78,Karaoke,,0,0,0,,{\k100}{\kf66}Io {\kf36}sono {\kf56}qui
+Dialogue: 0,0:01:56.48,0:01:59.96,Karaoke,,0,0,0,,{\k100}{\kf126}Non {\kf26}è {\kf66}facile
+Dialogue: 0,0:01:58.88,0:02:01.50,Karaoke,,0,0,0,,{\k100}{\kf70}Non {\kf20}è {\kf42}male
+Dialogue: 0,0:02:00.52,0:02:03.60,Karaoke,,0,0,0,,{\k100}{\kf74}Sono {\kf104}stanco
+Dialogue: 0,0:02:02.30,0:02:04.74,Karaoke,,0,0,0,,{\k100}{\kf50}Ma {\kf24}sto {\kf40}bene
+Dialogue: 0,0:02:03.44,0:02:06.66,Karaoke,,0,0,0,,{\k100}{\kf156}Tu {\kf36}vai
+Dialogue: 0,0:02:05.52,0:02:07.72,Karaoke,,0,0,0,,{\k100}{\kf40}Io {\kf50}vado
+Dialogue: 0,0:02:06.52,0:02:09.72,Karaoke,,0,0,0,,{\k100}{\kf114}Non {\kf76}parli
+Dialogue: 0,0:02:08.48,0:02:11.48,Karaoke,,0,0,0,,{\k100}{\kf94}Non {\kf76}parlo
+Dialogue: 0,0:02:12.14,0:02:16.40,Karaoke,,0,0,0,,{\k100}{\kf120}Oh-oh, {\kf120}amico {\kf56}mio
+Dialogue: 0,0:02:15.34,0:02:19.76,Karaoke,,0,0,0,,{\k100}{\kf96}Oh-oh, {\kf98}io {\kf58}sono {\kf60}qui
+Dialogue: 0,0:02:18.46,0:02:23.58,Karaoke,,0,0,0,,{\k100}{\kf204}Oh-oh, {\kf54}tu {\kf54}sei {\kf70}lì
+Dialogue: 0,0:02:22.28,0:02:26.98,Karaoke,,0,0,0,,{\k100}{\kf114}Oh-oh, {\kf158}amico {\kf68}mio
+Dialogue: 0,0:02:25.68,0:02:30.30,Karaoke,,0,0,0,,{\k100}{\kf192}Oh-oh, {\kf38}un {\kf52}giorno {\kf50}va
+Dialogue: 0,0:02:29.32,0:02:33.82,Karaoke,,0,0,0,,{\k100}{\kf192}Oh-oh, {\kf24}un {\kf38}anno {\kf66}va
+Dialogue: 0,0:02:32.52,0:02:37.44,Karaoke,,0,0,0,,{\k100}{\kf144}Oh-oh, {\kf70}noi {\kf80}siamo {\kf68}grandi
+Dialogue: 0,0:02:36.14,0:02:40.58,Karaoke,,0,0,0,,{\k100}{\kf128}Oh-oh, {\kf186}andiamo
+Dialogue: 0,0:02:39.28,0:02:42.84,Karaoke,,0,0,0,,{\k100}{\kf144}Io {\kf50}e {\kf32}tu
+Dialogue: 0,0:02:41.54,0:02:44.70,Karaoke,,0,0,0,,{\k100}{\kf90}Qui {\kf56}e {\kf40}lì
+Dialogue: 0,0:02:43.40,0:02:46.30,Karaoke,,0,0,0,,{\k100}{\kf50}Un {\kf54}giorno {\kf56}va
+Dialogue: 0,0:02:45.18,0:02:47.90,Karaoke,,0,0,0,,{\k100}{\kf50}Un {\kf44}anno {\kf48}va
+Dialogue: 0,0:02:46.60,0:02:50.08,Karaoke,,0,0,0,,{\k100}{\kf98}Mi {\kf120}dispiace
+Dialogue: 0,0:02:48.78,0:02:51.76,Karaoke,,0,0,0,,{\k100}{\kf58}Ma {\kf64}va {\kf46}bene
+Dialogue: 0,0:02:50.46,0:02:54.00,Karaoke,,0,0,0,,{\k100}{\kf64}Io {\kf98}sono {\kf62}qui
+Dialogue: 0,0:02:52.84,0:02:55.56,Karaoke,,0,0,0,,{\k100}{\kf106}Amico {\kf36}mio
+Dialogue: 0,0:02:54.26,0:02:58.50,Karaoke,,0,0,0,,{\k100}{\kf100}Oh-oh, {\kf132}amico {\kf62}mio
+Dialogue: 0,0:02:57.20,0:03:01.82,Karaoke,,0,0,0,,{\k100}{\kf142}Oh-oh, {\kf82}io {\kf50}sono {\kf58}qui
+Dialogue: 0,0:03:00.52,0:03:05.38,Karaoke,,0,0,0,,{\k100}{\kf146}Oh-oh, {\kf100}tu {\kf68}sei {\kf42}lì
+Dialogue: 0,0:03:04.18,0:03:08.98,Karaoke,,0,0,0,,{\k100}{\kf82}Oh-oh, {\kf192}amico {\kf76}mio
+Dialogue: 0,0:03:07.68,0:03:12.24,Karaoke,,0,0,0,,{\k100}{\kf186}Oh-oh, {\kf30}un {\kf54}giorno {\kf56}va
+Dialogue: 0,0:03:11.24,0:03:15.76,Karaoke,,0,0,0,,{\k100}{\kf180}Oh-oh, {\kf22}un {\kf50}anno {\kf70}va
+Dialogue: 0,0:03:14.46,0:03:19.32,Karaoke,,0,0,0,,{\k100}{\kf162}Oh-oh, {\kf58}noi {\kf68}siamo {\kf68}grandi
+Dialogue: 0,0:03:18.48,0:03:22.46,Karaoke,,0,0,0,,{\k100}{\kf74}Oh-oh, {\kf194}andiamo
+Dialogue: 0,0:03:30.46,0:03:32.68,Karaoke,,0,0,0,,{\k100}{\kf34}Oh-oh, {\kf58}oh-oh
+Dialogue: 0,0:03:31.62,0:03:36.76,Karaoke,,0,0,0,,{\k100}{\kf168}Oh-oh, {\kf160}amico {\kf56}mio
+Dialogue: 0,0:03:35.46,0:03:37.22,Karaoke,,0,0,0,,{\k100}{\kf23}Oh-oh, {\kf23}oh-oh
+Dialogue: 0,0:03:35.92,0:03:43.96,Karaoke,,0,0,0,,{\k100}{\kf390}Io {\kf198}sono {\kf86}qui

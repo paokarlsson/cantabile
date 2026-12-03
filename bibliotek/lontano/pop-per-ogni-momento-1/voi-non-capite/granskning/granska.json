@@ -1,0 +1,30 @@
+{
+ "luckor": [
+  {
+   "tid": "01:48.16",
+   "bedomning": "trolig",
+   "efter_rad": 21,
+   "forslag": [
+    "Oh, oh, oh, oh, oh"
+   ],
+   "motivering": "Båda lyssningarna hörde bara vokaliserat \"oh\" i mellanspelet efter refrängen. Det sjungs troligen, men exakt hur många \"oh\" det är går inte att veta."
+  },
+  {
+   "tid": "02:20.00",
+   "bedomning": "trolig",
+   "efter_rad": 23,
+   "forslag": [
+    "Voi siete lì"
+   ],
+   "motivering": "Båda lyssningarna hörde \"Voi siete lì\", och utan ledtråd hördes den två gånger, så slutet av rad 23 upprepas troligen. Luckan ligger dock inom rad 23:s tidsspann, så det kan också vara själva raden."
+  },
+  {
+   "tid": "03:00.32",
+   "bedomning": "inte sång",
+   "efter_rad": 28,
+   "forslag": [],
+   "motivering": "\"Grazie a tutti\" och en undertextkredit är typiska påhitt från Whisper i tystnad eller musik i slutet av låten."
+  }
+ ],
+ "svaga_rader": []
+}

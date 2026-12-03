@@ -1,0 +1,43 @@
+[Script Info]
+Title: Notte a Bogliasco
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:15.10,0:00:20.32,Karaoke,,0,0,0,,{\k100}{\kf98}Una {\kf38}sera {\kf26}di {\kf68}ottobre {\kf88}sopra {\kf74}Bogliasco
+Dialogue: 0,0:00:19.02,0:00:23.62,Karaoke,,0,0,0,,{\k100}{\kf90}Il {\kf50}mare {\kf14}è {\kf46}nero {\kf66}sotto {\kf36}di {\kf28}noi
+Dialogue: 0,0:00:22.32,0:00:26.82,Karaoke,,0,0,0,,{\k100}{\kf146}Solo {\kf26}il {\kf48}faro {\kf16}nella {\kf84}notte
+Dialogue: 0,0:00:25.52,0:00:32.58,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf194}il {\kf50}suono {\kf20}delle {\kf80}onde {\kf230}lontano
+Dialogue: 0,0:00:33.60,0:00:38.80,Karaoke,,0,0,0,,{\k100}{\kf112}Non {\kf82}so {\kf32}perché {\kf66}stasera {\kf18}è {\kf80}diverso
+Dialogue: 0,0:00:37.50,0:00:42.60,Karaoke,,0,0,0,,{\k100}{\kf130}Forse {\kf6}il {\kf50}vino, {\kf80}forse {\kf14}il {\kf100}silenzio
+Dialogue: 0,0:00:41.30,0:00:45.50,Karaoke,,0,0,0,,{\k100}{\kf94}Ma {\kf52}sento {\kf16}che {\kf36}qualcosa {\kf92}aspetta
+Dialogue: 0,0:00:44.20,0:00:50.00,Karaoke,,0,0,0,,{\k100}{\kf114}Dietro {\kf16}le {\kf50}parole {\kf44}che {\kf128}non {\kf98}diciamo
+Dialogue: 0,0:00:48.70,0:00:53.80,Karaoke,,0,0,0,,{\k100}{\kf258}E {\kf34}allora {\kf88}parlo
+Dialogue: 0,0:00:52.50,0:00:58.58,Karaoke,,0,0,0,,{\k100}{\kf84}Di {\kf24}mia {\kf62}madre, {\kf76}della {\kf84}canzone {\kf30}che {\kf118}cantava
+Dialogue: 0,0:00:57.28,0:01:02.44,Karaoke,,0,0,0,,{\k100}{\kf58}Che {\kf40}adesso {\kf36}fa {\kf82}male {\kf96}ogni {\kf74}volta
+Dialogue: 0,0:01:03.86,0:01:07.78,Karaoke,,0,0,0,,{\k100}{\kf138}E {\kf32}io {\kf92}ascolto
+Dialogue: 0,0:01:06.48,0:01:11.04,Karaoke,,0,0,0,,{\k100}{\kf38}E {\kf42}poi {\kf64}racconto {\kf34}del {\kf32}mio {\kf116}silenzio
+Dialogue: 0,0:01:09.74,0:01:18.08,Karaoke,,0,0,0,,{\k100}{\kf74}Di {\kf26}chi {\kf18}mi {\kf60}amava {\kf128}e {\kf104}non {\kf86}mi {\kf208}trovava
+Dialogue: 0,0:01:16.78,0:01:22.20,Karaoke,,0,0,0,,{\k100}{\kf254}Caduta {\kf158}libera
+Dialogue: 0,0:01:20.90,0:01:25.94,Karaoke,,0,0,0,,{\k100}{\kf216}Non {\kf34}so {\kf44}dove {\kf80}andiamo
+Dialogue: 0,0:01:24.64,0:01:29.24,Karaoke,,0,0,0,,{\k100}{\kf146}Caduta {\kf184}libera
+Dialogue: 0,0:01:27.94,0:01:32.96,Karaoke,,0,0,0,,{\k100}{\kf126}Ma {\kf24}la {\kf28}tua {\kf68}mano {\kf34}è {\kf36}nella {\kf56}mia
+Dialogue: 0,0:01:31.66,0:01:37.00,Karaoke,,0,0,0,,{\k100}{\kf96}E {\kf60}forse {\kf18}non {\kf66}serve {\kf164}sapere
+Dialogue: 0,0:01:35.80,0:01:40.28,Karaoke,,0,0,0,,{\k100}{\kf84}Forse {\kf50}basta {\kf184}cadere
+Dialogue: 0,0:01:38.98,0:01:43.18,Karaoke,,0,0,0,,{\k100}{\kf102}Caduta {\kf188}libera
+Dialogue: 0,0:01:41.88,0:01:50.12,Karaoke,,0,0,0,,{\k100}{\kf78}E {\kf30}non {\kf16}ho {\kf24}più {\kf102}paura {\kf338}di {\kf106}sentire
+Dialogue: 0,0:01:48.82,0:01:52.40,Karaoke,,0,0,0,,{\k100}{\kf106}Nessuno {\kf14}mi {\kf12}ha {\kf14}mai {\kf54}ascoltata {\kf28}così
+Dialogue: 0,0:01:51.10,0:01:56.02,Karaoke,,0,0,0,,{\k100}{\kf206}Senza {\kf56}cercare {\kf14}di {\kf46}aggiustare {\kf40}niente
+Dialogue: 0,0:01:54.72,0:01:59.86,Karaoke,,0,0,0,,{\k100}{\kf220}Nessuno {\kf2}ha {\kf22}mai {\kf30}visto {\kf30}quello {\kf18}che {\kf62}nascondo
+Dialogue: 0,0:01:58.56,0:02:03.58,Karaoke,,0,0,0,,{\k100}{\kf164}E {\kf58}restato {\kf42}lì {\kf70}lo {\kf38}stesso
+Dialogue: 0,0:02:02.28,0:02:08.10,Karaoke,,0,0,0,,{\k100}{\kf238}Due {\kf52}persone {\kf50}che {\kf112}smettono
+Dialogue: 0,0:02:06.80,0:02:12.04,Karaoke,,0,0,0,,{\k100}{\kf114}Di {\kf176}trattenere {\kf8}il {\kf96}respiro
+Dialogue: 0,0:02:10.74,0:02:16.10,Karaoke,,0,0,0,,{\k100}{\kf242}Caduta {\kf164}libera
+Dialogue: 0,0:02:17.62,0:02:24.06,Karaoke,,0,0,0,,{\k100}{\kf140}Non {\kf140}so {\kf104}dove {\kf130}andiamo

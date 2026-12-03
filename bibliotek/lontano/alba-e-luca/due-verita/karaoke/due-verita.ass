@@ -1,0 +1,69 @@
+[Script Info]
+Title: Due verità
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Karaoke,Arial,56,&H0000C8FF,&H00FFFFFF,&H00202020,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:13.72,0:00:19.94,Karaoke,,0,0,0,,{\k100}{\kf140}Ci {\kf72}vediamo {\kf100}sulla {\kf82}panchina {\kf6}a {\kf92}Boccadasse
+Dialogue: 0,0:00:18.64,0:00:25.18,Karaoke,,0,0,0,,{\k100}{\kf62}Ho {\kf110}portato {\kf50}queste {\kf62}parole {\kf88}per {\kf30}tre {\kf122}settimane
+Dialogue: 0,0:00:23.88,0:00:27.92,Karaoke,,0,0,0,,{\k100}{\kf86}E {\kf36}adesso {\kf74}pesano {\kf78}troppo
+Dialogue: 0,0:00:26.62,0:00:33.16,Karaoke,,0,0,0,,{\k100}{\kf98}Giulia, {\kf16}i {\kf78}messaggi, {\kf44}i {\kf66}cuori, {\kf68}"ci {\kf72}vediamo {\kf82}domani"
+Dialogue: 0,0:00:31.94,0:00:35.80,Karaoke,,0,0,0,,{\k100}{\kf46}Mi {\kf48}guarda {\kf2}e {\kf56}finalmente {\kf104}parla
+Dialogue: 0,0:00:34.58,0:00:40.10,Karaoke,,0,0,0,,{\k100}{\kf50}E {\kf28}io {\kf26}prima {\kf34}mi {\kf56}sento {\kf90}leggero, {\kf28}è {\kf42}solo {\kf68}questo?
+Dialogue: 0,0:00:39.34,0:00:42.86,Karaoke,,0,0,0,,{\k100}{\kf68}Giulia {\kf4}è {\kf28}come {\kf26}una {\kf96}sorella
+Dialogue: 0,0:00:41.76,0:00:46.42,Karaoke,,0,0,0,,{\k100}{\kf34}Non {\kf18}c'è {\kf66}niente, {\kf70}non {\kf14}c'è {\kf18}mai {\kf32}stato {\kf84}niente
+Dialogue: 0,0:00:45.12,0:00:48.52,Karaoke,,0,0,0,,{\k100}{\kf40}Ma {\kf40}poi {\kf130}capisco
+Dialogue: 0,0:00:47.94,0:00:52.62,Karaoke,,0,0,0,,{\k100}{\kf8}Tre {\kf90}settimane, {\kf34}e {\kf28}non {\kf30}hai {\kf24}detto {\kf32}una {\kf92}parola
+Dialogue: 0,0:00:51.32,0:00:57.48,Karaoke,,0,0,0,,{\k100}{\kf102}Non {\kf28}ti {\kf88}fidavi {\kf150}abbastanza {\kf48}per {\kf70}chiedere
+Dialogue: 0,0:00:58.00,0:01:01.70,Karaoke,,0,0,0,,{\k100}{\kf90}E {\kf36}tu {\kf24}non {\kf90}vedevi
+Dialogue: 0,0:01:00.40,0:01:04.78,Karaoke,,0,0,0,,{\k100}{\kf44}Che {\kf38}stavo {\kf96}sparendo {\kf20}un {\kf34}po' {\kf30}ogni {\kf46}giorno
+Dialogue: 0,0:01:04.94,0:01:12.04,Karaoke,,0,0,0,,{\k100}{\kf90}Non {\kf74}dovevo {\kf244}chiedere, {\kf90}dovevi {\kf82}vedere
+Dialogue: 0,0:01:12.50,0:01:15.52,Karaoke,,0,0,0,,{\k100}{\kf90}Due {\kf82}verità
+Dialogue: 0,0:01:14.22,0:01:19.46,Karaoke,,0,0,0,,{\k100}{\kf72}La {\kf30}tua {\kf20}e {\kf16}la {\kf36}mia, {\kf2}e {\kf100}nessuna {\kf22}è {\kf96}sbagliata
+Dialogue: 0,0:01:18.16,0:01:22.58,Karaoke,,0,0,0,,{\k100}{\kf220}Due {\kf92}verità
+Dialogue: 0,0:01:21.28,0:01:26.12,Karaoke,,0,0,0,,{\k100}{\kf66}Che {\kf58}fanno {\kf56}male {\kf54}allo {\kf26}stesso {\kf94}modo
+Dialogue: 0,0:01:26.00,0:01:29.92,Karaoke,,0,0,0,,{\k100}{\kf118}Tu {\kf60}dici {\kf84}fiducia
+Dialogue: 0,0:01:28.62,0:01:31.76,Karaoke,,0,0,0,,{\k100}{\kf28}Io {\kf50}dico {\kf106}attenzione
+Dialogue: 0,0:01:30.46,0:01:33.34,Karaoke,,0,0,0,,{\k100}{\kf58}Due {\kf100}verità
+Dialogue: 0,0:01:32.70,0:01:39.82,Karaoke,,0,0,0,,{\k100}{\kf158}E {\kf12}in {\kf38}mezzo {\kf6}il {\kf116}silenzio {\kf34}che {\kf58}ci {\kf14}ha {\kf112}portato {\kf34}qui
+Dialogue: 0,0:01:38.52,0:01:43.18,Karaoke,,0,0,0,,{\k100}{\kf80}Hai {\kf76}ragione, {\kf88}dovevo {\kf92}parlare
+Dialogue: 0,0:01:41.90,0:01:46.56,Karaoke,,0,0,0,,{\k100}{\kf32}È {\kf58}quello {\kf26}che {\kf68}faccio, {\kf20}mi {\kf52}chiudo, {\kf80}aspetto
+Dialogue: 0,0:01:45.30,0:01:50.12,Karaoke,,0,0,0,,{\k100}{\kf82}Costruisco {\kf28}una {\kf72}storia {\kf20}nella {\kf64}mia {\kf86}testa
+Dialogue: 0,0:01:48.82,0:01:53.20,Karaoke,,0,0,0,,{\k100}{\kf2}E {\kf24}quando {\kf82}crolla {\kf20}do {\kf42}la {\kf100}colpa {\kf6}a {\kf32}te
+Dialogue: 0,0:01:52.70,0:01:57.10,Karaoke,,0,0,0,,{\k100}{\kf70}Hai {\kf74}ragione, {\kf84}dovevo {\kf82}guardare
+Dialogue: 0,0:01:55.86,0:02:00.60,Karaoke,,0,0,0,,{\k100}{\kf14}È {\kf44}quello {\kf44}che {\kf74}faccio, {\kf32}dico {\kf22}che {\kf24}va {\kf30}tutto {\kf60}bene
+Dialogue: 0,0:01:59.30,0:02:03.90,Karaoke,,0,0,0,,{\k100}{\kf92}Sorrido, {\kf86}cucino, {\kf56}parlo {\kf30}con {\kf66}tutti
+Dialogue: 0,0:02:02.60,0:02:06.52,Karaoke,,0,0,0,,{\k100}{\kf40}E {\kf26}non {\kf56}vedo {\kf18}chi {\kf24}ho {\kf98}davanti
+Dialogue: 0,0:02:05.22,0:02:10.36,Karaoke,,0,0,0,,{\k100}{\kf104}Lo {\kf32}stesso {\kf74}errore {\kf32}da {\kf52}due {\kf90}lati
+Dialogue: 0,0:02:09.06,0:02:13.94,Karaoke,,0,0,0,,{\k100}{\kf50}La {\kf50}stessa {\kf64}paura {\kf48}con {\kf46}due {\kf100}nomi
+Dialogue: 0,0:02:12.64,0:02:15.26,Karaoke,,0,0,0,,{\k100}{\kf52}Due {\kf80}verità
+Dialogue: 0,0:02:14.04,0:02:19.00,Karaoke,,0,0,0,,{\k100}{\kf58}La {\kf16}tua {\kf36}e {\kf12}la {\kf56}mia, {\kf18}e {\kf72}nessuna {\kf20}è {\kf78}sbagliata
+Dialogue: 0,0:02:18.96,0:02:22.30,Karaoke,,0,0,0,,{\k100}{\kf102}Due {\kf102}verità
+Dialogue: 0,0:02:21.00,0:02:25.72,Karaoke,,0,0,0,,{\k100}{\kf60}Che {\kf58}fanno {\kf52}male {\kf56}allo {\kf30}stesso {\kf86}modo
+Dialogue: 0,0:02:25.68,0:02:29.54,Karaoke,,0,0,0,,{\k100}{\kf102}Tu {\kf72}dici {\kf82}fiducia
+Dialogue: 0,0:02:28.24,0:02:31.22,Karaoke,,0,0,0,,{\k100}{\kf26}Io {\kf58}dico {\kf84}attenzione
+Dialogue: 0,0:02:29.92,0:02:32.98,Karaoke,,0,0,0,,{\k100}{\kf72}Due {\kf104}verità
+Dialogue: 0,0:02:31.92,0:02:39.44,Karaoke,,0,0,0,,{\k100}{\kf196}E {\kf14}in {\kf30}mezzo {\kf10}il {\kf114}silenzio {\kf34}che {\kf56}ci {\kf18}ha {\kf116}portato {\kf34}qui
+Dialogue: 0,0:02:38.14,0:02:42.78,Karaoke,,0,0,0,,{\k100}{\kf106}(Alba) {\kf16}Me {\kf20}ne {\kf60}vado, {\kf10}è {\kf24}la {\kf30}prima {\kf68}volta
+Dialogue: 0,0:02:41.48,0:02:46.30,Karaoke,,0,0,0,,{\k100}{\kf110}(Luca) {\kf26}Se {\kf22}ne {\kf50}va, {\kf18}è {\kf24}la {\kf32}prima {\kf70}volta
+Dialogue: 0,0:02:45.00,0:02:49.92,Karaoke,,0,0,0,,{\k100}{\kf104}(Alba) {\kf62}Cammino {\kf24}verso {\kf46}casa {\kf20}e {\kf16}non {\kf22}mi {\kf68}giro
+Dialogue: 0,0:02:48.62,0:02:53.72,Karaoke,,0,0,0,,{\k100}{\kf96}(Luca) {\kf8}La {\kf48}guardo {\kf20}andare {\kf98}e {\kf24}non {\kf30}la {\kf56}chiamo
+Dialogue: 0,0:02:52.42,0:02:55.72,Karaoke,,0,0,0,,{\k100}{\kf2}(Together) {\kf46}È {\kf22}la {\kf38}prima {\kf92}volta
+Dialogue: 0,0:02:54.64,0:02:57.32,Karaoke,,0,0,0,,{\k100}{\kf24}Che {\kf16}fa {\kf46}così {\kf52}male
+Dialogue: 0,0:02:56.02,0:02:59.42,Karaoke,,0,0,0,,{\k100}{\kf78}Perché {\kf18}è {\kf14}la {\kf32}prima {\kf68}volta
+Dialogue: 0,0:02:58.30,0:03:01.46,Karaoke,,0,0,0,,{\k100}{\kf8}Che {\kf48}conta {\kf130}davvero
+Dialogue: 0,0:03:05.14,0:03:07.68,Karaoke,,0,0,0,,{\k100}{\kf62}Due {\kf62}verità
+Dialogue: 0,0:03:06.62,0:03:09.40,Karaoke,,0,0,0,,{\k100}{\kf46}La {\kf30}tua {\kf20}e {\kf12}la {\kf40}mia
+Dialogue: 0,0:03:08.10,0:03:11.16,Karaoke,,0,0,0,,{\k100}{\kf100}Due {\kf76}verità
+Dialogue: 0,0:03:09.86,0:03:14.34,Karaoke,,0,0,0,,{\k100}{\kf56}E {\kf58}adesso, {\kf204}silenzio
+Dialogue: 0,0:03:13.62,0:03:16.58,Karaoke,,0,0,0,,{\k100}{\kf106}Nessuno {\kf14}ha {\kf46}vinto
+Dialogue: 0,0:03:15.44,0:03:18.50,Karaoke,,0,0,0,,{\k100}{\kf96}Nessuno {\kf18}ha {\kf62}perso
+Dialogue: 0,0:03:17.20,0:03:21.56,Karaoke,,0,0,0,,{\k100}{\kf120}Due {\kf186}verità
+Dialogue: 0,0:03:20.26,0:03:25.42,Karaoke,,0,0,0,,{\k100}{\kf136}E {\kf74}andiamo {\kf52}via {\kf38}da {\kf86}soli

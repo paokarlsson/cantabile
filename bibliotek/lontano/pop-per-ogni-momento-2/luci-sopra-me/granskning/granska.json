@@ -1,0 +1,30 @@
+{
+ "luckor": [
+  {
+   "tid": "00:06.50",
+   "bedomning": "trolig",
+   "efter_rad": 1,
+   "forslag": [
+    "Luci sopra me"
+   ],
+   "motivering": "Utan ledtråd hörde Whisper tydligt (0,86) \"luci sopra me\", alltså troligen ett eko av slutet på rad 1. Med ledtråd hördes bara ett osäkert \"Oh-oh-oh\" (0,46), som kan komma från ledtråden."
+  }
+ ],
+ "svaga_rader": [
+  {
+   "rad": 2,
+   "bedomning": "oklart",
+   "motivering": "Utan ledtråd hörde Whisper \"luci sopra me\" här och inget \"oh-oh-oh\". Med ledtråd hördes ett osäkert \"Oh-oh-oh\". Det kan vara en bakgrundssång under ekot, men det bekräftas inte."
+  },
+  {
+   "rad": 51,
+   "bedomning": "sjungs nog",
+   "motivering": "Det ligger i outrot mellan rader som hörs tydligt. Whisper missar \"oh-oh-oh\" genom hela låten, också i refrängerna (rad 13, 17, 31 osv.)."
+  },
+  {
+   "rad": 53,
+   "bedomning": "sjungs nog",
+   "motivering": "Samma mönster som rad 51: raden står mellan \"Dentro me\" och \"Dopo noi\", som båda hörs. Whisper uppfattar sällan sådana vokaliseringar."
+  }
+ ]
+}

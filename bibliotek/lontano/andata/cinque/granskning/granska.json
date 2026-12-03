@@ -1,0 +1,14 @@
+{
+ "luckor": [
+  {
+   "tid": "03:13.52",
+   "bedomning": "säker",
+   "efter_rad": 38,
+   "forslag": [
+    "Partiamo lo stesso"
+   ],
+   "motivering": "Båda lyssningarna hör tydligt \"Partiamo lo stesso\", och raden finns redan i slutrefrängen. \"Il cielo è grigio\" i lyssningen utan ledtråd är troligen slutet av rad 38, som hörs in i luckan."
+  }
+ ],
+ "svaga_rader": []
+}

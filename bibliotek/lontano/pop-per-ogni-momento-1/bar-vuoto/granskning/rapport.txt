@@ -1,0 +1,2 @@
+Bar vuoto: 151/151 ord hörda av Whisper (100 %).
+Inga rader ser misstänkta ut.
