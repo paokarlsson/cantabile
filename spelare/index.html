@@ -27,8 +27,7 @@
     </div>
     <div class="start-album" id="start-album"></div>
     <p class="start-fot">
-      Ljudet kommer från Spotify. Logga in på <a href="https://open.spotify.com" target="_blank" rel="noopener">open.spotify.com</a>
-      i samma webbläsare för hela låtar, annars blir det 30 sekunders smakprov.
+      <span id="start-kalla">Ljudet kommer från Spotify.</span>
       <span class="tangenter"><kbd>V</kbd> byter visning · <kbd>F</kbd> helskärm · <kbd>L</kbd> låtlistan · <kbd>[</kbd> <kbd>]</kbd> synk</span>
     </p>
   </div>
@@ -37,11 +36,15 @@
 <div class="smakprov" id="smakprov" hidden>
   Spotify spelar bara ett smakprov på 30 sekunder, och det går inte att sjunga med i.
   Logga in på <a href="https://open.spotify.com" target="_blank" rel="noopener">open.spotify.com</a>
-  i den här webbläsaren och ladda om sidan för att få hela låten.
+  i den här webbläsaren och ladda om sidan för att få hela låten. På mobilen räcker inte det
+  (den inbäddade spelaren ser inte inloggningen i appen) – spela i Spotify-appen i stället:
+  <div class="knappar"><button class="knapp liten gron" data-kalla="appen">Spela i Spotify-appen</button></div>
 </div>
 
+<div class="meddelande" id="meddelande" role="alert" hidden></div>
+
 <header class="topp ui">
-  <button class="knapp" id="knapp-latar" title="Låtar (L)">
+  <button class="knapp knapp-latar" id="knapp-latar" title="Låtar (L)">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
     <span>Låtar</span>
   </button>
@@ -76,11 +79,26 @@
     <button class="ikon" id="foregaende" title="Föregående (P)">
       <svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5h2v17h-2zM19.5 4.4a.9.9 0 0 0-1.38-.76l-10.1 7.6a.95.95 0 0 0 0 1.52l10.1 7.6a.9.9 0 0 0 1.38-.76z"/></svg>
     </button>
+    <button class="ikon spela" id="spela" title="Spela/pausa (mellanslag)" hidden>
+      <svg class="spela-ikon" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
+      <svg class="paus-ikon" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+    </button>
     <button class="ikon" id="nasta" title="Nästa (N)">
       <svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 3.5h2v17h-2zM4.5 4.4a.9.9 0 0 1 1.38-.76l10.1 7.6a.95.95 0 0 1 0 1.52l-10.1 7.6a.9.9 0 0 1-1.38-.76z"/></svg>
     </button>
+    <button class="ikon" id="till-appen" title="Spela i Spotify-appen (för mobilen)">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg>
+    </button>
   </div>
   <div class="spotify-ruta" id="spotify-ruta"><div id="spotify-plats"></div></div>
+  <div class="app-ruta" id="app-ruta" hidden>
+    <svg class="app-ikon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg>
+    <div class="app-info"><b>Spotify-appen</b><span id="app-status">Ansluter…</span></div>
+    <button class="knapp liten till-webben" data-kalla="spotify" title="Spela i den inbäddade spelaren i stället">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M3 9h18"/></svg>
+      <span>Webbspelaren</span>
+    </button>
+  </div>
 </footer>
 
 <div class="linje" id="linje"><i id="linje-fyll"></i></div>

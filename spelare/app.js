@@ -1,5 +1,8 @@
-// Lontano – karaoke. Textrullen (Platta eller Puls) följer den inbäddade
-// Spotify-spelaren; ljudet kommer bara från Spotify.
+// Lontano – karaoke. Texten följer Spotify: antingen den inbäddade spelaren
+// (webbspelaren) eller Spotify-appen, som styrs via Web API (spotify-appen.js).
+// Ljudet kommer bara från Spotify.
+
+import { appMotor, loggaIn, tillbaka, inloggad, klientId, sparaKlientId, aterkomst, felText } from './spotify-appen.js';
 
 const $ = s => document.querySelector(s);
 const rulle = $('#rulle');
@@ -8,21 +11,27 @@ const tid = s => (isFinite(s) && s >= 0 ? `${Math.floor(s / 60)}:${String(Math.f
 const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
-const lagrat = JSON.parse(localStorage.getItem('karaoke') || '{}');
+let lagrat = {};
+try { lagrat = JSON.parse(localStorage.getItem('karaoke') || '{}'); } catch {}
 const S = {
   album: [],                       // alla album, med .artist
   latar: [],                       // alla låtar i ordning, med .album
   lat: null,
   R: [],                           // raderna: {t, e, w: [[start, slut, ord], …]}
   variant: ['platta', 'puls', 'bild', 'ren'].includes(lagrat.variant) ? lagrat.variant : 'bild', // Bild är standard
-  synk: typeof lagrat.synk === 'number' ? lagrat.synk : (lagrat.synk?.spotify || 0), // s; plus = texten tidigare
+  // s per källa; plus = texten tidigare. Appens position kommer via Spotifys
+  // servrar och kan behöva en annan synk än webbspelaren.
+  synk: typeof lagrat.synk === 'number' ? { spotify: lagrat.synk } : { ...lagrat.synk },
+  kalla: lagrat.kalla === 'appen' ? 'appen' : 'spotify', // webbspelaren eller Spotify-appen
   motor: null,
 };
 function spara() {
-  localStorage.setItem('karaoke', JSON.stringify({
-    variant: S.variant, synk: S.synk,
-    senaste: S.lat ? { id: S.lat.id, t: spotify.tid() } : null,
-  }));
+  try {
+    localStorage.setItem('karaoke', JSON.stringify({
+      variant: S.variant, synk: S.synk, kalla: S.kalla,
+      senaste: S.lat ? { id: S.lat.id, t: aktiv().tid() } : null,
+    }));
+  } catch {}
 }
 
 /* =====================================================================
@@ -105,8 +114,18 @@ const spotify = {
   stoppa() { if (this.ctrl && this.spelarNu) this.ctrl.pause(); },
 };
 
-const aktiv = () => spotify;
-const lattTid = () => spotify.tid() + S.synk;
+// Spotify-appen: på mobilen ser den inbäddade spelaren inte inloggningen i
+// appen och spelar bara smakprov, så där styr vi appen i stället.
+const appen = appMotor({
+  hittaLat: uri => S.latar.find(l => l.spotify === uri) || null,
+  bytt: lat => { if (lat !== S.lat) valjLat(lat.id, { folj: true }); },
+  andrat: () => uiSpela(),
+  fel: e => visaFel(e),
+});
+
+const aktiv = () => (S.kalla === 'appen' ? appen : spotify);
+const synkNu = () => S.synk[aktiv().namn] || 0;
+const lattTid = () => aktiv().tid() + synkNu();
 
 /* =====================================================================
    Rullarna
@@ -129,7 +148,7 @@ function radEl(r, i, tagg = 'div') {
 function pausEl() { const p = document.createElement('div'); p.className = 'paus'; p.innerHTML = '<i></i><i></i><i></i>'; return p; }
 function hoppaTillRad(i) {
   const k = aktiv();
-  k.hoppa(S.R[i].t - 0.15 - S.synk);
+  k.hoppa(S.R[i].t - 0.15 - synkNu());
   if (!k.spelar()) k.vaxla();
 }
 
@@ -324,7 +343,7 @@ const hamtaData = lat => {
   return dataCache.get(lat.id);
 };
 
-async function valjLat(id, { starta = true, t = 0 } = {}) {
+async function valjLat(id, { starta = true, t = 0, folj = false } = {}) {
   const lat = S.latar.find(l => l.id === id);
   if (!lat) return;
   S.lat = lat;
@@ -346,9 +365,10 @@ async function valjLat(id, { starta = true, t = 0 } = {}) {
   st.setProperty('--ljus', `hsl(${hue} 90% 82%)`);
   byggRulle();
   try {
-    await spotify.ladda(lat, { starta, t });
+    await aktiv().ladda(lat, { starta, t, folj });
   } catch (e) {
-    visaToast('Spotify går inte att nå – kontrollera nätet och ladda om sidan');
+    if (aktiv() === appen) visaFel(e);
+    else visaToast('Spotify går inte att nå – kontrollera nätet och ladda om sidan');
   }
   uiSpela();
   spara();
@@ -402,7 +422,102 @@ function visaLatar(pa) {
 }
 
 function uiSpela() {
-  if (!(S.lat && spotify.spelar())) lugnTill(false);
+  const spelar = !!(S.lat && aktiv().spelar());
+  $('#spela').classList.toggle('spelar', spelar);
+  if (S.kalla === 'appen') $('#app-status').textContent = appen.status();
+  hallVaken(spelar);
+  if (!spelar) lugnTill(false);
+}
+
+// Skärmen får inte slockna mitt i en låt (mobilen släcker annars efter en stund).
+let vakt = null, vaktBegard = false;
+function hallVaken(pa) {
+  if (!navigator.wakeLock) return;
+  if (pa && !vakt && !vaktBegard && !document.hidden) {
+    vaktBegard = true;
+    navigator.wakeLock.request('screen')
+      .then(v => { vakt = v; v.addEventListener('release', () => { if (vakt === v) vakt = null; }); })
+      .catch(() => {})
+      .finally(() => { vaktBegard = false; });
+  } else if (!pa && vakt) {
+    vakt.release().catch(() => {});
+    vakt = null;
+  }
+}
+document.addEventListener('visibilitychange', () => uiSpela());
+
+/* ---------- källan: webbspelaren eller Spotify-appen ---------- */
+function visaKalla() {
+  const app = S.kalla === 'appen';
+  $('#spotify-ruta').hidden = app;
+  $('#app-ruta').hidden = !app;
+  $('#spela').hidden = !app;
+  $('#till-appen').hidden = app;
+  $('#start-kalla').innerHTML = app
+    ? 'Ljudet kommer från Spotify-appen (kräver Premium). <button class="lank" data-kalla="spotify">Spela i webbläsaren i stället</button>.'
+    : 'Ljudet kommer från Spotify. Logga in på <a href="https://open.spotify.com" target="_blank" rel="noopener">open.spotify.com</a> i samma webbläsare för hela låtar, annars blir det 30 sekunders smakprov. På mobilen: <button class="lank" data-kalla="appen">spela i Spotify-appen</button>.';
+}
+
+async function bytKalla(ny) {
+  $('#meddelande').hidden = true;
+  if (ny === 'appen' && !inloggad()) {
+    if (!klientId()) return visaKlientRuta();
+    try { await loggaIn({ lat: S.lat?.id }); } catch (e) { visaFel(e); }
+    return; // sidan går vidare till Spotifys inloggning och kommer tillbaka
+  }
+  if (ny === S.kalla) return;
+  const fore = aktiv();
+  // smakprovets tider hör inte till låten, så då börjar den om
+  const t = fore.smakprov ? 0 : fore.tid(), spelade = fore.spelar() || fore.smakprov;
+  fore.stoppa();
+  S.kalla = ny;
+  visaKalla();
+  spara();
+  if (S.lat) await valjLat(S.lat.id, { starta: ny === 'appen' || spelade, t });
+  else uiSpela();
+}
+
+// Meddelanderutan uppe: fel från Spotify och hur appen sätts upp.
+function visaMeddelande(html) {
+  const m = $('#meddelande');
+  m.innerHTML = `<button class="stang" data-gor="stang" title="Stäng" aria-label="Stäng">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>${html}`;
+  m.hidden = false;
+  lugnTill(false);
+}
+
+const oppnaSpotify = () => `https://open.spotify.com/track/${(S.lat?.spotify || '').split(':').pop()}`;
+
+function visaFel(e) {
+  if (e?.kod === 'begransning') return;
+  const text = h(felText(e));
+  const tillWebben = '<button class="knapp liten" data-kalla="spotify">Spela i webbläsaren</button>';
+  if (e?.kod === 'ingen-enhet') {
+    visaMeddelande(`<p>${text}</p><div class="knappar">
+      ${S.lat ? `<a class="knapp liten gron" href="${oppnaSpotify()}" target="_blank" rel="noopener">Öppna Spotify</a>` : ''}
+      <button class="knapp liten" data-gor="spela">Försök igen</button></div>`);
+  } else if (e?.kod === 'utloggad') {
+    visaMeddelande(`<p>${text}</p><div class="knappar"><button class="knapp liten gron" data-kalla="appen">Logga in</button>${tillWebben}</div>`);
+  } else if (e?.kod === 'ingen-klient') {
+    visaKlientRuta();
+  } else if (['premium', 'ej-tillagd', 'inloggning', 'nekad', 'localhost', 'osaker'].includes(e?.kod)) {
+    visaMeddelande(`<p>${text}</p><div class="knappar">${tillWebben}</div>`);
+  } else {
+    visaToast(felText(e));
+  }
+}
+
+// Första gången, om inget Client ID står i spotify-appen.js: hur appen skapas.
+function visaKlientRuta() {
+  visaMeddelande(`<p><b>Spela i Spotify-appen</b> – en gång behövs en egen app hos Spotify.
+    Skapa den på <a href="https://developer.spotify.com/dashboard" target="_blank" rel="noopener">developer.spotify.com/dashboard</a>
+    (välj Web API) med den här adressen under Redirect URIs:</p>
+    <code>${h(aterkomst())}</code>
+    <p>Lägg till ditt Spotify-konto under User Management och klistra in appens Client ID:</p>
+    <form class="klient-form" id="klient-form">
+      <input id="klient-id" placeholder="Client ID" autocomplete="off" autocapitalize="off" spellcheck="false" required pattern="\s*[0-9a-zA-Z]{32}\s*" title="32 tecken från appens sida">
+      <button class="knapp liten gron">Logga in</button>
+    </form>`);
 }
 let toastTimer = 0;
 function visaToast(text) {
@@ -412,8 +527,7 @@ function visaToast(text) {
 }
 
 function justeraSynk(d) {
-  S.synk = Math.round((S.synk + d) * 10) / 10;
-  const v = S.synk;
+  const v = S.synk[aktiv().namn] = Math.round((synkNu() + d) * 10) / 10;
   visaToast(`Synk: ${v > 0 ? '+' : ''}${v.toFixed(1)} s${v > 0 ? ' – texten tidigare' : v < 0 ? ' – texten senare' : ''}`);
   spara();
 }
@@ -428,6 +542,7 @@ function lugnTill(lugn) {
   }, 3000);
 }
 addEventListener('pointermove', () => lugnTill(false));
+addEventListener('pointerdown', () => lugnTill(false)); // pekskärm: ett tryck visar knapparna
 
 /* ---------- händelser ---------- */
 $('#knapp-latar').addEventListener('click', () => visaLatar(true));
@@ -446,8 +561,25 @@ $('#variant').addEventListener('click', e => {
   if (b) { S.variant = b.dataset.v; byggRulle(); spara(); }
 });
 $('#nasta').addEventListener('click', () => nasta());
+$('#spela').addEventListener('click', () => aktiv().vaxla());
+$('#till-appen').addEventListener('click', () => bytKalla('appen'));
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-kalla], [data-gor]');
+  if (!b) return;
+  if (b.dataset.kalla) { e.preventDefault(); bytKalla(b.dataset.kalla); }
+  else if (b.dataset.gor === 'stang') $('#meddelande').hidden = true;
+  else if (b.dataset.gor === 'spela') { $('#meddelande').hidden = true; if (S.lat && !aktiv().spelar()) aktiv().vaxla(); }
+});
+$('#meddelande').addEventListener('submit', e => {
+  e.preventDefault();
+  sparaKlientId($('#klient-id').value);
+  bytKalla('appen');
+});
 $('#foregaende').addEventListener('click', foregaende);
-const helskarm = () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {});
+// iPhone har ingen helskärm för vanliga sidor; där göms knappen.
+const kanHelskarm = !!document.documentElement.requestFullscreen;
+const helskarm = () => kanHelskarm && (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {});
+$('#knapp-helskarm').hidden = !kanHelskarm;
 $('#knapp-helskarm').addEventListener('click', helskarm);
 addEventListener('resize', () => byggRulle());
 addEventListener('beforeunload', spara);
@@ -475,11 +607,11 @@ addEventListener('keydown', e => {
 /* ---------- varje bildruta ---------- */
 function slinga() {
   if (S.lat) {
-    const smakprov = spotify.smakprov;
+    const k = aktiv(), smakprov = k.smakprov;
     $('#smakprov').hidden = !smakprov;
     S.motor?.satt(smakprov ? 0 : lattTid());
-    const d = spotify.langd();
-    $('#linje-fyll').style.width = `${(d ? klamp(spotify.tid() / d, 0, 1) : 0) * 100}%`;
+    const d = k.langd();
+    $('#linje-fyll').style.width = `${(d ? klamp(k.tid() / d, 0, 1) : 0) * 100}%`;
   }
   requestAnimationFrame(slinga);
 }
@@ -533,15 +665,28 @@ const { artister } = await (await fetch('bibliotek.json')).json();
 S.album = artister.flatMap(ar => ar.album.map(al => ({ ...al, artist: ar.namn })));
 for (const a of S.album) for (const l of a.latar) { l.album = a; S.latar.push(l); }
 $('#start-artist').textContent = artister.map(ar => ar.namn).join(' · ') || 'Karaoke';
+// Tillbaka från Spotifys inloggning: nu styr spelaren appen.
+let inloggning = null;
+try {
+  inloggning = await tillbaka();
+  if (inloggning) { S.kalla = 'appen'; spara(); }
+} catch (e) {
+  visaFel(e);
+}
+visaKalla();
 renderaLatar();
 uiSpela();
 byggRulle();
 const param = new URLSearchParams(location.search);
 const fran = param.get('lat') || lagrat.senaste?.id;
+const finns = id => id && S.latar.some(l => l.id === id);
 requestAnimationFrame(slinga);
 // Startsidan visas första gången (ingen låt sparad) och med ?start; annars
-// fortsätter spelaren där man var.
-if (!param.has('start') && fran && S.latar.some(l => l.id === fran)) {
+// fortsätter spelaren där man var. Efter inloggningen spelar appen låten
+// man var på väg att sjunga.
+if (finns(inloggning?.lat)) {
+  await valjLat(inloggning.lat, { t: inloggning.lat === lagrat.senaste?.id ? lagrat.senaste.t || 0 : 0 });
+} else if (!param.has('start') && finns(fran)) {
   await valjLat(fran, { starta: false, t: fran === lagrat.senaste?.id ? lagrat.senaste.t || 0 : 0 });
 } else {
   visaStartsida();

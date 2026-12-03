@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Karaokespelaren: karaoke i webbläsaren för låtarna i biblioteket.
 
-    python3 spelare.py            # http://localhost:8765
+    python3 spelare.py            # http://127.0.0.1:8765
     python3 spelare.py --port 9000
     python3 spelare.py --bygg _site   # statisk sajt, t.ex. för GitHub Pages
 
@@ -203,7 +203,8 @@ def main():
     mimetypes.add_type("text/plain", ".md")  # visa granska.md i webbläsaren
     srv = ThreadingHTTPServer((a.host, a.port), Hanterare)
     srv.daemon_threads = True
-    print(f"Karaokespelaren: http://localhost:{a.port}  (Ctrl+C avslutar)")
+    # 127.0.0.1 och inte localhost: Spotify godtar bara den som återkomstadress
+    print(f"Karaokespelaren: http://127.0.0.1:{a.port}/  (Ctrl+C avslutar)")
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
