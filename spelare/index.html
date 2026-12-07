@@ -27,28 +27,18 @@
     </div>
     <div class="start-album" id="start-album"></div>
     <p class="start-fot">
-      <span id="start-kalla">Ljudet kommer från Spotify.</span>
+      <span id="start-kalla">Musiken och bilderna är AI-genererade. Inställningarna sparas bara i den här webbläsaren; ljudet hämtas från appens server, som ser din IP-adress men inte sparar den.</span>
       <span class="tangenter"><kbd>V</kbd> byter visning · <kbd>F</kbd> helskärm · <kbd>L</kbd> låtlistan · <kbd>[</kbd> <kbd>]</kbd> synk</span>
     </p>
   </div>
 </div>
-
-<div class="smakprov" id="smakprov" hidden>
-  Spotify spelar bara ett smakprov på 30 sekunder, och det går inte att sjunga med i.
-  Logga in på <a href="https://open.spotify.com" target="_blank" rel="noopener">open.spotify.com</a>
-  i den här webbläsaren och ladda om sidan för att få hela låten. På mobilen räcker inte det
-  (den inbäddade spelaren ser inte inloggningen i appen) – spela i Spotify-appen i stället:
-  <div class="knappar"><button class="knapp liten gron" data-kalla="appen">Spela i Spotify-appen</button></div>
-</div>
-
-<div class="meddelande" id="meddelande" role="alert" hidden></div>
 
 <!-- Synka texten: knappar i stället för [ och ], så att det går på mobilen -->
 <div class="synk-ruta" id="synk-ruta" hidden>
   <button class="stang" id="synk-stang" title="Stäng" aria-label="Stäng">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
   </button>
-  <b>Synka texten</b> <span class="synk-kalla" id="synk-kalla"></span>
+  <b>Synka texten</b>
   <div class="synk-rad">
     <button data-synk="-0.5" aria-label="Texten 0,5 sekunder senare">−0,5</button>
     <button data-synk="-0.1" aria-label="Texten 0,1 sekunder senare">−0,1</button>
@@ -98,39 +88,25 @@
     <button class="ikon" id="foregaende" title="Föregående (P)">
       <svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M4.5 3.5h2v17h-2zM19.5 4.4a.9.9 0 0 0-1.38-.76l-10.1 7.6a.95.95 0 0 0 0 1.52l10.1 7.6a.9.9 0 0 0 1.38-.76z"/></svg>
     </button>
-    <button class="ikon spela" id="spela" title="Spela/pausa (mellanslag)" hidden>
+    <button class="ikon spela" id="spela" title="Spela/pausa (mellanslag)" aria-label="Spela eller pausa">
       <svg class="spela-ikon" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
       <svg class="paus-ikon" width="20" height="20" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
     </button>
     <button class="ikon" id="nasta" title="Nästa (N)">
       <svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 3.5h2v17h-2zM4.5 4.4a.9.9 0 0 1 1.38-.76l10.1 7.6a.95.95 0 0 1 0 1.52l-10.1 7.6a.9.9 0 0 1-1.38-.76z"/></svg>
     </button>
-    <button class="ikon" id="till-appen" title="Spela i Spotify-appen (för mobilen)">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg>
-    </button>
   </div>
-  <div class="spotify-ruta" id="spotify-ruta"><div id="spotify-plats"></div></div>
-  <div class="app-ruta" id="app-ruta" hidden>
-    <svg class="app-ikon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18h3"/></svg>
-    <div class="app-info"><b>Spotify-appen</b><span id="app-status">Ansluter…</span></div>
-    <button class="knapp liten till-webben" data-kalla="spotify" title="Spela i den inbäddade spelaren i stället">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M3 9h18"/></svg>
-      <span>Webbspelaren</span>
-    </button>
+  <div class="ljud-ruta" id="ljud-ruta">
+    <span class="tid" id="tid-nu">0:00</span>
+    <input type="range" id="spola" min="0" max="1000" step="1" value="0" aria-label="Spola i låten">
+    <span class="tid" id="tid-langd">0:00</span>
+    <a class="spotify-lank" id="spotify-lank" target="_blank" rel="noopener" title="Lyssna på Spotify" hidden>Spotify ↗</a>
   </div>
 </footer>
 
 <div class="linje" id="linje"><i id="linje-fyll"></i></div>
 <div class="toast" id="toast"></div>
 
-<script>
-  // Spotifys inbäddnings-API anropar den här när det har laddats.
-  window.onSpotifyIframeApiReady = api => {
-    window.spotifyApi = api;
-    window.dispatchEvent(new Event('spotify-klar'));
-  };
-</script>
-<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
 <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -17,6 +17,8 @@ innan steg 3 här.
 
 ## 1. Rättigheter (görs först, ingen kod)
 
+**Kvar för dig.** Välkomstskärmen säger nu «Musiken och bilderna är AI-genererade» (`spelare/index.html`, `#start-kalla`); stryk «Musiken och» om det inte stämmer.
+
 - **Distributören.** Låtarna ligger på Spotify via en distributör. Kontrollera att avtalet är
   icke-exklusivt, alltså att du får lägga ut inspelningarna själv på en egen sida. Det brukar
   gå, men läs villkoren.
@@ -28,6 +30,8 @@ innan steg 3 här.
   välkomstskärmen.
 
 ## 2. Göra och ladda upp mp3-filerna
+
+**Gjort:** `python3 bibliotek.py ladda-upp [ID …]` med `--torr` och `--bara-lokalt` (`bibliotek.py`). Filerna läggs i `ut/mp3/` och i R2 under `the-driver-voice-cache/cantabile/music/`. Själva uppladdningen är kvar för dig, när workern har `/music`.
 
 Ett nytt kommando i riggen, till exempel `python3 bibliotek.py ladda-upp [ID …]`. Utan id
 tar det alla låtar som har en ljudfil men saknar `mp3` i `lat.json`.
@@ -53,6 +57,8 @@ För varje låt:
 - `--lagg-in` i `karaoke.py` kan stå kvar som det är, eftersom det gäller sing-appen.
 
 ## 3. Spelaren
+
+**Gjort**, med ett undantag: nästa låt hämtas i förväg till webbläsarens cache av ett andra `<audio>` som aldrig spelar. De två byter inte plats, eftersom iPhone bara låter ett element spela som har fått ett tryck. Ljudet startas direkt i trycket, före hämtningen av texten, av samma skäl.
 
 ### Ljudet
 
@@ -90,6 +96,8 @@ För varje låt:
 
 ## 4. Bygget och den lokala servern
 
+**Gjort.** Lokalt märker `katalog(lokal=True)` låtar vars mp3 finns i `ut/mp3/` som `lokal`, och spelaren tar dem från `/ljud/<namn>`. Saknas filen där provar spelaren servern.
+
 - **`katalog()` i `spelare.py`** tar med låtar som har `mp3` och tider i stället för
   `spotify` och tider. Varje låt får `"mp3": "<namn>.mp3"`, och `spotify` blir en vanlig
   länk (`https://open.spotify.com/track/…`) i stället för en URI.
@@ -101,6 +109,8 @@ För varje låt:
 - `.github/workflows/pages.yml` behöver ingen ändring.
 
 ## 5. README och städning
+
+**Gjort** i README och koden. Kvar för dig: ta bort appen på developer.spotify.com när den nya spelaren är ute.
 
 - **Skriv om avsnitten _Spelaren_ och _Spotify-appen_:** ljudet kommer från egna filer, och
   det finns inga smakprov, inget Premium och ingen inloggning.
@@ -114,6 +124,8 @@ För varje låt:
   men inte sparar den.
 
 ## 6. Prova
+
+**Provat här** i Chromium (dator och mobilstorlek) mot `spelare.py` med två provtoner: spela, spola med reglaget och piltangenterna, texten följer, nästa låt kommer av sig själv, förladdning vid 80 %, låsskärmens uppgifter (Media Session) och reserven från lokal fil till servern. **Kvar för dig:** en riktig iPhone, och hela biblioteket mot workern när ljudet är uppladdat.
 
 - **I Chrome på datorn och i Safari på en riktig iPhone.** Emuleringen räcker inte för hur
   iOS hanterar ljud.

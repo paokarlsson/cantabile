@@ -42,22 +42,22 @@ body.lugn .kontroll { transform: translateY(8px); }
 .pille { display: flex; align-items: center; gap: 8px; height: 80px; padding: 0 14px; border-radius: 12px; background: rgba(12,12,14,.6); backdrop-filter: blur(16px); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
 .ikon { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; color: rgba(255,255,255,.8); transition: color .15s, transform .15s; }
 .ikon:hover { color: #fff; transform: scale(1.06); }
-.spotify-ruta { width: 320px; flex: none; border-radius: 12px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
-.spotify-ruta iframe { display: block; }
-@media (max-width: 900px) {
-  .spotify-ruta { flex: 1; width: auto; max-width: 480px; }
-}
 .ikon.spela { width: 44px; height: 44px; background: #fff; color: #0a0a0d; }
 .ikon.spela:hover { color: #0a0a0d; }
 .ikon.spela .paus-ikon, .ikon.spela.spelar .spela-ikon { display: none; }
 .ikon.spela.spelar .paus-ikon { display: block; }
-/* Spotify-appen: i stället för den inbäddade spelaren */
-.app-ruta { display: flex; align-items: center; gap: 12px; flex: 0 1 380px; min-width: 0; height: 80px; padding: 0 12px 0 16px; border-radius: 12px; background: rgba(12,12,14,.6); backdrop-filter: blur(16px); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
-.app-ikon { flex: none; color: #1ed760; }
-.app-info { flex: 1; min-width: 0; }
-.app-info b, .app-info span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.app-info b { font-size: 15px; font-weight: 750; }
-.app-info span { font-size: 13px; opacity: .7; }
+/* laddar: en ring snurrar runt knappen tills ljudet kommer */
+.ikon.spela { position: relative; }
+.ikon.spela.laddar::after { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid transparent; border-top-color: #fff; animation: snurra .8s linear infinite; }
+@keyframes snurra { to { transform: rotate(360deg); } }
+/* tiden och spolningen bredvid knapparna */
+.ljud-ruta { display: flex; align-items: center; gap: 12px; flex: 0 1 460px; min-width: 0; height: 80px; padding: 0 16px; border-radius: 12px; background: rgba(12,12,14,.6); backdrop-filter: blur(16px); box-shadow: 0 10px 30px rgba(0,0,0,.3); }
+.ljud-ruta .tid { flex: none; min-width: 2.6em; font-size: 13px; font-variant-numeric: tabular-nums; opacity: .75; text-align: center; }
+.ljud-ruta input[type=range] { flex: 1; min-width: 0; height: 24px; accent-color: #fff; cursor: pointer; }
+.spotify-lank { flex: none; font-size: 13px; font-weight: 700; color: #1ed760; text-decoration: none; white-space: nowrap; }
+.spotify-lank:hover { text-decoration: underline; }
+.spotify-lank[hidden] { display: none; }
+.latar .album-huvud .under a { color: #1ed760; font-weight: 700; text-decoration: none; }
 .knapp.liten { height: 34px; padding: 0 14px; font-size: 14px; background: rgba(255,255,255,.12); white-space: nowrap; }
 .knapp.liten:hover { background: rgba(255,255,255,.2); }
 .knapp.gron { background: #1ed760; color: #000; }
@@ -72,17 +72,11 @@ a.knapp { text-decoration: none; }
 .toast { position: fixed; z-index: 30; left: 50%; top: 80px; transform: translate(-50%, -10px); padding: 10px 18px; border-radius: 500px; background: rgba(0,0,0,.75); backdrop-filter: blur(10px); font-weight: 650; font-size: 14px; opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; }
 .toast.synlig { opacity: 1; transform: translate(-50%, 0); }
 
-.smakprov, .meddelande, .synk-ruta { position: fixed; z-index: 15; left: 50%; top: 84px; transform: translateX(-50%); width: min(560px, calc(100% - 40px)); padding: 14px 18px; border-radius: 14px; background: rgba(0,0,0,.72); backdrop-filter: blur(12px); font-size: 14px; line-height: 1.5; }
-.smakprov a, .meddelande a:not(.knapp) { color: #1ed760; font-weight: 700; }
-/* meddelanden från Spotify-appen ligger över allt, även startsidan */
-.meddelande { z-index: 25; max-height: calc(100% - 100px); overflow-y: auto; padding-right: 44px; background: rgba(14,14,18,.92); box-shadow: 0 20px 60px rgba(0,0,0,.5); }
-.meddelande p { margin: 0 0 8px; }
-.meddelande .stang, .synk-ruta .stang { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; opacity: .7; }
-.meddelande .stang:hover, .synk-ruta .stang:hover { opacity: 1; background: rgba(255,255,255,.1); }
-.meddelande code { display: block; margin: 0 0 10px; padding: 8px 12px; border-radius: 8px; background: rgba(255,255,255,.1); font-size: 13px; word-break: break-all; user-select: all; -webkit-user-select: all; }
+.synk-ruta { position: fixed; z-index: 15; left: 50%; top: 84px; transform: translateX(-50%); width: min(560px, calc(100% - 40px)); padding: 14px 18px; border-radius: 14px; background: rgba(0,0,0,.72); backdrop-filter: blur(12px); font-size: 14px; line-height: 1.5; }
+.synk-ruta .stang { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; opacity: .7; }
+.synk-ruta .stang:hover { opacity: 1; background: rgba(255,255,255,.1); }
 /* synkrutan */
 .synk-ruta { z-index: 22; width: min(420px, calc(100% - 24px)); background: rgba(14,14,18,.9); box-shadow: 0 20px 60px rgba(0,0,0,.45); }
-.synk-kalla { opacity: .6; }
 .synk-rad { display: flex; align-items: center; gap: 6px; margin: 12px 0 10px; }
 .synk-rad button { flex: 1; height: 44px; border-radius: 10px; background: rgba(255,255,255,.12); font-weight: 750; font-variant-numeric: tabular-nums; transition: background .15s; }
 .synk-rad button:hover { background: rgba(255,255,255,.2); }
@@ -90,12 +84,9 @@ a.knapp { text-decoration: none; }
 .synk-rad output { flex: 1.5; text-align: center; font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .synk-hjalp { margin: 0; font-size: 13px; opacity: .75; }
 .knapp.rund.vald { background: #fff; color: #0a0a0d; }
-.klient-form { display: flex; gap: 8px; margin-top: 10px; }
-.klient-form input { flex: 1; min-width: 0; height: 34px; padding: 0 14px; border: 0; border-radius: 500px; outline: 0; background: rgba(255,255,255,.12); font-size: 16px; }
-.klient-form input:focus { box-shadow: 0 0 0 2px rgba(255,255,255,.5); }
 
 .valkommen { position: fixed; inset: 0; z-index: 12; background: radial-gradient(ellipse at 30% 40%, #2a2633, #0a0a0d 70%); }
-.valkommen[hidden], .smakprov[hidden] { display: none; }
+.valkommen[hidden] { display: none; }
 /* startsidan: visas första gången (och med ?start); spelarens knappar göms så länge */
 body.startsida .topp, body.startsida .kontroll, body.startsida .linje { display: none; }
 .start { position: relative; height: 100%; display: flex; flex-direction: column; gap: clamp(18px, 3vh, 32px); padding: clamp(20px, 4vh, 44px) clamp(22px, 6vw, 88px) clamp(28px, 5vh, 56px); overflow-y: auto; }
@@ -226,9 +217,7 @@ body.lugn .v-bild .text { bottom: max(48px, 7vh); }
   .segment button { flex: 1; padding: 0 6px; }
   .kontroll { left: 12px; right: 12px; bottom: 12px; gap: 10px; }
   .pille { padding: 0 8px; gap: 4px; }
-  .app-ruta { flex: 1 1 auto; gap: 8px; padding: 0 8px 0 12px; }
-  .app-ikon { display: none; }
-  .till-webben { width: 38px; padding: 0; justify-content: center; }
-  .till-webben span { display: none; }
-  .smakprov, .meddelande, .synk-ruta { top: 120px; }
+  .ljud-ruta { flex: 1 1 auto; gap: 8px; padding: 0 12px; }
+  .ljud-ruta .tid#tid-langd, .spotify-lank { display: none; }
+  .synk-ruta { top: 120px; }
 }

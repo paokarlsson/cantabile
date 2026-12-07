@@ -1,11 +1,12 @@
 # karaoke-rigg
 
 Gör karaoke av låtar och deras texter: Whisper ger tider per ord, och
-spelaren visar texten i takt med låten på Spotify.
+spelaren visar texten i takt med låtens eget ljud (mp3 i R2, via appens
+server i `apps-backend`).
 
 ## Flödet
 
-En låt går igenom fem steg. Varje steg har ett eget avsnitt nedan.
+En låt går igenom sex steg. Varje steg har ett eget avsnitt nedan.
 
 | steg | du gör | kommando | det blir |
 |---|---|---|---|
@@ -13,7 +14,8 @@ En låt går igenom fem steg. Varje steg har ett eget avsnitt nedan.
 | 2. Tider | – | `./kor-alla.sh ID` | `tider.json`, `karaoke/`, `granskning/` |
 | 3. Bild | skriver `scen.json` | `uv run bildsnurra.py` | `bild.jpg` och `bild.prompt.txt` |
 | 4. Spotify | klistrar in albumlänken | `python3 spotify.py …` | länkar, längder och `omslag.jpg` |
-| 5. Spela | – | `python3 spelare.py` | karaoke på http://127.0.0.1:8765 |
+| 5. Ljud | – | `python3 bibliotek.py ladda-upp` | mp3 i R2, namnet i `lat.json` |
+| 6. Spela | – | `python3 spelare.py` | karaoke på http://127.0.0.1:8765 |
 
 ## Var ligger vad
 
@@ -25,8 +27,9 @@ karaoke-rigg/
   README.md                      det här
   kor-alla.sh                    steg 2 för en eller alla låtar
   bibliotek.py karaoke.py …      skripten, se varje steg
-  spelare/                       webbspelaren (steg 5)
-  drive/                         ljudet – det enda som inte är med i git
+  spelare/                       webbspelaren (steg 6)
+  drive/                         ljudet i original – inte med i git
+  ut/mp3/                      ⚙ ladda-upp: mp3-filerna (inte med i git; de ligger i R2)
   bibliotek/
     lontano/                     ARTISTEN
       artist.json              ✎ namn, språk, albumens ordning
@@ -42,7 +45,8 @@ karaoke-rigg/
         rollista/              ⚙ ark för albumets egna personer och rekvisita (bilen)
         festa-dario/             EN LÅT
           text.txt             ✎ låttexten – det är här texten rättas
-          lat.json             ✎ titel, ljudfil i drive/, stilrad (spotify.py fyller i länk och längd)
+          lat.json             ✎ titel, ljudfil i drive/, stilrad (spotify.py fyller i länk och längd,
+                                 ladda-upp namnet på mp3:n i R2)
           scen.json            ✎ vad låtens bild ska visa
           bild.jpg             ⚙ låtens bild, den spelaren visar
           bild.prompt.txt      ⚙ exakt vad som skickades till Nano Banana för bilden
@@ -183,7 +187,35 @@ spotifylänkarna i `album.json` och `lat.json`, ordnar låtarna som på
 Spotify och sparar omslaget som `omslag.jpg`. Det går också att klistra in
 hela `<iframe>`-koden. Alla fyra albumen är kopplade.
 
-## 5. Spelaren
+Spelaren använder inte Spotify för ljudet. Länkarna blir vanliga länkar,
+«Lyssna på Spotify ↗», bredvid låten och albumet.
+
+## 5. Ljud
+
+Spelaren spelar låtarnas egna mp3-filer. De ligger i R2 (hinken
+`the-driver-voice-cache`, under `cantabile/music/`), och appens server i
+`apps-backend` lämnar ut dem på
+`https://the-driver-voice.passanger-voice.workers.dev/music/cantabile/<namn>`,
+en låt i taget när den spelas, med stöd för spolning.
+
+```sh
+npx wrangler login                              # en gång, samma Cloudflare-konto som apps-backend
+python3 bibliotek.py ladda-upp                  # alla låtar som har en ljudfil men ingen mp3
+python3 bibliotek.py ladda-upp casa resta       # bara de här (gör om dem)
+python3 bibliotek.py ladda-upp --torr           # visa vad som skulle göras
+python3 bibliotek.py ladda-upp --bara-lokalt    # gör bara filerna i ut/mp3/, för spelaren lokalt
+```
+
+För varje låt gör `ffmpeg` om ljudfilen i `drive/` till mp3 med fast
+bithastighet (192 kbit/s; med varierande bithastighet hamnar webbläsaren fel
+när man spolar, och då hamnar texten ur takt). Filen får namnet
+`<id>-<hash>.mp3`, där hashen är början av filens SHA-256, och läggs i
+`ut/mp3/`. Sedan laddas den upp med `wrangler`, och namnet skrivs som `mp3`
+i låtens `lat.json`. Committa och pusha `lat.json`, så kommer låten med på
+sajten. En låt som görs om får ett nytt namn, så att ingen webbläsare
+spelar den gamla ur sin cache. Är filen oförändrad laddas den inte upp igen.
+
+## 6. Spelaren
 
 ```sh
 python3 spelare.py             # öppna http://127.0.0.1:8765
@@ -202,54 +234,27 @@ Låtlistan visar låtbilderna som en bildremsa, och välkomstskärmen tonar
 mellan dem. Där bilderna visas stora står en diskret "AI-genererad bild"
 nere till höger. Spelaren går vidare till nästa låt i albumet av sig själv.
 
-Ljudet kommer bara från Spotify; låtar utan spotifylänk visas inte. Det
-finns två källor:
+Ljudet är låtarnas egna mp3-filer (se _5. Ljud_); låtar utan
+`mp3` i `lat.json` visas inte. Låten hämtas först när den väljs, och när en
+låt har spelat 80 % hämtas nästa i förväg. Tidslinjen nere går att dra i för
+att spola, och knappen snurrar medan låten laddar. På mobilen syns låten på
+låsskärmen och går att styra därifrån och med hörlurarnas knappar, och den
+fortsätter spela med skärmen släckt.
 
-* **Webbspelaren** (den inbäddade spelaren): spelar hela låtar bara för den
-  som är inloggad på open.spotify.com i samma webbläsare; annars blir det ett
-  smakprov på 30 sekunder, och då står det på skärmen. Den ser aldrig
-  inloggningen i Spotify-appen, och på mobilen blir det oftast smakprov även
-  inloggad (Safari spärrar inloggningen i inbäddningar).
-* **Spotify-appen**: spelaren styr Spotify-appen – på mobilen, datorn eller en
-  högtalare – via Spotifys Web API, och texten följer positionen appen
-  rapporterar. Det är så det fungerar på mobilen. Kräver Premium.
+Lokalt (`spelare.py`) spelas filerna i `ut/mp3/` om de finns där – också
+de som bara är gjorda med `--bara-lokalt` och inte uppladdade än – och
+annars hämtas de från servern. Servern lämnar bara ut `bibliotek/`,
+`ut/mp3/` och spelarens egna filer, aldrig ljudet i `drive/`.
 
-Servern lämnar bara ut `bibliotek/` och spelarens egna filer, aldrig ljudet i
-`drive/`.
-
-### Spotify-appen
-
-Knappen med mobilen nere (eller "Spela i Spotify-appen" när det blir
-smakprov) byter till appen. Första gången loggar du in hos Spotify; sedan
-minns webbläsaren det. Trycker du spela startar låten i appen, med albumet
-som sammanhang, så appen går själv vidare till nästa låt och spelaren följer
-med. Väljer du en annan av låtarna i appen byter spelaren också. Finns ingen
-aktiv Spotify väljs mobilen (på mobilen) eller datorn; hittas ingen alls,
-öppna Spotify-appen en gång och tryck spela igen. Ligger texten fel kan den
-flyttas med synkknappen (se nedan) – synken sparas för sig för appen och
-webbspelaren, eftersom appens position kommer via Spotifys servrar.
-
-Det behövs en egen app hos Spotify, en gång:
-
-1. Gå till [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard)
-   och skapa en app. Välj **Web API**.
-2. Under **Redirect URIs**, lägg till spelarens adresser exakt, med `/` på slutet:
-   `https://<användare>.github.io/<repo>/` och, för att köra lokalt,
-   `http://127.0.0.1:8765/`. Spotify godtar inte `localhost`.
-3. Under **User Management**, lägg till Spotify-kontot som ska använda den
-   (i utvecklingsläget högst fem konton; appens ägare måste ha Premium).
-4. Skriv in appens **Client ID** i `KLIENT_ID` överst i
-   `spelare/spotify-appen.js` och pusha. Client ID är inte hemligt. Det går
-   också att klistra in det i spelaren när den frågar; då sparas det bara i
-   den webbläsaren.
-
-Inloggningen är Authorization Code med PKCE och sker helt i webbläsaren –
-ingen server, ingen hemlighet. Spelaren ber bara om att få läsa och styra
-uppspelningen (`user-read-playback-state`, `user-modify-playback-state`).
+Välkomstskärmen säger att musiken och bilderna är AI-genererade, och att
+inställningarna (visning, synk och var man var) bara sparas i webbläsaren.
+Appens server ser IP-adressen när ljudet hämtas men sparar den inte.
 
 Ligger texten inte i takt flyttar synkknappen uppe (klockan) den: ±0,1 och
 ±0,5 s, plus om texten kommer efter sången och minus om den kommer före.
-Det fungerar likadant med `[` och `]` på tangentbordet.
+Det fungerar likadant med `[` och `]` på tangentbordet. Med eget ljud
+behövs den sällan; LAME lägger in ungefär 25 ms tystnad i början av mp3:n,
+vilket inte märks.
 
 På mobilen hålls skärmen tänd medan låten spelar, och ett tryck visar
 knapparna igen när de har tonats bort.
@@ -270,12 +275,13 @@ python3 spelare.py --bygg _site   # samma bygge lokalt
 
 Bygget tar med spelaren, en färdig `bibliotek.json` och bara filerna den
 pekar på: tider, omslag och låtbilder. Inga texter, prompter, inget arbete
-och inget ljud. Sidan är offentlig; ljudet kommer fortfarande från Spotify.
-För Spotify-appen ska sajtens adress stå under Redirect URIs (se ovan).
+och inget ljud. Sidan är offentlig, och ljudet hämtas från appens server.
+Bara låtar med `mp3` i `lat.json` kommer med, så ladda upp ljudet innan
+bygget pushas.
 
 ## Git
 
 Allt är med i git utom ljudet. `.gitignore` stoppar ljudfiler på ändelsen
 (`.wav`, `.mp3`, `.flac` …) var de än ligger, plus det som byggs av sig
-självt (`__pycache__/`, `_site/`). Ljudet ligger i `drive/`, och `lat.json`
-pekar dit.
+självt (`__pycache__/`, `_site/`, `ut/`). Originalljudet ligger i `drive/`
+och mp3-filerna i R2; `lat.json` pekar på båda.
