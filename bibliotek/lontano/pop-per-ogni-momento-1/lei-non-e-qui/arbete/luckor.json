@@ -1,0 +1,191 @@
+{
+ "titel": "Lei non è qui (Remix)",
+ "id": "lei-non-e-qui",
+ "langd": 159.36,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Lei non è qui.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/lei-non-e-qui/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 1.98,
+   "e": 4.58,
+   "text": "Lei è mia madre",
+   "hort": "4/4"
+  },
+  {
+   "t": 4.58,
+   "e": 8.82,
+   "text": "Lei abita lì, molto, molto lì",
+   "hort": "6/6"
+  },
+  {
+   "t": 8.82,
+   "e": 13.46,
+   "text": "Io abito qui. Non è lo stesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 13.46,
+   "e": 19.1,
+   "text": "Lei fa il caffè. Lei fa il pane",
+   "hort": "8/8"
+  },
+  {
+   "t": 19.1,
+   "e": 20.94,
+   "text": "Ma non per me. Non qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 20.94,
+   "e": 25.88,
+   "text": "Io sono grande, ma sono anche bambino",
+   "hort": "7/7"
+  },
+  {
+   "t": 25.88,
+   "e": 29.14,
+   "text": "Quanti anni ho? Venti",
+   "hort": "4/4"
+  },
+  {
+   "t": 29.14,
+   "e": 34.18,
+   "text": "Ma quando parlo con lei, ho cinque",
+   "hort": "7/7"
+  },
+  {
+   "t": 34.18,
+   "e": 37.96,
+   "text": "Lei non è qui, lei non è qui",
+   "hort": "8/8"
+  },
+  {
+   "t": 37.96,
+   "e": 42.32,
+   "text": "Mi dispiace, mamma, mi dispiace",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.32,
+   "e": 46.82,
+   "text": "Lei non è qui, lei non è qui",
+   "hort": "8/8"
+  },
+  {
+   "t": 46.82,
+   "e": 50.94,
+   "text": "Ma io sono suo figlio, anche qui",
+   "hort": "7/7"
+  },
+  {
+   "t": 52.64,
+   "e": 54.86,
+   "text": "Il suo nome è bello",
+   "hort": "5/5"
+  },
+  {
+   "t": 54.9,
+   "e": 57.12,
+   "text": "La sua casa è piccola",
+   "hort": "5/5"
+  },
+  {
+   "t": 57.12,
+   "e": 59.2,
+   "text": "Lei è stanca, ma è forte",
+   "hort": "5/6"
+  },
+  {
+   "t": 59.2,
+   "e": 64.64,
+   "text": "Io non sono lì, mi dispiace",
+   "hort": "6/6"
+  },
+  {
+   "t": 64.64,
+   "e": 69.02,
+   "text": "Lei non è qui, lei non è qui",
+   "hort": "8/8"
+  },
+  {
+   "t": 69.02,
+   "e": 73.48,
+   "text": "Mi dispiace, mamma, mi dispiace",
+   "hort": "5/5"
+  },
+  {
+   "t": 73.48,
+   "e": 77.86,
+   "text": "Lei non è qui, lei non è qui",
+   "hort": "8/8"
+  },
+  {
+   "t": 77.86,
+   "e": 81.98,
+   "text": "Ma io sono suo figlio, anche qui",
+   "hort": "7/7"
+  },
+  {
+   "t": 83.58,
+   "e": 86.76,
+   "text": "Ciao, mamma. Come stai?",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.12,
+   "e": 91.3,
+   "text": "Io sto bene. Sto bene",
+   "hort": "5/5"
+  },
+  {
+   "t": 91.34,
+   "e": 93.34,
+   "text": "Sto male",
+   "hort": "2/2"
+  },
+  {
+   "t": 122.56,
+   "e": 126.3,
+   "text": "Lei non è qui, lei non è qui",
+   "hort": "8/8"
+  },
+  {
+   "t": 126.3,
+   "e": 130.88,
+   "text": "Mi dispiace, mamma, mi dispiace",
+   "hort": "5/5"
+  },
+  {
+   "t": 130.88,
+   "e": 135.24,
+   "text": "Lei non è qui, lei non è qui",
+   "hort": "8/8"
+  },
+  {
+   "t": 135.24,
+   "e": 145.26,
+   "text": "Ma io sono suo figlio, anche qui",
+   "hort": "7/7"
+  },
+  {
+   "t": 145.26,
+   "e": 146.28,
+   "text": "Lei non è qui",
+   "hort": "3/4"
+  },
+  {
+   "t": 148.88,
+   "e": 150.64,
+   "text": "Ma lei è qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 154.16,
+   "e": 154.92,
+   "text": "Qui",
+   "hort": "1/1"
+  }
+ ]
+}

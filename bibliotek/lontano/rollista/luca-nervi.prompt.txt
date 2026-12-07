@@ -1,0 +1,9 @@
+This is the exact same man as in the attached character sheet – Luca – only four years older, about 28. His identity must not change: keep the same face shape (narrow, long oval), the same high forehead and hairline, the same long straight nose, the same thick dark eyebrows, the same deep-set dark-brown eyes with slightly heavy lids, the same lips, ears, skin tone and build. Someone who knew him four years ago would recognise him at once. Only these things are different: his dark-brown hair is a little shorter but still pushed back; the stubble has grown into a short, close-trimmed beard that follows the same jawline; he looks less tired and has a small, warm, closed-mouth smile; faint kitchen burn marks on his forearms. He now cooks in a small restaurant in Nervi. Wears a rolled-up white linen shirt and a dark-blue cook's apron, a kitchen towel over one shoulder.
+
+Character reference sheet. The same single person shown four times side by side on a plain warm light-grey background: a head-and-shoulders portrait facing the camera, a three-quarter view, a profile, and a full-body view standing. Face, hair, body and clothes are identical in all four views. Even soft light, the face clearly visible and in sharp focus. No text, no labels, no captions.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: luca.jpg

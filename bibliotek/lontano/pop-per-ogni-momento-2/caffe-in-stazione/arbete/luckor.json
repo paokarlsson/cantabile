@@ -1,0 +1,241 @@
+{
+ "titel": "Caffè in stazione",
+ "id": "caffe-in-stazione",
+ "langd": 207.56,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Caffè in stazione.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/caffe-in-stazione/text.txt",
+ "luckor": [
+  {
+   "start": 198.14,
+   "slut": 200.78,
+   "tid": "03:18.14",
+   "med_ledtrad": "Oh oh oh oh oh oh",
+   "med_ledtrad_sakerhet": 0.87,
+   "utan_ledtrad": "Casa mia",
+   "utan_ledtrad_sakerhet": 0.85,
+   "rad_fore": "Casa mia, casa mia",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 6.54,
+   "e": 29.98,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  }
+ ],
+ "rader": [
+  {
+   "t": 3.84,
+   "e": 5.88,
+   "text": "Oh-oh, oh-oh",
+   "hort": "2/2"
+  },
+  {
+   "t": 6.54,
+   "e": 29.98,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 30.0,
+   "e": 34.7,
+   "text": "La mattina prendo il treno",
+   "hort": "5/5"
+  },
+  {
+   "t": 34.7,
+   "e": 37.64,
+   "text": "Guardo fuori, piano piano",
+   "hort": "4/4"
+  },
+  {
+   "t": 38.22,
+   "e": 42.46,
+   "text": "La città è grande e fredda",
+   "hort": "6/6"
+  },
+  {
+   "t": 42.56,
+   "e": 45.38,
+   "text": "Io cammino senza te",
+   "hort": "4/4"
+  },
+  {
+   "t": 47.06,
+   "e": 50.98,
+   "text": "Ma la sera penso ancora",
+   "hort": "5/5"
+  },
+  {
+   "t": 50.98,
+   "e": 56.22,
+   "text": "Alla strada di casa mia",
+   "hort": "5/5"
+  },
+  {
+   "t": 60.0,
+   "e": 62.72,
+   "text": "Oh-oh, torno da te",
+   "hort": "4/4"
+  },
+  {
+   "t": 62.72,
+   "e": 66.28,
+   "text": "Oh-oh, voglio vedere",
+   "hort": "3/3"
+  },
+  {
+   "t": 66.28,
+   "e": 72.7,
+   "text": "Le luci, il mare, la mia città",
+   "hort": "7/7"
+  },
+  {
+   "t": 73.98,
+   "e": 77.32,
+   "text": "Oh-oh, resto con te",
+   "hort": "4/4"
+  },
+  {
+   "t": 77.32,
+   "e": 85.48,
+   "text": "Anche se sono lontano",
+   "hort": "4/4"
+  },
+  {
+   "t": 88.52,
+   "e": 92.12,
+   "text": "Alla stazione c'è silenzio",
+   "hort": "4/4"
+  },
+  {
+   "t": 92.12,
+   "e": 95.32,
+   "text": "Ho una borsa e un caffè",
+   "hort": "6/6"
+  },
+  {
+   "t": 95.32,
+   "e": 99.38,
+   "text": "La mia camera è piccola",
+   "hort": "5/5"
+  },
+  {
+   "t": 99.6,
+   "e": 102.9,
+   "text": "Ma il mio cuore pensa a te",
+   "hort": "7/7"
+  },
+  {
+   "t": 104.8,
+   "e": 108.46,
+   "text": "E la notte sento ancora",
+   "hort": "5/5"
+  },
+  {
+   "t": 108.46,
+   "e": 113.6,
+   "text": "Quella voce dentro me",
+   "hort": "4/4"
+  },
+  {
+   "t": 116.82,
+   "e": 120.26,
+   "text": "Oh-oh, torno da te",
+   "hort": "4/4"
+  },
+  {
+   "t": 120.26,
+   "e": 123.6,
+   "text": "Oh-oh, voglio vedere",
+   "hort": "3/3"
+  },
+  {
+   "t": 124.1,
+   "e": 129.94,
+   "text": "Le luci, il mare, la mia città",
+   "hort": "7/7"
+  },
+  {
+   "t": 130.76,
+   "e": 134.58,
+   "text": "Oh-oh, resto con te",
+   "hort": "4/4"
+  },
+  {
+   "t": 135.14,
+   "e": 142.68,
+   "text": "Anche se sono lontano",
+   "hort": "4/4"
+  },
+  {
+   "t": 145.32,
+   "e": 149.84,
+   "text": "Un giorno torno davvero",
+   "hort": "4/4"
+  },
+  {
+   "t": 149.84,
+   "e": 152.84,
+   "text": "Con il sole sopra noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 152.84,
+   "e": 156.88,
+   "text": "Non voglio più partire",
+   "hort": "4/4"
+  },
+  {
+   "t": 157.04,
+   "e": 160.4,
+   "text": "No, non questa volta",
+   "hort": "4/4"
+  },
+  {
+   "t": 160.4,
+   "e": 166.48,
+   "text": "Oh-oh, torno da te",
+   "hort": "3/4"
+  },
+  {
+   "t": 166.48,
+   "e": 170.1,
+   "text": "Oh-oh, resto con te",
+   "hort": "3/4"
+  },
+  {
+   "t": 170.1,
+   "e": 176.42,
+   "text": "Le luci, il mare, la mia città",
+   "hort": "7/7"
+  },
+  {
+   "t": 177.36,
+   "e": 180.7,
+   "text": "Oh-oh, canto per te",
+   "hort": "4/4"
+  },
+  {
+   "t": 180.7,
+   "e": 188.78,
+   "text": "Anche se sono lontano",
+   "hort": "4/4"
+  },
+  {
+   "t": 188.78,
+   "e": 194.3,
+   "text": "Oh-oh, oh-oh",
+   "hort": "1/2"
+  },
+  {
+   "t": 194.3,
+   "e": 198.14,
+   "text": "Casa mia, casa mia",
+   "hort": "4/4"
+  }
+ ]
+}

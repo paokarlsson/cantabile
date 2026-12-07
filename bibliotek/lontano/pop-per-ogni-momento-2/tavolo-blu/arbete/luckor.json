@@ -1,0 +1,388 @@
+{
+ "titel": "Tavolo blu",
+ "id": "tavolo-blu",
+ "langd": 229.48,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Tavolo blu.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/tavolo-blu/text.txt",
+ "luckor": [
+  {
+   "start": 1.86,
+   "slut": 7.82,
+   "tid": "00:01.86",
+   "med_ledtrad": "Oh -oh -oh",
+   "med_ledtrad_sakerhet": 0.44,
+   "utan_ledtrad": "Musica",
+   "utan_ledtrad_sakerhet": 0.55,
+   "rad_fore": null,
+   "rad_efter": "Torno a casa",
+   "textord_gissade_har": [
+    "Oh-oh-oh",
+    "Oh-oh-oh"
+   ]
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 1.86,
+   "e": 4.84,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 4.84,
+   "e": 7.82,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 210.94,
+   "e": 212.46,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 214.76,
+   "e": 218.52,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 1.86,
+   "e": 4.84,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 4.84,
+   "e": 7.82,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 7.82,
+   "e": 10.92,
+   "text": "Torno a casa",
+   "hort": "3/3"
+  },
+  {
+   "t": 10.92,
+   "e": 13.76,
+   "text": "Torno da te",
+   "hort": "3/3"
+  },
+  {
+   "t": 28.5,
+   "e": 31.2,
+   "text": "La mattina nella metro",
+   "hort": "4/4"
+  },
+  {
+   "t": 31.2,
+   "e": 34.4,
+   "text": "Tanta gente accanto a me",
+   "hort": "5/5"
+  },
+  {
+   "t": 34.4,
+   "e": 38.22,
+   "text": "Guardo fuori dalla finestra",
+   "hort": "4/4"
+  },
+  {
+   "t": 38.22,
+   "e": 41.6,
+   "text": "Penso ancora a casa mia",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.36,
+   "e": 44.66,
+   "text": "C'è un piccolo bar vicino",
+   "hort": "5/5"
+  },
+  {
+   "t": 44.66,
+   "e": 47.88,
+   "text": "Con un tavolo blu",
+   "hort": "4/4"
+  },
+  {
+   "t": 47.88,
+   "e": 51.36,
+   "text": "Il signore canta piano",
+   "hort": "4/4"
+  },
+  {
+   "t": 51.36,
+   "e": 54.2,
+   "text": "Come sempre, come tu",
+   "hort": "4/4"
+  },
+  {
+   "t": 55.78,
+   "e": 59.44,
+   "text": "E la sera questa città",
+   "hort": "5/5"
+  },
+  {
+   "t": 59.44,
+   "e": 62.98,
+   "text": "Sembra troppo grande per me",
+   "hort": "5/5"
+  },
+  {
+   "t": 63.54,
+   "e": 67.44,
+   "text": "Oh-oh-oh, torno a casa",
+   "hort": "3/4"
+  },
+  {
+   "t": 67.44,
+   "e": 70.52,
+   "text": "Oh-oh-oh, voglio te",
+   "hort": "2/3"
+  },
+  {
+   "t": 70.52,
+   "e": 74.36,
+   "text": "Voglio il sole della piazza",
+   "hort": "5/5"
+  },
+  {
+   "t": 74.36,
+   "e": 77.96,
+   "text": "E gli amici con il caffè",
+   "hort": "6/6"
+  },
+  {
+   "t": 77.96,
+   "e": 80.72,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 80.72,
+   "e": 84.0,
+   "text": "Oh-oh-oh, insieme a me",
+   "hort": "3/4"
+  },
+  {
+   "t": 84.68,
+   "e": 87.7,
+   "text": "Anche se sono lontano",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.7,
+   "e": 91.12,
+   "text": "La mia casa resta qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 96.1,
+   "e": 98.66,
+   "text": "Prendo ancora questo treno",
+   "hort": "4/4"
+  },
+  {
+   "t": 98.66,
+   "e": 101.3,
+   "text": "Ogni giorno, ogni settimana",
+   "hort": "4/4"
+  },
+  {
+   "t": 102.68,
+   "e": 105.4,
+   "text": "Ho una camera in hotel",
+   "hort": "5/5"
+  },
+  {
+   "t": 105.86,
+   "e": 108.42,
+   "text": "Ma non è la stessa cosa",
+   "hort": "6/6"
+  },
+  {
+   "t": 109.36,
+   "e": 111.98,
+   "text": "La domenica telefono",
+   "hort": "3/3"
+  },
+  {
+   "t": 111.98,
+   "e": 114.92,
+   "text": "A mia madre verso tre",
+   "hort": "5/5"
+  },
+  {
+   "t": 114.92,
+   "e": 119.34,
+   "text": "Lei mi dice quando torni?",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.34,
+   "e": 121.46,
+   "text": "Io non so che cosa dire",
+   "hort": "6/6"
+  },
+  {
+   "t": 122.9,
+   "e": 126.6,
+   "text": "Ma la notte nella strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 126.6,
+   "e": 129.74,
+   "text": "Sento ancora casa mia",
+   "hort": "4/4"
+  },
+  {
+   "t": 129.74,
+   "e": 134.38,
+   "text": "Oh-oh-oh, torno a casa",
+   "hort": "3/4"
+  },
+  {
+   "t": 134.38,
+   "e": 137.4,
+   "text": "Oh-oh-oh, voglio te",
+   "hort": "2/3"
+  },
+  {
+   "t": 137.96,
+   "e": 141.16,
+   "text": "Voglio il sole della piazza",
+   "hort": "5/5"
+  },
+  {
+   "t": 141.16,
+   "e": 144.68,
+   "text": "E gli amici con il caffè",
+   "hort": "6/6"
+  },
+  {
+   "t": 144.68,
+   "e": 147.4,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 147.4,
+   "e": 150.7,
+   "text": "Oh-oh-oh, insieme a me",
+   "hort": "3/4"
+  },
+  {
+   "t": 151.38,
+   "e": 154.38,
+   "text": "Anche se sono lontano",
+   "hort": "4/4"
+  },
+  {
+   "t": 154.62,
+   "e": 157.82,
+   "text": "La mia casa resta qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 171.16,
+   "e": 174.42,
+   "text": "Forse domani ritorno",
+   "hort": "3/3"
+  },
+  {
+   "t": 174.42,
+   "e": 177.84,
+   "text": "Con la mia vecchia giacca blu",
+   "hort": "6/6"
+  },
+  {
+   "t": 177.84,
+   "e": 181.3,
+   "text": "Prendo il treno della sera",
+   "hort": "5/5"
+  },
+  {
+   "t": 181.3,
+   "e": 184.6,
+   "text": "E la notte passa più",
+   "hort": "5/5"
+  },
+  {
+   "t": 184.6,
+   "e": 187.64,
+   "text": "Oh-oh-oh, torno a casa",
+   "hort": "3/4"
+  },
+  {
+   "t": 187.64,
+   "e": 190.68,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 190.68,
+   "e": 194.4,
+   "text": "Con le luci della strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 194.4,
+   "e": 197.74,
+   "text": "E la musica così",
+   "hort": "4/4"
+  },
+  {
+   "t": 197.74,
+   "e": 201.0,
+   "text": "Oh-oh-oh, tutti insieme",
+   "hort": "2/3"
+  },
+  {
+   "t": 201.0,
+   "e": 203.98,
+   "text": "Oh-oh-oh, io e te",
+   "hort": "3/4"
+  },
+  {
+   "t": 204.3,
+   "e": 207.58,
+   "text": "Anche se il tempo va piano",
+   "hort": "6/6"
+  },
+  {
+   "t": 207.8,
+   "e": 210.94,
+   "text": "La mia casa vive in me",
+   "hort": "6/6"
+  },
+  {
+   "t": 210.94,
+   "e": 212.46,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 212.46,
+   "e": 214.76,
+   "text": "Casa mia",
+   "hort": "2/2"
+  },
+  {
+   "t": 214.76,
+   "e": 218.52,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 218.52,
+   "e": 221.32,
+   "text": "Casa mia",
+   "hort": "2/2"
+  }
+ ]
+}

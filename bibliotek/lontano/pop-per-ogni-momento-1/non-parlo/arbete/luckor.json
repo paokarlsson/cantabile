@@ -1,0 +1,180 @@
+{
+ "titel": "Non parlo (Remix)",
+ "id": "non-parlo",
+ "langd": 189.84,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Non parlo.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/non-parlo/text.txt",
+ "luckor": [
+  {
+   "start": 173.82,
+   "slut": 177.14,
+   "tid": "02:53.82",
+   "med_ledtrad": "Oh, oh, oh, oh, oh",
+   "med_ledtrad_sakerhet": 0.83,
+   "utan_ledtrad": "Oh, oh, oh",
+   "utan_ledtrad_sakerhet": 0.74,
+   "rad_fore": "Non parlo",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 10.74,
+   "e": 13.06,
+   "text": "Io non parlo",
+   "hort": "3/3"
+  },
+  {
+   "t": 13.06,
+   "e": 19.0,
+   "text": "Tu sei lì, e io sono qui",
+   "hort": "7/7"
+  },
+  {
+   "t": 19.0,
+   "e": 23.04,
+   "text": "Ho molto, ma non parlo",
+   "hort": "5/5"
+  },
+  {
+   "t": 23.04,
+   "e": 29.1,
+   "text": "Tu sei un amico",
+   "hort": "4/4"
+  },
+  {
+   "t": 29.38,
+   "e": 33.78,
+   "text": "Tu sei una persona grande",
+   "hort": "5/5"
+  },
+  {
+   "t": 34.08,
+   "e": 38.98,
+   "text": "Ma io, io non parlo",
+   "hort": "5/5"
+  },
+  {
+   "t": 39.84,
+   "e": 42.48,
+   "text": "Perché non parlo?",
+   "hort": "3/3"
+  },
+  {
+   "t": 46.06,
+   "e": 48.74,
+   "text": "Perché non parlo?",
+   "hort": "3/3"
+  },
+  {
+   "t": 51.56,
+   "e": 57.42,
+   "text": "Tu sei qui. Io sono qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 58.0,
+   "e": 64.52,
+   "text": "Ma io non parlo, non parlo",
+   "hort": "6/6"
+  },
+  {
+   "t": 66.9,
+   "e": 70.04,
+   "text": "La città è fredda",
+   "hort": "4/4"
+  },
+  {
+   "t": 70.18,
+   "e": 73.28,
+   "text": "La strada è lunga",
+   "hort": "4/4"
+  },
+  {
+   "t": 73.28,
+   "e": 76.04,
+   "text": "Io capisco poco",
+   "hort": "3/3"
+  },
+  {
+   "t": 76.36,
+   "e": 79.28,
+   "text": "Tu capisci poco",
+   "hort": "3/3"
+  },
+  {
+   "t": 80.78,
+   "e": 83.94,
+   "text": "Perché non parlo?",
+   "hort": "3/3"
+  },
+  {
+   "t": 87.14,
+   "e": 90.04,
+   "text": "Perché non parlo?",
+   "hort": "3/3"
+  },
+  {
+   "t": 92.94,
+   "e": 98.82,
+   "text": "Tu sei qui. Io sono qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 98.82,
+   "e": 106.36,
+   "text": "Ma io non parlo, non parlo",
+   "hort": "6/6"
+  },
+  {
+   "t": 116.78,
+   "e": 121.3,
+   "text": "Ciao ciao",
+   "hort": "2/2"
+  },
+  {
+   "t": 124.96,
+   "e": 127.76,
+   "text": "Mi dispiace",
+   "hort": "2/2"
+  },
+  {
+   "t": 128.02,
+   "e": 132.04,
+   "text": "Io vorrei parlare",
+   "hort": "3/3"
+  },
+  {
+   "t": 134.06,
+   "e": 138.34,
+   "text": "Ma non parlo",
+   "hort": "3/3"
+  },
+  {
+   "t": 140.92,
+   "e": 143.82,
+   "text": "Perché non parlo?",
+   "hort": "3/3"
+  },
+  {
+   "t": 146.66,
+   "e": 152.48,
+   "text": "Tu sei qui. Io sono qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 156.86,
+   "e": 159.54,
+   "text": "Non parlo",
+   "hort": "2/2"
+  },
+  {
+   "t": 159.54,
+   "e": 165.9,
+   "text": "Non parlo",
+   "hort": "2/2"
+  }
+ ]
+}

@@ -1,0 +1,299 @@
+{
+ "titel": "Resta",
+ "id": "resta",
+ "langd": 212.72,
+ "ljud": "drive/Lontano - Alba & Luca/Resta.wav",
+ "text": "bibliotek/lontano/alba-e-luca/resta/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 14.24,
+   "e": 17.92,
+   "text": "Tre giorni di silenzio",
+   "hort": "4/4"
+  },
+  {
+   "t": 17.92,
+   "e": 21.82,
+   "text": "Traduco la stessa frase da stamattina",
+   "hort": "6/6"
+  },
+  {
+   "t": 21.82,
+   "e": 25.06,
+   "text": "Le parole non si muovono",
+   "hort": "5/5"
+  },
+  {
+   "t": 25.06,
+   "e": 27.96,
+   "text": "E io nemmeno",
+   "hort": "3/3"
+  },
+  {
+   "t": 29.54,
+   "e": 31.64,
+   "text": "Conosco questa parte",
+   "hort": "3/3"
+  },
+  {
+   "t": 31.64,
+   "e": 35.2,
+   "text": "È dove chiudo la porta e aspetto",
+   "hort": "6/7"
+  },
+  {
+   "t": 35.2,
+   "e": 38.58,
+   "text": "Aspetto che l'altro se ne vada",
+   "hort": "6/6"
+  },
+  {
+   "t": 38.58,
+   "e": 41.78,
+   "text": "Così posso dire, lo sapevo",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.96,
+   "e": 46.76,
+   "text": "Ma la sua faccia sulla panchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 46.76,
+   "e": 50.32,
+   "text": "Non era arrabbiata, era ferita",
+   "hort": "5/5"
+  },
+  {
+   "t": 50.32,
+   "e": 54.1,
+   "text": "E nessuno si era mai ferito abbastanza",
+   "hort": "7/7"
+  },
+  {
+   "t": 54.1,
+   "e": 57.58,
+   "text": "Per restare arrabbiato con me",
+   "hort": "5/5"
+  },
+  {
+   "t": 59.52,
+   "e": 60.48,
+   "text": "Resta",
+   "hort": "1/1"
+  },
+  {
+   "t": 60.48,
+   "e": 62.82,
+   "text": "Non per lui, per te",
+   "hort": "5/5"
+  },
+  {
+   "t": 62.82,
+   "e": 66.98,
+   "text": "Resta",
+   "hort": "1/1"
+  },
+  {
+   "t": 67.38,
+   "e": 69.48,
+   "text": "Non perché è facile",
+   "hort": "4/4"
+  },
+  {
+   "t": 69.48,
+   "e": 74.04,
+   "text": "Perché ogni volta che scappi",
+   "hort": "5/5"
+  },
+  {
+   "t": 74.04,
+   "e": 76.5,
+   "text": "Porti te stessa con te",
+   "hort": "5/5"
+  },
+  {
+   "t": 80.4,
+   "e": 81.24,
+   "text": "Resta",
+   "hort": "1/1"
+  },
+  {
+   "t": 81.24,
+   "e": 83.94,
+   "text": "E vedi cosa succede",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.34,
+   "e": 87.62,
+   "text": "Mi alzo dalla sedia",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.62,
+   "e": 89.38,
+   "text": "Prendo il treno per Nervi",
+   "hort": "5/5"
+  },
+  {
+   "t": 89.38,
+   "e": 92.16,
+   "text": "Non ho un discorso, non ho le parole",
+   "hort": "8/8"
+  },
+  {
+   "t": 92.16,
+   "e": 97.54,
+   "text": "Ho solo i piedi che mi portano lì",
+   "hort": "8/8"
+  },
+  {
+   "t": 99.2,
+   "e": 102.78,
+   "text": "È l'ora di cena, il ristorante è pieno",
+   "hort": "8/8"
+  },
+  {
+   "t": 102.78,
+   "e": 105.94,
+   "text": "Mi fermo sulla porta e aspetto",
+   "hort": "6/6"
+  },
+  {
+   "t": 105.94,
+   "e": 109.26,
+   "text": "Lui mi vede, mette giù il piatto",
+   "hort": "7/7"
+  },
+  {
+   "t": 109.26,
+   "e": 111.4,
+   "text": "E viene verso di me",
+   "hort": "5/5"
+  },
+  {
+   "t": 114.9,
+   "e": 115.78,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 115.78,
+   "e": 118.72,
+   "text": "Non perché so come finisce",
+   "hort": "5/5"
+  },
+  {
+   "t": 118.72,
+   "e": 122.62,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 122.62,
+   "e": 125.22,
+   "text": "Non perché non ho paura",
+   "hort": "5/5"
+  },
+  {
+   "t": 125.22,
+   "e": 129.02,
+   "text": "Perché ogni volta che scappo",
+   "hort": "5/5"
+  },
+  {
+   "t": 129.02,
+   "e": 131.7,
+   "text": "Porto me stessa con me",
+   "hort": "5/5"
+  },
+  {
+   "t": 134.9,
+   "e": 136.3,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 136.3,
+   "e": 138.96,
+   "text": "E vedo cosa succede",
+   "hort": "4/4"
+  },
+  {
+   "t": 138.96,
+   "e": 143.96,
+   "text": "Non sono brava in questo",
+   "hort": "5/5"
+  },
+  {
+   "t": 143.96,
+   "e": 146.4,
+   "text": "Ma voglio imparare",
+   "hort": "3/3"
+  },
+  {
+   "t": 146.4,
+   "e": 148.82,
+   "text": "Con te",
+   "hort": "2/2"
+  },
+  {
+   "t": 162.44,
+   "e": 163.48,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 163.48,
+   "e": 166.1,
+   "text": "Non sono brava ma resto",
+   "hort": "5/5"
+  },
+  {
+   "t": 169.22,
+   "e": 170.26,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 170.26,
+   "e": 173.26,
+   "text": "Non è coraggio, è una scelta",
+   "hort": "6/6"
+  },
+  {
+   "t": 173.26,
+   "e": 176.4,
+   "text": "Ho smesso di scappare",
+   "hort": "4/4"
+  },
+  {
+   "t": 176.5,
+   "e": 178.96,
+   "text": "Non so cosa viene dopo",
+   "hort": "5/5"
+  },
+  {
+   "t": 189.66,
+   "e": 190.7,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 195.88,
+   "e": 197.28,
+   "text": "Resto",
+   "hort": "1/1"
+  },
+  {
+   "t": 198.82,
+   "e": 200.22,
+   "text": "Resto",
+   "hort": "1/1"
+  }
+ ]
+}

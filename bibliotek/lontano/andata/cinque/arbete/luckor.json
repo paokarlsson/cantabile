@@ -1,0 +1,270 @@
+{
+ "titel": "Cinque",
+ "id": "cinque",
+ "langd": 213.12,
+ "ljud": "drive/Lontano - Andata/Cinque.wav",
+ "text": "bibliotek/lontano/andata/cinque/text.txt",
+ "luckor": [
+  {
+   "start": 193.52,
+   "slut": 197.4,
+   "tid": "03:13.52",
+   "med_ledtrad": "Partiamo lo stesso",
+   "med_ledtrad_sakerhet": 0.99,
+   "utan_ledtrad": "Il cielo è grigio, partiamo lo stesso",
+   "utan_ledtrad_sakerhet": 0.97,
+   "rad_fore": "L'Italia è lunga, il cielo è grigio",
+   "rad_efter": "Partiamo lo stesso",
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 16.7,
+   "e": 19.86,
+   "text": "Il parcheggio è vuoto e fa freddo",
+   "hort": "7/7"
+  },
+  {
+   "t": 19.86,
+   "e": 23.34,
+   "text": "La macchina parte piano, piano",
+   "hort": "5/5"
+  },
+  {
+   "t": 24.0,
+   "e": 26.58,
+   "text": "Quattro mesi per arrivare qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 26.58,
+   "e": 29.98,
+   "text": "E adesso non so cosa sento",
+   "hort": "6/6"
+  },
+  {
+   "t": 29.98,
+   "e": 33.28,
+   "text": "Ho detto \"sì\" quattro mesi fa",
+   "hort": "6/6"
+  },
+  {
+   "t": 33.28,
+   "e": 37.56,
+   "text": "Ma stanotte non riesco a dormire",
+   "hort": "6/6"
+  },
+  {
+   "t": 37.56,
+   "e": 40.42,
+   "text": "Guardo Marco che carica tutto",
+   "hort": "5/5"
+  },
+  {
+   "t": 40.42,
+   "e": 43.56,
+   "text": "Sembra sicuro, forse anche lui mente",
+   "hort": "6/6"
+  },
+  {
+   "t": 45.12,
+   "e": 47.74,
+   "text": "C'è qualcosa che non va",
+   "hort": "5/5"
+  },
+  {
+   "t": 47.74,
+   "e": 51.36,
+   "text": "Non so cosa, non so ancora",
+   "hort": "6/6"
+  },
+  {
+   "t": 51.36,
+   "e": 54.7,
+   "text": "Forse è solo stanchezza",
+   "hort": "4/4"
+  },
+  {
+   "t": 54.7,
+   "e": 57.76,
+   "text": "Forse è solo l'ora",
+   "hort": "4/4"
+  },
+  {
+   "t": 59.98,
+   "e": 63.6,
+   "text": "Siamo in cinque in questa macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 63.6,
+   "e": 70.66,
+   "text": "Siamo in cinque e non si parla",
+   "hort": "7/7"
+  },
+  {
+   "t": 73.66,
+   "e": 76.86,
+   "text": "L'Italia è lunga, il cielo è grigio",
+   "hort": "7/7"
+  },
+  {
+   "t": 76.86,
+   "e": 87.9,
+   "text": "Partiamo lo stesso, partiamo lo stesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 90.98,
+   "e": 94.4,
+   "text": "Luca dorme già sul sedile",
+   "hort": "5/5"
+  },
+  {
+   "t": 94.4,
+   "e": 97.62,
+   "text": "Giulia cerca una canzone",
+   "hort": "4/4"
+  },
+  {
+   "t": 97.62,
+   "e": 101.48,
+   "text": "Dario dice che sarà bellissimo",
+   "hort": "5/5"
+  },
+  {
+   "t": 101.48,
+   "e": 104.9,
+   "text": "Sofia guarda fuori, non risponde",
+   "hort": "5/5"
+  },
+  {
+   "t": 104.9,
+   "e": 107.26,
+   "text": "Io ho voglia di tornare a casa",
+   "hort": "7/7"
+  },
+  {
+   "t": 107.26,
+   "e": 111.14,
+   "text": "Ma non lo dico, non lo dico",
+   "hort": "7/7"
+  },
+  {
+   "t": 111.14,
+   "e": 114.62,
+   "text": "Ho aspettato troppo questo viaggio",
+   "hort": "5/5"
+  },
+  {
+   "t": 114.62,
+   "e": 118.24,
+   "text": "Per ammettere che ho paura",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.64,
+   "e": 122.3,
+   "text": "C'è qualcosa che non va",
+   "hort": "5/5"
+  },
+  {
+   "t": 122.42,
+   "e": 125.92,
+   "text": "Non so cosa, non so ancora",
+   "hort": "6/6"
+  },
+  {
+   "t": 125.92,
+   "e": 129.26,
+   "text": "Forse è solo stanchezza",
+   "hort": "4/4"
+  },
+  {
+   "t": 129.44,
+   "e": 132.24,
+   "text": "Forse è solo l'ora",
+   "hort": "4/4"
+  },
+  {
+   "t": 134.0,
+   "e": 137.98,
+   "text": "Siamo in cinque in questa macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 141.14,
+   "e": 145.02,
+   "text": "Siamo in cinque e non si parla",
+   "hort": "7/7"
+  },
+  {
+   "t": 147.8,
+   "e": 151.24,
+   "text": "L'Italia è lunga, il cielo è grigio",
+   "hort": "7/7"
+  },
+  {
+   "t": 151.24,
+   "e": 161.8,
+   "text": "Partiamo lo stesso, partiamo lo stesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 162.25,
+   "e": 165.28,
+   "text": "La macchina non parte subito",
+   "hort": "5/5"
+  },
+  {
+   "t": 165.28,
+   "e": 168.2,
+   "text": "Fa un rumore strano, poi va",
+   "hort": "6/6"
+  },
+  {
+   "t": 169.68,
+   "e": 172.16,
+   "text": "L'odore di plastica calda",
+   "hort": "4/4"
+  },
+  {
+   "t": 172.16,
+   "e": 175.24,
+   "text": "E la strada che comincia già",
+   "hort": "5/6"
+  },
+  {
+   "t": 175.24,
+   "e": 180.28,
+   "text": "Siamo in cinque in questa macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 180.28,
+   "e": 187.34,
+   "text": "Siamo in cinque e non si parla",
+   "hort": "7/7"
+  },
+  {
+   "t": 189.72,
+   "e": 193.52,
+   "text": "L'Italia è lunga, il cielo è grigio",
+   "hort": "7/7"
+  },
+  {
+   "t": 201.48,
+   "e": 204.56,
+   "text": "Partiamo lo stesso",
+   "hort": "3/3"
+  },
+  {
+   "t": 204.56,
+   "e": 211.68,
+   "text": "Partiamo lo stesso...",
+   "hort": "3/3"
+  }
+ ]
+}

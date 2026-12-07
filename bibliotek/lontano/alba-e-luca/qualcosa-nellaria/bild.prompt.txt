@@ -1,0 +1,13 @@
+The attached images are reference sheets: image 1 is Alba, image 2 is Luca (Nervi). Keep each person's face, hair, build and clothes exactly as in their sheet, unless the scene says otherwise. Each of these 2 people appears exactly once: Alba (straight fair blonde hair, cream cable-knit sweater, camel coat); Luca (Nervi) (short dark hair, trimmed beard, rolled-up white linen shirt). Nobody wears anyone else's clothes. 
+
+Thursday morning at the weekly street market in Nervi, bright autumn sun, seen from far down a row of white market awnings. At a second-hand book stall, Alba in her camel coat has opened a paperback and holds the page to her face, eyes closed, smelling it. Some way behind her, Luca – no apron, just his white linen shirt, carrying a wooden crate of lemons and greens for the restaurant – has stopped walking and looks at her. Other shoppers far off, blurred. Empty asphalt in the foreground.
+
+The way of seeing: everything is seen from a little too far away. People are small in the frame, often from behind or in profile, with a lot of space around them – sky, road, sea, empty pavement. Ordinary, unglamorous Italian places, nothing staged or touristy. Somewhere in the image there is one small warm light. Wistful, quiet, tender, a little funny. Cinematic 16:9 framing: the main subject and the horizon sit in the upper two thirds, and the bottom of the image is a simple, uncluttered surface (road, water, floor, tabletop, pavement) where song lyrics will later be placed. No readable text anywhere: signs, labels and screens are blank or blurred. No logos.
+
+The album's look, taken from its cover: where the scene allows, a low sun just above the sea horizon, a hazy apricot and peach sky with soft grey-gold clouds, a path of glitter on calm water. The Ligurian coast: tall ochre, salmon and faded-yellow houses stacked on dark rocks, a lone umbrella pine on a headland, stone walls with ivy, pink oleander. The small warm lights are candle lanterns on a stone ledge and the first yellow windows of a village across the water. Even at night or noon the palette stays warm and soft – amber, rust, sea-grey – with deep brown shadows. Intimate, hushed, tender.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: alba.jpg, luca-nervi.jpg

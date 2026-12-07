@@ -1,0 +1,311 @@
+{
+ "titel": "Le prime parole",
+ "id": "le-prime-parole",
+ "langd": 198.0,
+ "ljud": "drive/Lontano - Alba & Luca/Le prime parole.wav",
+ "text": "bibliotek/lontano/alba-e-luca/le-prime-parole/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 6.34,
+   "e": 9.98,
+   "text": "Lei è seduta vicino alla cucina",
+   "hort": "6/6"
+  },
+  {
+   "t": 9.98,
+   "e": 13.32,
+   "text": "Un libro aperto, un bicchiere di vino",
+   "hort": "7/7"
+  },
+  {
+   "t": 13.32,
+   "e": 16.76,
+   "text": "Io porto il dolce, non lo faccio mai",
+   "hort": "8/8"
+  },
+  {
+   "t": 16.76,
+   "e": 20.2,
+   "text": "Ma stasera è diverso e non so perché",
+   "hort": "8/8"
+  },
+  {
+   "t": 20.2,
+   "e": 22.64,
+   "text": "Mi chiede cosa leggo",
+   "hort": "4/4"
+  },
+  {
+   "t": 22.64,
+   "e": 28.08,
+   "text": "Rispondo in italiano, lui non capisce l'accento",
+   "hort": "7/7"
+  },
+  {
+   "t": 28.08,
+   "e": 31.54,
+   "text": "Dice \"francese?\", io dico \"svedese\"",
+   "hort": "5/5"
+  },
+  {
+   "t": 31.54,
+   "e": 36.06,
+   "text": "E lui mi guarda come se parlassi cinese",
+   "hort": "8/8"
+  },
+  {
+   "t": 36.06,
+   "e": 39.24,
+   "text": "Non è perfetto",
+   "hort": "3/3"
+  },
+  {
+   "t": 39.28,
+   "e": 42.32,
+   "text": "Le parole sono un po' sbagliate",
+   "hort": "6/6"
+  },
+  {
+   "t": 42.32,
+   "e": 45.88,
+   "text": "Ma qualcosa è giusto",
+   "hort": "4/4"
+  },
+  {
+   "t": 45.88,
+   "e": 47.44,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 47.92,
+   "e": 53.12,
+   "text": "Non sai ancora cosa diventeranno",
+   "hort": "5/5"
+  },
+  {
+   "t": 53.12,
+   "e": 54.6,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 54.6,
+   "e": 58.9,
+   "text": "Sono sempre un po' strane, un po' belle",
+   "hort": "8/8"
+  },
+  {
+   "t": 59.9,
+   "e": 62.18,
+   "text": "Come un passo nel buio",
+   "hort": "4/5"
+  },
+  {
+   "t": 62.18,
+   "e": 65.8,
+   "text": "Che trova il pavimento",
+   "hort": "4/4"
+  },
+  {
+   "t": 67.22,
+   "e": 69.18,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 69.18,
+   "e": 73.06,
+   "text": "E già non voglio che finisca",
+   "hort": "6/6"
+  },
+  {
+   "t": 74.98,
+   "e": 77.96,
+   "text": "Vuoi un caffè?, No, dopo le sei no",
+   "hort": "8/8"
+  },
+  {
+   "t": 77.96,
+   "e": 81.92,
+   "text": "È la cosa meno italiana che ho sentito",
+   "hort": "8/8"
+  },
+  {
+   "t": 81.92,
+   "e": 85.64,
+   "text": "Lei ride, un vero sorriso",
+   "hort": "5/5"
+  },
+  {
+   "t": 85.64,
+   "e": 89.7,
+   "text": "E io dimentico cosa volevo dire",
+   "hort": "6/6"
+  },
+  {
+   "t": 89.7,
+   "e": 92.76,
+   "text": "Dice qualcosa sui miei occhi",
+   "hort": "5/5"
+  },
+  {
+   "t": 92.76,
+   "e": 94.64,
+   "text": "Troppo, troppo presto",
+   "hort": "3/3"
+  },
+  {
+   "t": 94.64,
+   "e": 97.78,
+   "text": "Divento rossa, pago e vado via",
+   "hort": "6/6"
+  },
+  {
+   "t": 97.78,
+   "e": 101.32,
+   "text": "Ma sul treno sorrido ancora",
+   "hort": "5/5"
+  },
+  {
+   "t": 104.44,
+   "e": 107.58,
+   "text": "Non è perfetto",
+   "hort": "3/3"
+  },
+  {
+   "t": 107.64,
+   "e": 110.72,
+   "text": "Le parole sono un po' sbagliate",
+   "hort": "6/6"
+  },
+  {
+   "t": 110.72,
+   "e": 114.22,
+   "text": "Ma qualcosa è giusto",
+   "hort": "4/4"
+  },
+  {
+   "t": 114.22,
+   "e": 115.76,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 115.76,
+   "e": 121.4,
+   "text": "Non sai ancora cosa diventeranno",
+   "hort": "5/5"
+  },
+  {
+   "t": 121.4,
+   "e": 122.98,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 122.98,
+   "e": 127.26,
+   "text": "Sono sempre un po' strane, un po' belle",
+   "hort": "8/8"
+  },
+  {
+   "t": 127.26,
+   "e": 130.62,
+   "text": "Come un passo nel buio",
+   "hort": "5/5"
+  },
+  {
+   "t": 130.62,
+   "e": 133.92,
+   "text": "Che trova il pavimento",
+   "hort": "4/4"
+  },
+  {
+   "t": 135.38,
+   "e": 137.42,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 138.5,
+   "e": 141.52,
+   "text": "E già non voglio che finisca",
+   "hort": "6/6"
+  },
+  {
+   "t": 141.52,
+   "e": 147.44,
+   "text": "(Alba) Venti minuti, sembravano due",
+   "hort": "4/5"
+  },
+  {
+   "t": 147.44,
+   "e": 151.3,
+   "text": "(Luca) Il mio collega mi guardava",
+   "hort": "5/6"
+  },
+  {
+   "t": 151.3,
+   "e": 155.02,
+   "text": "(Alba) Ho preso il treno delle dieci",
+   "hort": "6/7"
+  },
+  {
+   "t": 155.02,
+   "e": 158.5,
+   "text": "(Luca) E non ho lavato i piatti quella sera",
+   "hort": "8/9"
+  },
+  {
+   "t": 158.5,
+   "e": 160.92,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 160.92,
+   "e": 166.74,
+   "text": "Adesso so cosa sono diventate",
+   "hort": "5/5"
+  },
+  {
+   "t": 166.74,
+   "e": 168.22,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 168.22,
+   "e": 172.86,
+   "text": "Erano strane, erano belle",
+   "hort": "4/4"
+  },
+  {
+   "t": 173.7,
+   "e": 175.96,
+   "text": "Come un passo nel buio",
+   "hort": "5/5"
+  },
+  {
+   "t": 175.96,
+   "e": 179.08,
+   "text": "Che ha trovato te",
+   "hort": "4/4"
+  },
+  {
+   "t": 179.08,
+   "e": 182.86,
+   "text": "Le prime parole",
+   "hort": "3/3"
+  },
+  {
+   "t": 182.86,
+   "e": 186.74,
+   "text": "Erano già tutto",
+   "hort": "3/3"
+  }
+ ]
+}

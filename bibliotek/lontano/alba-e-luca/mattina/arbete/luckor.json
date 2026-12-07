@@ -1,0 +1,313 @@
+{
+ "titel": "Mattina",
+ "id": "mattina",
+ "langd": 204.88,
+ "ljud": "drive/Lontano - Alba & Luca/Mattina.wav",
+ "text": "bibliotek/lontano/alba-e-luca/mattina/text.txt",
+ "luckor": [
+  {
+   "start": 179.66,
+   "slut": 204.32,
+   "tid": "02:59.66",
+   "med_ledtrad": "Oh, oh, oh Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.7,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.75,
+   "rad_fore": "E resto qui, e respiro",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 12.22,
+   "e": 15.08,
+   "text": "Mi sveglio presto, il mare è fermo",
+   "hort": "1/7"
+  },
+  {
+   "t": 15.08,
+   "e": 26.21,
+   "text": "Una di quelle mattine d'inverno a Nervi",
+   "hort": "1/7"
+  },
+  {
+   "t": 26.21,
+   "e": 28.18,
+   "text": "Quando la luce è così morbida",
+   "hort": "0/6"
+  },
+  {
+   "t": 28.18,
+   "e": 29.98,
+   "text": "Che sembra fatta di cotone",
+   "hort": "0/5"
+  }
+ ],
+ "rader": [
+  {
+   "t": 12.22,
+   "e": 15.08,
+   "text": "Mi sveglio presto, il mare è fermo",
+   "hort": "1/7"
+  },
+  {
+   "t": 15.08,
+   "e": 26.21,
+   "text": "Una di quelle mattine d'inverno a Nervi",
+   "hort": "1/7"
+  },
+  {
+   "t": 26.21,
+   "e": 28.18,
+   "text": "Quando la luce è così morbida",
+   "hort": "0/6"
+  },
+  {
+   "t": 28.18,
+   "e": 29.98,
+   "text": "Che sembra fatta di cotone",
+   "hort": "0/5"
+  },
+  {
+   "t": 32.02,
+   "e": 35.54,
+   "text": "Lei dorme ancora, non mi muovo",
+   "hort": "6/6"
+  },
+  {
+   "t": 35.6,
+   "e": 38.8,
+   "text": "Guardo il soffitto e penso",
+   "hort": "5/5"
+  },
+  {
+   "t": 39.94,
+   "e": 42.5,
+   "text": "Qualcosa è cambiato stanotte",
+   "hort": "4/4"
+  },
+  {
+   "t": 42.6,
+   "e": 45.78,
+   "text": "Non grande, ma per sempre",
+   "hort": "5/5"
+  },
+  {
+   "t": 47.12,
+   "e": 49.92,
+   "text": "Non è che il dolore è sparito",
+   "hort": "7/7"
+  },
+  {
+   "t": 49.92,
+   "e": 51.84,
+   "text": "È che adesso ha un senso",
+   "hort": "5/6"
+  },
+  {
+   "t": 56.2,
+   "e": 57.04,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 57.04,
+   "e": 60.12,
+   "text": "Il primo caffè, il suo tè",
+   "hort": "4/6"
+  },
+  {
+   "t": 60.12,
+   "e": 62.8,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 63.12,
+   "e": 66.92,
+   "text": "Il balcone, il mare, il silenzio",
+   "hort": "6/6"
+  },
+  {
+   "t": 66.92,
+   "e": 70.66,
+   "text": "Ma un silenzio diverso da prima",
+   "hort": "6/6"
+  },
+  {
+   "t": 70.66,
+   "e": 73.96,
+   "text": "Uno che non ha paura",
+   "hort": "5/5"
+  },
+  {
+   "t": 75.42,
+   "e": 76.26,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 76.34,
+   "e": 79.32,
+   "text": "E tutto è più chiaro di ieri",
+   "hort": "7/7"
+  },
+  {
+   "t": 81.0,
+   "e": 83.2,
+   "text": "Ieri sera è tornata",
+   "hort": "4/4"
+  },
+  {
+   "t": 83.2,
+   "e": 87.44,
+   "text": "In piedi sulla porta del ristorante",
+   "hort": "6/6"
+  },
+  {
+   "t": 87.44,
+   "e": 90.48,
+   "text": "Non ha detto molto",
+   "hort": "4/4"
+  },
+  {
+   "t": 90.48,
+   "e": 93.78,
+   "text": "Ma è restata, e quello era tutto",
+   "hort": "7/7"
+  },
+  {
+   "t": 95.02,
+   "e": 98.8,
+   "text": "L'amore non è mai non farsi male",
+   "hort": "7/7"
+  },
+  {
+   "t": 98.8,
+   "e": 101.94,
+   "text": "È scegliere di restare dopo",
+   "hort": "4/5"
+  },
+  {
+   "t": 104.4,
+   "e": 105.28,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 105.28,
+   "e": 108.54,
+   "text": "Il primo caffè, il suo tè",
+   "hort": "5/6"
+  },
+  {
+   "t": 108.54,
+   "e": 111.14,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 112.2,
+   "e": 115.26,
+   "text": "Il balcone, il mare, il silenzio",
+   "hort": "6/6"
+  },
+  {
+   "t": 115.26,
+   "e": 119.02,
+   "text": "Ma un silenzio diverso da prima",
+   "hort": "6/6"
+  },
+  {
+   "t": 119.02,
+   "e": 122.3,
+   "text": "Uno che non ha paura",
+   "hort": "5/5"
+  },
+  {
+   "t": 122.56,
+   "e": 124.54,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 124.56,
+   "e": 127.72,
+   "text": "E tutto è più chiaro di ieri",
+   "hort": "7/7"
+  },
+  {
+   "t": 127.72,
+   "e": 132.42,
+   "text": "Mi alzo piano per non svegliarla",
+   "hort": "6/6"
+  },
+  {
+   "t": 132.42,
+   "e": 135.36,
+   "text": "Preparo il caffè e il suo tè",
+   "hort": "7/7"
+  },
+  {
+   "t": 135.36,
+   "e": 139.46,
+   "text": "Esco sul balcone",
+   "hort": "3/3"
+  },
+  {
+   "t": 139.46,
+   "e": 142.52,
+   "text": "E respiro",
+   "hort": "2/2"
+  },
+  {
+   "t": 144.42,
+   "e": 145.28,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 145.28,
+   "e": 148.64,
+   "text": "Il primo caffè, il suo tè",
+   "hort": "6/6"
+  },
+  {
+   "t": 148.64,
+   "e": 151.26,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 152.46,
+   "e": 155.76,
+   "text": "E il mondo è lo stesso di ieri",
+   "hort": "8/8"
+  },
+  {
+   "t": 155.76,
+   "e": 157.06,
+   "text": "Ma io no",
+   "hort": "3/3"
+  },
+  {
+   "t": 157.48,
+   "e": 160.2,
+   "text": "Io no",
+   "hort": "2/2"
+  },
+  {
+   "t": 160.2,
+   "e": 164.42,
+   "text": "Mattina",
+   "hort": "1/1"
+  },
+  {
+   "t": 164.5,
+   "e": 169.66,
+   "text": "E resto qui, e respiro",
+   "hort": "5/5"
+  }
+ ]
+}

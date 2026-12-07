@@ -1,0 +1,197 @@
+{
+ "titel": "Al ristorante",
+ "id": "al-ristorante",
+ "langd": 214.8,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Al ristorante.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/al-ristorante/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 10.16,
+   "e": 12.78,
+   "text": "Il ristorante è grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 12.78,
+   "e": 19.44,
+   "text": "Io sono qui. La camera è bella",
+   "hort": "7/7"
+  },
+  {
+   "t": 19.44,
+   "e": 24.16,
+   "text": "Ma quale camera? Quale persona?",
+   "hort": "5/5"
+  },
+  {
+   "t": 25.76,
+   "e": 27.62,
+   "text": "Tu non sei qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 30.3,
+   "e": 33.16,
+   "text": "Scusi, vorrei la pasta",
+   "hort": "4/4"
+  },
+  {
+   "t": 33.44,
+   "e": 38.44,
+   "text": "Vorrei il sale. Vorrei acqua",
+   "hort": "5/5"
+  },
+  {
+   "t": 40.18,
+   "e": 43.36,
+   "text": "Ma non vorrei solo",
+   "hort": "4/4"
+  },
+  {
+   "t": 43.78,
+   "e": 47.68,
+   "text": "Vorrei te",
+   "hort": "2/2"
+  },
+  {
+   "t": 49.88,
+   "e": 52.76,
+   "text": "Mio padre è un uomo grande",
+   "hort": "6/6"
+  },
+  {
+   "t": 54.5,
+   "e": 58.02,
+   "text": "Mio padre non parla molto",
+   "hort": "5/5"
+  },
+  {
+   "t": 59.44,
+   "e": 62.14,
+   "text": "Ma lui capisce",
+   "hort": "3/3"
+  },
+  {
+   "t": 62.14,
+   "e": 67.36,
+   "text": "Al ristorante, al ristorante",
+   "hort": "4/4"
+  },
+  {
+   "t": 69.54,
+   "e": 72.52,
+   "text": "Quale giorno è questo?",
+   "hort": "4/4"
+  },
+  {
+   "t": 72.52,
+   "e": 77.48,
+   "text": "Al ristorante, al ristorante",
+   "hort": "4/4"
+  },
+  {
+   "t": 77.48,
+   "e": 83.3,
+   "text": "Io prendo la pasta, ma non è bello",
+   "hort": "8/8"
+  },
+  {
+   "t": 85.1,
+   "e": 93.16,
+   "text": "Da solo, non è bello",
+   "hort": "5/5"
+  },
+  {
+   "t": 102.52,
+   "e": 105.36,
+   "text": "Scusi, il conto, per favore",
+   "hort": "5/5"
+  },
+  {
+   "t": 105.8,
+   "e": 108.1,
+   "text": "L'uomo al bar non capisce",
+   "hort": "5/5"
+  },
+  {
+   "t": 110.22,
+   "e": 113.32,
+   "text": "Io non parlo bene. Scusi",
+   "hort": "5/5"
+  },
+  {
+   "t": 113.38,
+   "e": 118.1,
+   "text": "Grazie. Mi dispiace",
+   "hort": "3/3"
+  },
+  {
+   "t": 122.88,
+   "e": 127.12,
+   "text": "Al ristorante, al ristorante",
+   "hort": "4/4"
+  },
+  {
+   "t": 127.34,
+   "e": 132.04,
+   "text": "Quale giorno è questo?",
+   "hort": "4/4"
+  },
+  {
+   "t": 132.52,
+   "e": 136.94,
+   "text": "Al ristorante, al ristorante",
+   "hort": "4/4"
+  },
+  {
+   "t": 136.94,
+   "e": 142.74,
+   "text": "Io prendo la pasta, ma non è bello",
+   "hort": "8/8"
+  },
+  {
+   "t": 144.46,
+   "e": 152.5,
+   "text": "Da solo, non è bello",
+   "hort": "5/5"
+  },
+  {
+   "t": 171.24,
+   "e": 173.72,
+   "text": "Padre, dove sei?",
+   "hort": "3/3"
+  },
+  {
+   "t": 174.08,
+   "e": 178.6,
+   "text": "Il sale è poco. La pasta è fredda",
+   "hort": "8/8"
+  },
+  {
+   "t": 178.6,
+   "e": 181.46,
+   "text": "Questo ristorante è grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 184.16,
+   "e": 186.74,
+   "text": "Io sono piccolo",
+   "hort": "3/3"
+  },
+  {
+   "t": 194.68,
+   "e": 196.08,
+   "text": "Scusi",
+   "hort": "1/1"
+  },
+  {
+   "t": 199.84,
+   "e": 201.24,
+   "text": "Scusi",
+   "hort": "1/1"
+  }
+ ]
+}

@@ -11,8 +11,8 @@ Själva bilderna görs med bildsnurra.py; här finns det den bygger på:
             människor, mycket luft, vanliga italienska platser
   STILAR    mediet: foto (35 mm film), gouache eller riso
   ROLLER    personerna som återkommer: utseende, fasta kläder (kort) och
-            kännetecken utan kläder (drag); albumens egna personer ligger i
-            deras scener.json
+            kännetecken utan kläder (drag); deras ark ligger i bibliotek/lontano/
+            rollista/. Albumens egna personer står i albumets scener.json
   ARK       hur ett karaktärsark ser ut (fyra vyer av samma person)
   API       klient, modellval, generera, spara
 
@@ -20,10 +20,6 @@ Själva bilderna görs med bildsnurra.py; här finns det den bygger på:
 """
 import sys
 import time
-from pathlib import Path
-
-RIGG = Path(__file__).resolve().parent
-UT = RIGG / 'bibliotek' / 'lontano' / 'bilder'   # artistens bildbank
 
 # Nyast först. Den första som nyckeln kommer åt används.
 FORETRADDA = [
@@ -201,8 +197,8 @@ def mime(p):
 
 def spara(data, mimetyp, stam):
     stam.parent.mkdir(parents=True, exist_ok=True)
-    for gammal in stam.parent.glob(stam.name + '.*'):
-        gammal.unlink()
+    for ext in ('.jpg', '.png'):   # en gammal bild med den andra ändelsen; promptfilen får vara
+        stam.with_suffix(ext).unlink(missing_ok=True)
     fil = stam.with_suffix('.jpg' if 'jpeg' in (mimetyp or '') else '.png')
     fil.write_bytes(data)
     return fil

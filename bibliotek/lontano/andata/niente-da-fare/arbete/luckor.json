@@ -1,0 +1,397 @@
+{
+ "titel": "Niente da fare",
+ "id": "niente-da-fare",
+ "langd": 246.76,
+ "ljud": "drive/Lontano - Andata/Niente da fare.wav",
+ "text": "bibliotek/lontano/andata/niente-da-fare/text.txt",
+ "luckor": [
+  {
+   "start": 143.58,
+   "slut": 147.24,
+   "tid": "02:23.58",
+   "med_ledtrad": "il viaggio vero",
+   "med_ledtrad_sakerhet": 0.96,
+   "utan_ledtrad": "Forse è questo il viaggio vero",
+   "utan_ledtrad_sakerhet": 0.91,
+   "rad_fore": "Forse è questo",
+   "rad_efter": "Il viaggio vero",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 243.96,
+   "slut": 246.74,
+   "tid": "04:03.96",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.81,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.81,
+   "rad_fore": "E non c'è ancora niente da fare...",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 15.26,
+   "e": 18.26,
+   "text": "Sono le tre del pomeriggio",
+   "hort": "0/5"
+  }
+ ],
+ "rader": [
+  {
+   "t": 15.26,
+   "e": 18.26,
+   "text": "Sono le tre del pomeriggio",
+   "hort": "0/5"
+  },
+  {
+   "t": 18.26,
+   "e": 23.08,
+   "text": "Fa troppo caldo per fare qualcosa",
+   "hort": "6/6"
+  },
+  {
+   "t": 23.08,
+   "e": 27.24,
+   "text": "Siamo in macchina in un parcheggio",
+   "hort": "6/6"
+  },
+  {
+   "t": 27.24,
+   "e": 31.3,
+   "text": "Il motore è spento da un'ora",
+   "hort": "6/6"
+  },
+  {
+   "t": 31.3,
+   "e": 35.6,
+   "text": "Dario vuole andare da qualche parte",
+   "hort": "6/6"
+  },
+  {
+   "t": 35.6,
+   "e": 39.44,
+   "text": "Ma non sa dove, nessuno sa dove",
+   "hort": "7/7"
+  },
+  {
+   "t": 39.44,
+   "e": 43.36,
+   "text": "Sofia ha chiuso gli occhi sul sedile",
+   "hort": "7/7"
+  },
+  {
+   "t": 43.36,
+   "e": 47.76,
+   "text": "Giulia guarda il telefono senza leggere",
+   "hort": "6/6"
+  },
+  {
+   "t": 47.76,
+   "e": 50.56,
+   "text": "Non c'è niente da fare",
+   "hort": "5/5"
+  },
+  {
+   "t": 51.6,
+   "e": 54.7,
+   "text": "Non c'è niente da volere",
+   "hort": "5/5"
+  },
+  {
+   "t": 54.7,
+   "e": 57.82,
+   "text": "La libertà a volte",
+   "hort": "4/4"
+  },
+  {
+   "t": 57.82,
+   "e": 61.78,
+   "text": "È solo aspettare",
+   "hort": "2/3"
+  },
+  {
+   "t": 63.16,
+   "e": 65.32,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 65.6,
+   "e": 67.28,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 67.28,
+   "e": 69.44,
+   "text": "Il sole pesa",
+   "hort": "3/3"
+  },
+  {
+   "t": 69.44,
+   "e": 71.68,
+   "text": "E noi restiamo qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 71.68,
+   "e": 73.36,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 73.5,
+   "e": 75.06,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 75.06,
+   "e": 77.36,
+   "text": "Forse è questo",
+   "hort": "3/3"
+  },
+  {
+   "t": 77.36,
+   "e": 81.0,
+   "text": "Il viaggio vero",
+   "hort": "3/3"
+  },
+  {
+   "t": 83.74,
+   "e": 87.54,
+   "text": "Marco prova ad aprire il finestrino",
+   "hort": "6/6"
+  },
+  {
+   "t": 87.54,
+   "e": 90.64,
+   "text": "Il finestrino non si apre, fa un rumore",
+   "hort": "8/8"
+  },
+  {
+   "t": 90.64,
+   "e": 93.58,
+   "text": "Lo prova ancora, poi smette",
+   "hort": "5/5"
+  },
+  {
+   "t": 94.8,
+   "e": 98.0,
+   "text": "L'aria calda non si muove",
+   "hort": "5/5"
+  },
+  {
+   "t": 98.0,
+   "e": 102.3,
+   "text": "Ho bevuto tutta l'acqua che avevo",
+   "hort": "6/6"
+  },
+  {
+   "t": 102.3,
+   "e": 105.86,
+   "text": "Qualcuno ha mangiato l'ultima cosa",
+   "hort": "5/5"
+  },
+  {
+   "t": 105.86,
+   "e": 109.58,
+   "text": "Nessuno vuole andare a comprare altro",
+   "hort": "6/6"
+  },
+  {
+   "t": 109.58,
+   "e": 113.68,
+   "text": "Nessuno vuole muoversi per primo",
+   "hort": "5/5"
+  },
+  {
+   "t": 113.68,
+   "e": 116.86,
+   "text": "Non c'è niente da fare",
+   "hort": "5/5"
+  },
+  {
+   "t": 116.86,
+   "e": 120.9,
+   "text": "Non c'è niente da volere",
+   "hort": "5/5"
+  },
+  {
+   "t": 120.9,
+   "e": 124.08,
+   "text": "La libertà a volte",
+   "hort": "4/4"
+  },
+  {
+   "t": 124.08,
+   "e": 127.86,
+   "text": "È solo aspettare",
+   "hort": "3/3"
+  },
+  {
+   "t": 129.54,
+   "e": 131.76,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 131.94,
+   "e": 133.62,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 133.62,
+   "e": 135.58,
+   "text": "Il sole pesa",
+   "hort": "3/3"
+  },
+  {
+   "t": 135.58,
+   "e": 137.94,
+   "text": "E noi restiamo qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 137.94,
+   "e": 139.56,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 139.72,
+   "e": 141.36,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 141.36,
+   "e": 143.58,
+   "text": "Forse è questo",
+   "hort": "3/3"
+  },
+  {
+   "t": 147.24,
+   "e": 155.04,
+   "text": "Il viaggio vero",
+   "hort": "3/3"
+  },
+  {
+   "t": 160.8,
+   "e": 163.76,
+   "text": "Poi il cielo cambia colore",
+   "hort": "5/5"
+  },
+  {
+   "t": 163.78,
+   "e": 167.42,
+   "text": "In cinque minuti diventa grigio",
+   "hort": "5/5"
+  },
+  {
+   "t": 167.42,
+   "e": 172.54,
+   "text": "Dario dice \"sta arrivando un temporale\"",
+   "hort": "6/6"
+  },
+  {
+   "t": 172.54,
+   "e": 177.76,
+   "text": "E per la prima volta oggi abbiamo ragione di alzarci",
+   "hort": "10/10"
+  },
+  {
+   "t": 177.76,
+   "e": 180.0,
+   "text": "La pioggia comincia forte",
+   "hort": "4/4"
+  },
+  {
+   "t": 180.42,
+   "e": 183.58,
+   "text": "Il finestrino non si chiude bene",
+   "hort": "6/6"
+  },
+  {
+   "t": 184.4,
+   "e": 188.0,
+   "text": "L'odore di plastica calda e acqua",
+   "hort": "6/6"
+  },
+  {
+   "t": 188.0,
+   "e": 192.48,
+   "text": "E tutti urlano e ridono insieme",
+   "hort": "6/6"
+  },
+  {
+   "t": 192.48,
+   "e": 195.96,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 196.24,
+   "e": 197.92,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 197.92,
+   "e": 199.92,
+   "text": "Il sole pesa",
+   "hort": "3/3"
+  },
+  {
+   "t": 199.92,
+   "e": 202.3,
+   "text": "E noi restiamo qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 202.3,
+   "e": 203.86,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 204.08,
+   "e": 205.7,
+   "text": "Niente da fare",
+   "hort": "3/3"
+  },
+  {
+   "t": 205.7,
+   "e": 207.98,
+   "text": "Forse è questo",
+   "hort": "3/3"
+  },
+  {
+   "t": 207.98,
+   "e": 211.6,
+   "text": "Il viaggio vero",
+   "hort": "3/3"
+  },
+  {
+   "t": 213.58,
+   "e": 215.36,
+   "text": "Poi smette...",
+   "hort": "2/2"
+  },
+  {
+   "t": 215.36,
+   "e": 219.42,
+   "text": "E fa ancora caldo...",
+   "hort": "4/4"
+  },
+  {
+   "t": 219.42,
+   "e": 227.0,
+   "text": "E non c'è ancora niente da fare...",
+   "hort": "7/7"
+  }
+ ]
+}

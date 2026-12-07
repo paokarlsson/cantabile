@@ -1,0 +1,264 @@
+{
+ "titel": "Versione facile",
+ "id": "versione-facile",
+ "langd": 198.96,
+ "ljud": "drive/Lontano - Alba & Luca/Versione facile.wav",
+ "text": "bibliotek/lontano/alba-e-luca/versione-facile/text.txt",
+ "luckor": [
+  {
+   "start": 194.56,
+   "slut": 198.24,
+   "tid": "03:14.56",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.79,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.78,
+   "rad_fore": "Di essere",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 15.5,
+   "e": 18.82,
+   "text": "Tre volte ci siamo visti",
+   "hort": "4/5"
+  },
+  {
+   "t": 18.82,
+   "e": 21.76,
+   "text": "Una passeggiata, una cena, un caffè",
+   "hort": "6/6"
+  },
+  {
+   "t": 21.76,
+   "e": 25.78,
+   "text": "Mi piace come parla, come ascolta",
+   "hort": "6/6"
+  },
+  {
+   "t": 25.78,
+   "e": 28.86,
+   "text": "Mi piace, e questo mi fa paura",
+   "hort": "7/7"
+  },
+  {
+   "t": 30.0,
+   "e": 32.56,
+   "text": "Conosco questa storia",
+   "hort": "3/3"
+  },
+  {
+   "t": 32.94,
+   "e": 35.9,
+   "text": "L'ho già vissuta, so come finisce",
+   "hort": "6/6"
+  },
+  {
+   "t": 35.9,
+   "e": 39.1,
+   "text": "Quattro anni con un uomo buono",
+   "hort": "6/6"
+  },
+  {
+   "t": 39.16,
+   "e": 42.48,
+   "text": "Che un giorno ha detto \"non ti ho mai conosciuta\"",
+   "hort": "10/10"
+  },
+  {
+   "t": 43.96,
+   "e": 46.18,
+   "text": "E aveva ragione",
+   "hort": "3/3"
+  },
+  {
+   "t": 46.24,
+   "e": 49.58,
+   "text": "Perché io mostro solo la versione facile",
+   "hort": "7/7"
+  },
+  {
+   "t": 52.38,
+   "e": 58.38,
+   "text": "Quella che tutti possono amare",
+   "hort": "5/5"
+  },
+  {
+   "t": 58.38,
+   "e": 59.88,
+   "text": "Hai il coraggio",
+   "hort": "3/3"
+  },
+  {
+   "t": 59.88,
+   "e": 63.38,
+   "text": "Di essere quella che sei davvero?",
+   "hort": "6/6"
+  },
+  {
+   "t": 64.66,
+   "e": 66.9,
+   "text": "Hai il coraggio",
+   "hort": "3/3"
+  },
+  {
+   "t": 66.9,
+   "e": 70.2,
+   "text": "Di restare quando lui ti vede?",
+   "hort": "6/6"
+  },
+  {
+   "t": 70.2,
+   "e": 73.6,
+   "text": "Perché una cosa è cadere",
+   "hort": "5/5"
+  },
+  {
+   "t": 73.6,
+   "e": 76.76,
+   "text": "E un'altra è cadere senza maschera",
+   "hort": "6/6"
+  },
+  {
+   "t": 77.96,
+   "e": 80.5,
+   "text": "Hai il coraggio",
+   "hort": "3/3"
+  },
+  {
+   "t": 80.5,
+   "e": 83.68,
+   "text": "O fai come sempre?",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.36,
+   "e": 87.66,
+   "text": "Lui mi racconta cose vere",
+   "hort": "5/5"
+  },
+  {
+   "t": 87.84,
+   "e": 91.04,
+   "text": "Io scelgo cosa dire e cosa no",
+   "hort": "7/7"
+  },
+  {
+   "t": 92.1,
+   "e": 97.06,
+   "text": "Sorrido un po' di più, mi lamento un po' di meno",
+   "hort": "11/11"
+  },
+  {
+   "t": 98.66,
+   "e": 104.12,
+   "text": "La versione leggera, quella che so fare",
+   "hort": "7/7"
+  },
+  {
+   "t": 105.0,
+   "e": 107.68,
+   "text": "Ma lui non vuole quella",
+   "hort": "5/5"
+  },
+  {
+   "t": 107.68,
+   "e": 109.04,
+   "text": "E io lo so già",
+   "hort": "4/5"
+  },
+  {
+   "t": 109.04,
+   "e": 113.68,
+   "text": "Perché mi guarda come nessuno ha fatto prima",
+   "hort": "8/8"
+  },
+  {
+   "t": 113.68,
+   "e": 116.54,
+   "text": "Hai il coraggio",
+   "hort": "2/3"
+  },
+  {
+   "t": 116.54,
+   "e": 120.12,
+   "text": "Di essere quella che sei davvero?",
+   "hort": "6/6"
+  },
+  {
+   "t": 120.12,
+   "e": 121.82,
+   "text": "Hai il coraggio",
+   "hort": "2/3"
+  },
+  {
+   "t": 121.82,
+   "e": 125.02,
+   "text": "Di restare quando lui ti vede?",
+   "hort": "6/6"
+  },
+  {
+   "t": 125.02,
+   "e": 128.36,
+   "text": "Perché una cosa è cadere",
+   "hort": "5/5"
+  },
+  {
+   "t": 128.36,
+   "e": 131.58,
+   "text": "E un'altra è cadere senza maschera",
+   "hort": "6/6"
+  },
+  {
+   "t": 133.34,
+   "e": 135.42,
+   "text": "Hai il coraggio",
+   "hort": "2/3"
+  },
+  {
+   "t": 135.42,
+   "e": 138.88,
+   "text": "O fai come sempre?",
+   "hort": "4/4"
+  },
+  {
+   "t": 141.88,
+   "e": 146.16,
+   "text": "L'ultima volta ho chiuso la porta prima di lui",
+   "hort": "9/9"
+  },
+  {
+   "t": 147.94,
+   "e": 153.92,
+   "text": "L'ultima volta ho aspettato che se ne andasse",
+   "hort": "8/8"
+  },
+  {
+   "t": 153.92,
+   "e": 157.74,
+   "text": "Per poter dire, lo sapevo",
+   "hort": "5/5"
+  },
+  {
+   "t": 157.74,
+   "e": 160.78,
+   "text": "Lo sapevo che finiva così",
+   "hort": "5/5"
+  },
+  {
+   "t": 160.78,
+   "e": 162.56,
+   "text": "Ho il coraggio",
+   "hort": "3/3"
+  },
+  {
+   "t": 162.56,
+   "e": 165.5,
+   "text": "Di essere",
+   "hort": "2/2"
+  }
+ ]
+}

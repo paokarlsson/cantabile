@@ -1,0 +1,360 @@
+{
+ "titel": "Ritorno",
+ "id": "ritorno",
+ "langd": 224.96,
+ "ljud": "drive/Lontano - Andata/Ritorno.wav",
+ "text": "bibliotek/lontano/andata/ritorno/text.txt",
+ "luckor": [
+  {
+   "start": 185.34,
+   "slut": 212.94,
+   "tid": "03:05.34",
+   "med_ledtrad": "Ritorno La, la, la, la, la, la",
+   "med_ledtrad_sakerhet": 0.86,
+   "utan_ledtrad": "Già ritorno Grazie.",
+   "utan_ledtrad_sakerhet": 0.68,
+   "rad_fore": "Lo sappiamo già",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 12.34,
+   "e": 15.16,
+   "text": "Prendiamo la strada della costa",
+   "hort": "5/5"
+  },
+  {
+   "t": 15.16,
+   "e": 17.54,
+   "text": "Non l'autostrada, abbiamo tempo",
+   "hort": "4/4"
+  },
+  {
+   "t": 17.54,
+   "e": 20.9,
+   "text": "Il mare è alla nostra sinistra",
+   "hort": "6/6"
+  },
+  {
+   "t": 20.9,
+   "e": 23.6,
+   "text": "Nessuno ha litigato per la playlist",
+   "hort": "6/6"
+  },
+  {
+   "t": 24.6,
+   "e": 26.12,
+   "text": "Dario guida piano",
+   "hort": "3/3"
+  },
+  {
+   "t": 26.54,
+   "e": 29.76,
+   "text": "Non lo fa mai, lo fa adesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 29.76,
+   "e": 32.84,
+   "text": "Sofia guarda fuori dal finestrino",
+   "hort": "5/5"
+  },
+  {
+   "t": 32.84,
+   "e": 36.24,
+   "text": "Come faceva all'inizio, ma diverso",
+   "hort": "5/5"
+  },
+  {
+   "t": 36.24,
+   "e": 38.0,
+   "text": "Andiamo a nord",
+   "hort": "3/3"
+  },
+  {
+   "t": 38.34,
+   "e": 41.1,
+   "text": "La stessa macchina",
+   "hort": "3/3"
+  },
+  {
+   "t": 41.24,
+   "e": 43.72,
+   "text": "Le stesse persone",
+   "hort": "3/3"
+  },
+  {
+   "t": 45.32,
+   "e": 47.8,
+   "text": "Ma non è uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 47.8,
+   "e": 50.08,
+   "text": "Ritorno",
+   "hort": "1/1"
+  },
+  {
+   "t": 50.2,
+   "e": 52.68,
+   "text": "Non è la stessa strada dell'andata",
+   "hort": "6/6"
+  },
+  {
+   "t": 54.06,
+   "e": 54.74,
+   "text": "Ritorno",
+   "hort": "1/1"
+  },
+  {
+   "t": 54.74,
+   "e": 57.76,
+   "text": "Con qualcosa in più, qualcosa in meno",
+   "hort": "7/7"
+  },
+  {
+   "t": 57.76,
+   "e": 59.96,
+   "text": "Non sappiamo ancora cosa",
+   "hort": "4/4"
+  },
+  {
+   "t": 60.06,
+   "e": 62.18,
+   "text": "Non sappiamo ancora chi siamo adesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 64.92,
+   "e": 65.6,
+   "text": "Ritorno",
+   "hort": "1/1"
+  },
+  {
+   "t": 65.6,
+   "e": 68.08,
+   "text": "E la macchina va",
+   "hort": "4/4"
+  },
+  {
+   "t": 73.56,
+   "e": 76.08,
+   "text": "Marco dorme per la prima volta",
+   "hort": "6/6"
+  },
+  {
+   "t": 76.2,
+   "e": 78.92,
+   "text": "Di solito è lui che tiene d'occhio tutto",
+   "hort": "8/8"
+  },
+  {
+   "t": 79.42,
+   "e": 81.94,
+   "text": "Luca guida e non dice niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 81.94,
+   "e": 85.82,
+   "text": "Ma ogni tanto guarda Marco e basta",
+   "hort": "7/7"
+  },
+  {
+   "t": 85.82,
+   "e": 89.04,
+   "text": "Giulia ha scritto qualcosa sul telefono",
+   "hort": "6/6"
+  },
+  {
+   "t": 89.04,
+   "e": 91.32,
+   "text": "Non so a chi, non chiedo",
+   "hort": "5/6"
+  },
+  {
+   "t": 91.32,
+   "e": 94.1,
+   "text": "Ho pensato che tra qualche settimana",
+   "hort": "6/6"
+  },
+  {
+   "t": 94.1,
+   "e": 97.9,
+   "text": "Saremo di nuovo ognuno nella sua città",
+   "hort": "7/7"
+  },
+  {
+   "t": 97.9,
+   "e": 99.24,
+   "text": "Andiamo a nord",
+   "hort": "2/3"
+  },
+  {
+   "t": 99.24,
+   "e": 102.06,
+   "text": "La stessa macchina",
+   "hort": "3/3"
+  },
+  {
+   "t": 102.06,
+   "e": 104.6,
+   "text": "Le stesse persone",
+   "hort": "3/3"
+  },
+  {
+   "t": 105.58,
+   "e": 108.44,
+   "text": "Ma non è uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 110.06,
+   "e": 110.9,
+   "text": "Ritorno",
+   "hort": "1/1"
+  },
+  {
+   "t": 110.96,
+   "e": 113.54,
+   "text": "Non è la stessa strada dell'andata",
+   "hort": "6/6"
+  },
+  {
+   "t": 114.64,
+   "e": 115.48,
+   "text": "Ritorno",
+   "hort": "1/1"
+  },
+  {
+   "t": 115.52,
+   "e": 118.4,
+   "text": "Con qualcosa in più, qualcosa in meno",
+   "hort": "7/7"
+  },
+  {
+   "t": 118.4,
+   "e": 120.6,
+   "text": "Non sappiamo ancora cosa",
+   "hort": "4/4"
+  },
+  {
+   "t": 120.72,
+   "e": 122.86,
+   "text": "Non sappiamo ancora chi siamo adesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 125.24,
+   "e": 126.08,
+   "text": "Ritorno",
+   "hort": "1/1"
+  },
+  {
+   "t": 126.08,
+   "e": 128.64,
+   "text": "E la macchina va",
+   "hort": "4/4"
+  },
+  {
+   "t": 132.92,
+   "e": 135.52,
+   "text": "Il mare è calmo oggi",
+   "hort": "5/5"
+  },
+  {
+   "t": 135.52,
+   "e": 138.3,
+   "text": "Più calmo di tutto il viaggio",
+   "hort": "6/6"
+  },
+  {
+   "t": 138.3,
+   "e": 141.32,
+   "text": "Guardo l'acqua e penso",
+   "hort": "4/4"
+  },
+  {
+   "t": 141.32,
+   "e": 144.42,
+   "text": "Che non ho una parola per questo",
+   "hort": "7/7"
+  },
+  {
+   "t": 144.42,
+   "e": 150.16,
+   "text": "Non è felicità, non è tristezza",
+   "hort": "6/6"
+  },
+  {
+   "t": 150.16,
+   "e": 153.1,
+   "text": "È quella cosa in mezzo",
+   "hort": "4/5"
+  },
+  {
+   "t": 153.14,
+   "e": 155.68,
+   "text": "Quando finisce qualcosa",
+   "hort": "3/3"
+  },
+  {
+   "t": 155.68,
+   "e": 158.46,
+   "text": "Che non tornerà uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 160.3,
+   "e": 163.12,
+   "text": "Ci fermiamo a comprare qualcosa",
+   "hort": "5/5"
+  },
+  {
+   "t": 163.9,
+   "e": 166.4,
+   "text": "Un autogrill come tutti gli altri",
+   "hort": "6/6"
+  },
+  {
+   "t": 166.4,
+   "e": 169.66,
+   "text": "Ma stavolta scendiamo tutti insieme",
+   "hort": "5/5"
+  },
+  {
+   "t": 169.74,
+   "e": 172.54,
+   "text": "Senza che nessuno lo proponga",
+   "hort": "5/5"
+  },
+  {
+   "t": 172.54,
+   "e": 175.58,
+   "text": "Stiamo in piedi fuori cinque minuti",
+   "hort": "6/6"
+  },
+  {
+   "t": 175.66,
+   "e": 178.68,
+   "text": "Il sole è basso, fa meno caldo",
+   "hort": "7/7"
+  },
+  {
+   "t": 179.42,
+   "e": 181.88,
+   "text": "Nessuno dice che è stato bello",
+   "hort": "6/6"
+  },
+  {
+   "t": 181.92,
+   "e": 183.98,
+   "text": "Lo sappiamo già",
+   "hort": "3/3"
+  }
+ ]
+}

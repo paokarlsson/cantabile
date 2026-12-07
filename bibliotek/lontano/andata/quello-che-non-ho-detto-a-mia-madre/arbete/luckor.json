@@ -1,0 +1,293 @@
+{
+ "titel": "Quello che non ho detto a mia madre",
+ "id": "quello-che-non-ho-detto-a-mia-madre",
+ "langd": 191.84,
+ "ljud": "drive/Lontano - Andata/Quello che non ho detto a mia madre.wav",
+ "text": "bibliotek/lontano/andata/quello-che-non-ho-detto-a-mia-madre/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 7.76,
+   "e": 11.74,
+   "text": "Ho detto a mia madre che andavo da un amico",
+   "hort": "10/10"
+  },
+  {
+   "t": 11.74,
+   "e": 14.74,
+   "text": "Ho detto che tornavo domenica sera",
+   "hort": "6/6"
+  },
+  {
+   "t": 14.74,
+   "e": 18.58,
+   "text": "Lei ha detto \"okay\" e non ha chiesto altro",
+   "hort": "9/9"
+  },
+  {
+   "t": 18.58,
+   "e": 23.24,
+   "text": "Forse lo sapeva già, forse è più facile così",
+   "hort": "9/9"
+  },
+  {
+   "t": 23.24,
+   "e": 26.7,
+   "text": "Ho ventitré anni e ancora mento",
+   "hort": "6/6"
+  },
+  {
+   "t": 26.7,
+   "e": 29.96,
+   "text": "Non per paura, è più complicato",
+   "hort": "6/6"
+  },
+  {
+   "t": 29.96,
+   "e": 33.14,
+   "text": "Ho una vita che lei non conosce bene",
+   "hort": "7/8"
+  },
+  {
+   "t": 33.14,
+   "e": 36.62,
+   "text": "Non è un segreto, è solo mia",
+   "hort": "7/7"
+  },
+  {
+   "t": 38.22,
+   "e": 41.72,
+   "text": "Non è che voglio nascondere tutto",
+   "hort": "6/6"
+  },
+  {
+   "t": 41.72,
+   "e": 46.24,
+   "text": "È che alcune cose sono difficili da spiegare",
+   "hort": "8/8"
+  },
+  {
+   "t": 46.24,
+   "e": 49.48,
+   "text": "E lei mi ama troppo per capire",
+   "hort": "6/7"
+  },
+  {
+   "t": 49.48,
+   "e": 53.36,
+   "text": "O forse io ho paura di provarci",
+   "hort": "7/7"
+  },
+  {
+   "t": 53.36,
+   "e": 57.7,
+   "text": "Quello che non ho detto a mia madre",
+   "hort": "8/8"
+  },
+  {
+   "t": 57.7,
+   "e": 61.44,
+   "text": "Non è niente di grave, non è niente di strano",
+   "hort": "10/10"
+  },
+  {
+   "t": 61.44,
+   "e": 65.28,
+   "text": "È solo che sono diventato qualcuno",
+   "hort": "6/6"
+  },
+  {
+   "t": 65.28,
+   "e": 68.68,
+   "text": "Che lei non ha visto diventare",
+   "hort": "6/6"
+  },
+  {
+   "t": 68.68,
+   "e": 72.76,
+   "text": "Quello che non ho detto a mia madre",
+   "hort": "8/8"
+  },
+  {
+   "t": 72.76,
+   "e": 76.5,
+   "text": "Forse un giorno glielo dico",
+   "hort": "5/5"
+  },
+  {
+   "t": 76.5,
+   "e": 78.3,
+   "text": "Forse quando torno",
+   "hort": "3/3"
+  },
+  {
+   "t": 78.42,
+   "e": 83.9,
+   "text": "Forse quando so come iniziare",
+   "hort": "5/5"
+  },
+  {
+   "t": 86.72,
+   "e": 89.88,
+   "text": "Giulia ha detto che lavora questo weekend",
+   "hort": "7/7"
+  },
+  {
+   "t": 90.14,
+   "e": 93.5,
+   "text": "Luca non ha risposto al telefono di casa",
+   "hort": "8/8"
+  },
+  {
+   "t": 93.5,
+   "e": 97.42,
+   "text": "Sofia ha lasciato un messaggio vago",
+   "hort": "6/6"
+  },
+  {
+   "t": 97.42,
+   "e": 101.06,
+   "text": "Siamo tutti bravi a sparire un po'",
+   "hort": "7/7"
+  },
+  {
+   "t": 101.06,
+   "e": 105.2,
+   "text": "Non è che siamo cattivi figli",
+   "hort": "6/6"
+  },
+  {
+   "t": 105.26,
+   "e": 108.74,
+   "text": "È quella età strana in mezzo",
+   "hort": "6/6"
+  },
+  {
+   "t": 108.74,
+   "e": 112.46,
+   "text": "Troppo grandi per chiedere permesso",
+   "hort": "5/5"
+  },
+  {
+   "t": 112.5,
+   "e": 116.24,
+   "text": "Troppo piccoli per non sentirsi in colpa",
+   "hort": "7/7"
+  },
+  {
+   "t": 116.24,
+   "e": 119.54,
+   "text": "Non è che voglio nascondere tutto",
+   "hort": "6/6"
+  },
+  {
+   "t": 119.92,
+   "e": 124.16,
+   "text": "È che alcune cose sono difficili da spiegare",
+   "hort": "8/8"
+  },
+  {
+   "t": 124.16,
+   "e": 127.36,
+   "text": "E lei mi ama troppo per capire",
+   "hort": "6/7"
+  },
+  {
+   "t": 127.4,
+   "e": 131.28,
+   "text": "O forse io ho paura di provarci",
+   "hort": "6/7"
+  },
+  {
+   "t": 131.28,
+   "e": 135.5,
+   "text": "Quello che non ho detto a mia madre",
+   "hort": "8/8"
+  },
+  {
+   "t": 135.5,
+   "e": 139.2,
+   "text": "Non è niente di grave, non è niente di strano",
+   "hort": "10/10"
+  },
+  {
+   "t": 139.2,
+   "e": 142.96,
+   "text": "È solo che sono diventato qualcuno",
+   "hort": "6/6"
+  },
+  {
+   "t": 142.96,
+   "e": 146.34,
+   "text": "Che lei non ha visto diventare",
+   "hort": "6/6"
+  },
+  {
+   "t": 146.34,
+   "e": 150.22,
+   "text": "Quello che non ho detto a mia madre",
+   "hort": "8/8"
+  },
+  {
+   "t": 150.22,
+   "e": 153.98,
+   "text": "Forse un giorno glielo dico",
+   "hort": "5/5"
+  },
+  {
+   "t": 153.98,
+   "e": 155.92,
+   "text": "Forse quando torno",
+   "hort": "3/3"
+  },
+  {
+   "t": 155.92,
+   "e": 161.48,
+   "text": "Forse quando so come iniziare",
+   "hort": "5/5"
+  },
+  {
+   "t": 161.48,
+   "e": 164.88,
+   "text": "Il telefono suona alle nove di sera",
+   "hort": "7/7"
+  },
+  {
+   "t": 164.88,
+   "e": 168.4,
+   "text": "Vedo il suo nome e aspetto un secondo",
+   "hort": "7/8"
+  },
+  {
+   "t": 168.4,
+   "e": 172.1,
+   "text": "Poi rispondo e dico che va tutto bene",
+   "hort": "8/8"
+  },
+  {
+   "t": 172.1,
+   "e": 175.96,
+   "text": "E va tutto bene, è solo diverso",
+   "hort": "6/7"
+  },
+  {
+   "t": 177.64,
+   "e": 181.44,
+   "text": "Quello che non ho detto...",
+   "hort": "5/5"
+  },
+  {
+   "t": 181.44,
+   "e": 185.52,
+   "text": "Forse non serve dirlo...",
+   "hort": "4/4"
+  },
+  {
+   "t": 187.92,
+   "e": 190.26,
+   "text": "O forse sì...",
+   "hort": "3/3"
+  }
+ ]
+}

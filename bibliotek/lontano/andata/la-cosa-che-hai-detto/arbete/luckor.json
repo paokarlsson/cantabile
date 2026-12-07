@@ -1,0 +1,384 @@
+{
+ "titel": "La cosa che hai detto",
+ "id": "la-cosa-che-hai-detto",
+ "langd": 246.56,
+ "ljud": "drive/Lontano - Andata/La cosa che hai detto.wav",
+ "text": "bibliotek/lontano/andata/la-cosa-che-hai-detto/text.txt",
+ "luckor": [
+  {
+   "start": 221.66,
+   "slut": 227.16,
+   "tid": "03:41.66",
+   "med_ledtrad": "E' ancora qui E'",
+   "med_ledtrad_sakerhet": 0.78,
+   "utan_ledtrad": "La cosa che hai detto E' ancora qui E' ancora qui",
+   "utan_ledtrad_sakerhet": 0.85,
+   "rad_fore": "La cosa che hai detto",
+   "rad_efter": "È ancora qui...",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 245.48,
+   "slut": 246.54,
+   "tid": "04:05.48",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.79,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.81,
+   "rad_fore": "È ancora qui...",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 13.62,
+   "e": 16.6,
+   "text": "Non è il caldo, non è la stanchezza",
+   "hort": "8/8"
+  },
+  {
+   "t": 16.6,
+   "e": 20.54,
+   "text": "Non è il viaggio, non è la macchina",
+   "hort": "8/8"
+  },
+  {
+   "t": 20.54,
+   "e": 24.42,
+   "text": "È quella cosa che hai detto tre anni fa",
+   "hort": "9/9"
+  },
+  {
+   "t": 24.42,
+   "e": 28.52,
+   "text": "Che non ho mai dimenticato",
+   "hort": "5/5"
+  },
+  {
+   "t": 29.98,
+   "e": 32.26,
+   "text": "Pensavo di averla lasciata a casa",
+   "hort": "6/6"
+  },
+  {
+   "t": 32.42,
+   "e": 36.18,
+   "text": "Pensavo che non serviva portarla",
+   "hort": "5/5"
+  },
+  {
+   "t": 36.18,
+   "e": 39.84,
+   "text": "Invece era qui tutto il tempo",
+   "hort": "6/6"
+  },
+  {
+   "t": 40.14,
+   "e": 43.88,
+   "text": "Sotto i sedili, nel bagagliaio",
+   "hort": "5/5"
+  },
+  {
+   "t": 43.88,
+   "e": 46.92,
+   "text": "E adesso è uscita",
+   "hort": "4/4"
+  },
+  {
+   "t": 46.92,
+   "e": 50.24,
+   "text": "E non si rimette dentro",
+   "hort": "5/5"
+  },
+  {
+   "t": 51.58,
+   "e": 54.34,
+   "text": "E tu lo sai",
+   "hort": "4/4"
+  },
+  {
+   "t": 54.34,
+   "e": 57.56,
+   "text": "E anch'io lo so",
+   "hort": "4/4"
+  },
+  {
+   "t": 58.9,
+   "e": 61.6,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 62.66,
+   "e": 65.38,
+   "text": "Non era niente, hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 66.94,
+   "e": 69.36,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 70.58,
+   "e": 72.66,
+   "text": "La ricordo ancora",
+   "hort": "3/3"
+  },
+  {
+   "t": 74.54,
+   "e": 76.76,
+   "text": "Parola per parola",
+   "hort": "3/3"
+  },
+  {
+   "t": 78.04,
+   "e": 80.58,
+   "text": "Come se fosse ieri",
+   "hort": "4/4"
+  },
+  {
+   "t": 80.58,
+   "e": 84.56,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 84.68,
+   "e": 87.86,
+   "text": "Non si dimentica",
+   "hort": "3/3"
+  },
+  {
+   "t": 89.44,
+   "e": 92.0,
+   "text": "Non ho risposto allora",
+   "hort": "4/4"
+  },
+  {
+   "t": 92.28,
+   "e": 94.34,
+   "text": "Non sapevo come farlo",
+   "hort": "4/4"
+  },
+  {
+   "t": 94.34,
+   "e": 97.1,
+   "text": "Ho sorriso e ho cambiato argomento",
+   "hort": "6/6"
+  },
+  {
+   "t": 97.1,
+   "e": 103.64,
+   "text": "Come faccio sempre, come faccio sempre",
+   "hort": "6/6"
+  },
+  {
+   "t": 103.64,
+   "e": 107.42,
+   "text": "Ma stasera non riesco",
+   "hort": "4/4"
+  },
+  {
+   "t": 107.58,
+   "e": 111.52,
+   "text": "Stasera sono troppo stanco per fingere",
+   "hort": "6/6"
+  },
+  {
+   "t": 111.52,
+   "e": 114.9,
+   "text": "E tu sei troppo stanco anche tu",
+   "hort": "7/7"
+  },
+  {
+   "t": 114.9,
+   "e": 120.24,
+   "text": "E viene fuori tutto in una strada che non conosciamo",
+   "hort": "10/10"
+  },
+  {
+   "t": 120.86,
+   "e": 123.12,
+   "text": "E adesso è uscita",
+   "hort": "4/4"
+  },
+  {
+   "t": 123.12,
+   "e": 126.38,
+   "text": "E non si rimette dentro",
+   "hort": "5/5"
+  },
+  {
+   "t": 127.94,
+   "e": 130.42,
+   "text": "E tu lo sai",
+   "hort": "4/4"
+  },
+  {
+   "t": 132.03,
+   "e": 133.7,
+   "text": "E anch'io lo so",
+   "hort": "4/4"
+  },
+  {
+   "t": 135.52,
+   "e": 137.76,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 137.76,
+   "e": 141.58,
+   "text": "Non era niente, hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 141.58,
+   "e": 145.42,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 145.42,
+   "e": 148.84,
+   "text": "La ricordo ancora",
+   "hort": "3/3"
+  },
+  {
+   "t": 148.84,
+   "e": 152.88,
+   "text": "Parola per parola",
+   "hort": "3/3"
+  },
+  {
+   "t": 154.14,
+   "e": 156.68,
+   "text": "Come se fosse ieri",
+   "hort": "4/4"
+  },
+  {
+   "t": 156.68,
+   "e": 160.64,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 160.64,
+   "e": 164.04,
+   "text": "Non si dimentica",
+   "hort": "3/3"
+  },
+  {
+   "t": 164.04,
+   "e": 170.54,
+   "text": "Gli altri sono usciti a prendere aria",
+   "hort": "7/7"
+  },
+  {
+   "t": 170.54,
+   "e": 173.54,
+   "text": "Noi siamo rimasti in macchina",
+   "hort": "5/5"
+  },
+  {
+   "t": 173.54,
+   "e": 176.08,
+   "text": "Non urliamo, è peggio",
+   "hort": "4/4"
+  },
+  {
+   "t": 176.08,
+   "e": 181.58,
+   "text": "Parliamo piano e fa più male",
+   "hort": "6/6"
+  },
+  {
+   "t": 181.58,
+   "e": 185.48,
+   "text": "Tu dici che non volevi",
+   "hort": "5/5"
+  },
+  {
+   "t": 185.48,
+   "e": 188.76,
+   "text": "Io dico che non importa",
+   "hort": "5/5"
+  },
+  {
+   "t": 189.42,
+   "e": 192.64,
+   "text": "Ma importa, importa",
+   "hort": "3/3"
+  },
+  {
+   "t": 193.28,
+   "e": 196.86,
+   "text": "E tutti e due lo sappiamo",
+   "hort": "6/6"
+  },
+  {
+   "t": 196.86,
+   "e": 198.76,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 198.76,
+   "e": 202.3,
+   "text": "È ancora qui tra noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 203.94,
+   "e": 206.42,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 206.42,
+   "e": 210.88,
+   "text": "Non so cosa fare adesso",
+   "hort": "5/5"
+  },
+  {
+   "t": 211.38,
+   "e": 214.14,
+   "text": "Non so se si ripara",
+   "hort": "5/5"
+  },
+  {
+   "t": 215.48,
+   "e": 217.98,
+   "text": "Non so se voglio provarci",
+   "hort": "5/5"
+  },
+  {
+   "t": 217.98,
+   "e": 221.66,
+   "text": "La cosa che hai detto",
+   "hort": "5/5"
+  },
+  {
+   "t": 221.66,
+   "e": 228.98,
+   "text": "È ancora qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 228.98,
+   "e": 232.9,
+   "text": "È ancora qui...",
+   "hort": "2/3"
+  },
+  {
+   "t": 232.9,
+   "e": 236.52,
+   "text": "È ancora qui...",
+   "hort": "2/3"
+  }
+ ]
+}

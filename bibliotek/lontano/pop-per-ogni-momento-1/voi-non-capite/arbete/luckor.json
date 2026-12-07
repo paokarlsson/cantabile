@@ -1,0 +1,222 @@
+{
+ "titel": "Voi non capite",
+ "id": "voi-non-capite",
+ "langd": 186.72,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Voi non capite.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/voi-non-capite/text.txt",
+ "luckor": [
+  {
+   "start": 108.16,
+   "slut": 122.2,
+   "tid": "01:48.16",
+   "med_ledtrad": "Oh, oh, oh, oh, oh",
+   "med_ledtrad_sakerhet": 0.89,
+   "utan_ledtrad": "Oh, oh, oh, oh",
+   "utan_ledtrad_sakerhet": 0.84,
+   "rad_fore": "Ma io capisco. Io capisco",
+   "rad_efter": "Scusa. Mi dispiace",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 140.0,
+   "slut": 142.56,
+   "tid": "02:20.00",
+   "med_ledtrad": "Voi siete lì,",
+   "med_ledtrad_sakerhet": 0.95,
+   "utan_ledtrad": "Io sono qui Voi siete lì Voi siete lì",
+   "utan_ledtrad_sakerhet": 0.9,
+   "rad_fore": "Scusa. Mi dispiace",
+   "rad_efter": "Non è bello. Non è brutto",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 180.32,
+   "slut": 185.94,
+   "tid": "03:00.32",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.84,
+   "utan_ledtrad": "Autore dei sottotitoli e revisione a cura di QTSS",
+   "utan_ledtrad_sakerhet": 0.9,
+   "rad_fore": "Io capisco",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 1.66,
+   "e": 3.58,
+   "text": "Voi non capite",
+   "hort": "3/3"
+  },
+  {
+   "t": 3.58,
+   "e": 8.12,
+   "text": "Io parlo, ma voi non capite",
+   "hort": "6/6"
+  },
+  {
+   "t": 8.12,
+   "e": 12.74,
+   "text": "Sono cattivo? No. Sono solo",
+   "hort": "5/5"
+  },
+  {
+   "t": 12.74,
+   "e": 18.0,
+   "text": "Sono cattivo? No. Sono stanco",
+   "hort": "5/5"
+  },
+  {
+   "t": 18.0,
+   "e": 23.76,
+   "text": "Voi siete grandi. Io sono piccolo",
+   "hort": "6/6"
+  },
+  {
+   "t": 23.76,
+   "e": 28.08,
+   "text": "Voi parlate molto. Io parlo poco",
+   "hort": "6/6"
+  },
+  {
+   "t": 28.08,
+   "e": 32.78,
+   "text": "È cattivo? No. È difficile",
+   "hort": "3/5"
+  },
+  {
+   "t": 33.06,
+   "e": 35.04,
+   "text": "Molto difficile",
+   "hort": "2/2"
+  },
+  {
+   "t": 38.68,
+   "e": 43.02,
+   "text": "Voi dove siete? Voi chi siete?",
+   "hort": "6/6"
+  },
+  {
+   "t": 43.6,
+   "e": 48.94,
+   "text": "Io sono qui, e voi?",
+   "hort": "5/5"
+  },
+  {
+   "t": 50.16,
+   "e": 52.46,
+   "text": "Voi non capite, voi non capite",
+   "hort": "6/6"
+  },
+  {
+   "t": 52.46,
+   "e": 56.9,
+   "text": "Io non sono cattivo, solo stanco",
+   "hort": "6/6"
+  },
+  {
+   "t": 56.9,
+   "e": 61.52,
+   "text": "Voi non capite, voi non capite",
+   "hort": "6/6"
+  },
+  {
+   "t": 61.52,
+   "e": 67.06,
+   "text": "Ma io capisco. Io capisco",
+   "hort": "5/5"
+  },
+  {
+   "t": 67.06,
+   "e": 69.54,
+   "text": "Il padre non capisce",
+   "hort": "4/4"
+  },
+  {
+   "t": 69.54,
+   "e": 71.72,
+   "text": "La madre non capisce",
+   "hort": "4/4"
+  },
+  {
+   "t": 72.2,
+   "e": 74.16,
+   "text": "L'amico non capisce",
+   "hort": "3/3"
+  },
+  {
+   "t": 74.16,
+   "e": 77.3,
+   "text": "Ma io non sono cattivo",
+   "hort": "5/5"
+  },
+  {
+   "t": 79.44,
+   "e": 84.22,
+   "text": "Voi non capite, voi non capite",
+   "hort": "6/6"
+  },
+  {
+   "t": 84.22,
+   "e": 88.8,
+   "text": "Io non sono cattivo, solo stanco",
+   "hort": "6/6"
+  },
+  {
+   "t": 88.8,
+   "e": 93.44,
+   "text": "Voi non capite, voi non capite",
+   "hort": "6/6"
+  },
+  {
+   "t": 93.44,
+   "e": 99.06,
+   "text": "Ma io capisco. Io capisco",
+   "hort": "5/5"
+  },
+  {
+   "t": 135.9,
+   "e": 138.14,
+   "text": "Scusa. Mi dispiace",
+   "hort": "2/3"
+  },
+  {
+   "t": 138.32,
+   "e": 144.6,
+   "text": "Io sono qui. Voi siete lì",
+   "hort": "6/6"
+  },
+  {
+   "t": 144.6,
+   "e": 148.34,
+   "text": "Non è bello. Non è brutto",
+   "hort": "6/6"
+  },
+  {
+   "t": 148.34,
+   "e": 152.22,
+   "text": "È solo così",
+   "hort": "3/3"
+  },
+  {
+   "t": 161.84,
+   "e": 164.3,
+   "text": "Voi non capite",
+   "hort": "3/3"
+  },
+  {
+   "t": 166.18,
+   "e": 169.02,
+   "text": "Ma io capisco",
+   "hort": "3/3"
+  },
+  {
+   "t": 169.02,
+   "e": 172.18,
+   "text": "Io capisco",
+   "hort": "2/2"
+  }
+ ]
+}

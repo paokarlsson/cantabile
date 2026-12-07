@@ -1,0 +1,407 @@
+{
+ "titel": "Quanto manca",
+ "id": "quanto-manca",
+ "langd": 262.48,
+ "ljud": "drive/Lontano - Andata/Quanto manca.wav",
+ "text": "bibliotek/lontano/andata/quanto-manca/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 6.52,
+   "e": 10.0,
+   "text": "Sofia lo dice prima di tutti",
+   "hort": "6/6"
+  },
+  {
+   "t": 10.0,
+   "e": 13.4,
+   "text": "Lo dice mentre mangiamo qualcosa",
+   "hort": "5/5"
+  },
+  {
+   "t": 13.4,
+   "e": 17.0,
+   "text": "Dice \"mi manca casa mia\"",
+   "hort": "5/5"
+  },
+  {
+   "t": 17.0,
+   "e": 20.64,
+   "text": "E nessuno ride",
+   "hort": "3/3"
+  },
+  {
+   "t": 20.64,
+   "e": 24.18,
+   "text": "Nessuno dice \"ma siamo in Italia\"",
+   "hort": "6/6"
+  },
+  {
+   "t": 24.18,
+   "e": 28.28,
+   "text": "Nessuno dice \"goditi il viaggio\"",
+   "hort": "5/5"
+  },
+  {
+   "t": 28.28,
+   "e": 31.7,
+   "text": "Marco annuisce, Giulia annuisce",
+   "hort": "4/4"
+  },
+  {
+   "t": 31.7,
+   "e": 35.22,
+   "text": "Luca guarda il tavolo e annuisce",
+   "hort": "6/6"
+  },
+  {
+   "t": 35.22,
+   "e": 37.34,
+   "text": "Ci vuole coraggio",
+   "hort": "3/3"
+  },
+  {
+   "t": 37.34,
+   "e": 41.02,
+   "text": "A dire una cosa così semplice",
+   "hort": "6/6"
+  },
+  {
+   "t": 41.02,
+   "e": 44.42,
+   "text": "Ci vuole più coraggio",
+   "hort": "4/4"
+  },
+  {
+   "t": 44.42,
+   "e": 47.26,
+   "text": "Che per partire",
+   "hort": "3/3"
+  },
+  {
+   "t": 48.62,
+   "e": 50.74,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 50.74,
+   "e": 53.9,
+   "text": "Non alla Sicilia che non vedremo",
+   "hort": "6/6"
+  },
+  {
+   "t": 55.56,
+   "e": 57.88,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 57.88,
+   "e": 61.18,
+   "text": "A qualcosa che già conosciamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 61.18,
+   "e": 64.78,
+   "text": "Il proprio letto",
+   "hort": "3/3"
+  },
+  {
+   "t": 64.78,
+   "e": 68.16,
+   "text": "La propria cucina",
+   "hort": "3/3"
+  },
+  {
+   "t": 69.8,
+   "e": 72.26,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 72.26,
+   "e": 76.88,
+   "text": "E non ci vergogniamo più",
+   "hort": "5/5"
+  },
+  {
+   "t": 77.92,
+   "e": 81.0,
+   "text": "Dario dice \"anch'io, onestamente\"",
+   "hort": "4/4"
+  },
+  {
+   "t": 81.0,
+   "e": 83.76,
+   "text": "E sembra più leggero dopo",
+   "hort": "4/5"
+  },
+  {
+   "t": 83.76,
+   "e": 86.54,
+   "text": "Come quando metti giù qualcosa",
+   "hort": "5/5"
+  },
+  {
+   "t": 86.54,
+   "e": 90.88,
+   "text": "Che portavi da troppo tempo",
+   "hort": "5/5"
+  },
+  {
+   "t": 90.88,
+   "e": 93.1,
+   "text": "Io penso alla mia stanza",
+   "hort": "5/5"
+  },
+  {
+   "t": 93.38,
+   "e": 95.94,
+   "text": "All'odore specifico di casa mia",
+   "hort": "5/5"
+  },
+  {
+   "t": 95.94,
+   "e": 100.06,
+   "text": "Non è nostalgia di qualcosa di bello",
+   "hort": "7/7"
+  },
+  {
+   "t": 100.14,
+   "e": 104.82,
+   "text": "È nostalgia di qualcosa di normale",
+   "hort": "6/6"
+  },
+  {
+   "t": 105.56,
+   "e": 108.32,
+   "text": "Ci vuole coraggio",
+   "hort": "3/3"
+  },
+  {
+   "t": 108.32,
+   "e": 112.1,
+   "text": "A dire una cosa così semplice",
+   "hort": "6/6"
+  },
+  {
+   "t": 112.1,
+   "e": 115.42,
+   "text": "Ci vuole più coraggio",
+   "hort": "4/4"
+  },
+  {
+   "t": 115.42,
+   "e": 118.1,
+   "text": "Che per partire",
+   "hort": "3/3"
+  },
+  {
+   "t": 120.15,
+   "e": 121.64,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 121.64,
+   "e": 124.82,
+   "text": "Non alla Sicilia che non vedremo",
+   "hort": "6/6"
+  },
+  {
+   "t": 125.04,
+   "e": 128.72,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 128.72,
+   "e": 132.18,
+   "text": "A qualcosa che già conosciamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 132.18,
+   "e": 135.56,
+   "text": "Il proprio letto",
+   "hort": "3/3"
+  },
+  {
+   "t": 135.56,
+   "e": 138.98,
+   "text": "La propria cucina",
+   "hort": "3/3"
+  },
+  {
+   "t": 138.98,
+   "e": 143.04,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 143.04,
+   "e": 147.62,
+   "text": "E non ci vergogniamo più",
+   "hort": "5/5"
+  },
+  {
+   "t": 147.62,
+   "e": 150.24,
+   "text": "Non è che il viaggio è finito",
+   "hort": "7/7"
+  },
+  {
+   "t": 150.24,
+   "e": 153.88,
+   "text": "È che siamo pronti che finisca",
+   "hort": "6/6"
+  },
+  {
+   "t": 153.88,
+   "e": 156.5,
+   "text": "Non è la stessa cosa",
+   "hort": "5/5"
+  },
+  {
+   "t": 156.5,
+   "e": 160.16,
+   "text": "Ma è importante saperlo",
+   "hort": "4/4"
+  },
+  {
+   "t": 160.16,
+   "e": 164.66,
+   "text": "Siamo partiti per non pensare",
+   "hort": "5/5"
+  },
+  {
+   "t": 164.66,
+   "e": 167.7,
+   "text": "O forse per pensare meglio",
+   "hort": "5/5"
+  },
+  {
+   "t": 167.7,
+   "e": 171.96,
+   "text": "Adesso abbiamo pensato abbastanza",
+   "hort": "4/4"
+  },
+  {
+   "t": 171.96,
+   "e": 175.42,
+   "text": "E vogliamo tornare a casa",
+   "hort": "5/5"
+  },
+  {
+   "t": 175.42,
+   "e": 178.02,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 178.02,
+   "e": 181.22,
+   "text": "Non alla Sicilia che non vedremo",
+   "hort": "6/6"
+  },
+  {
+   "t": 182.82,
+   "e": 185.06,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 185.06,
+   "e": 188.12,
+   "text": "A qualcosa che già conosciamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 188.12,
+   "e": 191.88,
+   "text": "Il proprio letto",
+   "hort": "3/3"
+  },
+  {
+   "t": 191.88,
+   "e": 195.28,
+   "text": "La propria cucina",
+   "hort": "3/3"
+  },
+  {
+   "t": 195.28,
+   "e": 199.4,
+   "text": "Quanto manca",
+   "hort": "2/2"
+  },
+  {
+   "t": 199.4,
+   "e": 203.86,
+   "text": "E non ci vergogniamo più",
+   "hort": "5/5"
+  },
+  {
+   "t": 203.86,
+   "e": 207.98,
+   "text": "Marco non dice niente ancora",
+   "hort": "5/5"
+  },
+  {
+   "t": 207.98,
+   "e": 212.04,
+   "text": "Ma lo vedo che è d'accordo",
+   "hort": "6/6"
+  },
+  {
+   "t": 212.04,
+   "e": 215.42,
+   "text": "Forse per lui è più difficile",
+   "hort": "6/6"
+  },
+  {
+   "t": 215.42,
+   "e": 218.56,
+   "text": "È stato lui a portarci qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 218.56,
+   "e": 221.16,
+   "text": "Domani decidiamo",
+   "hort": "2/2"
+  },
+  {
+   "t": 221.68,
+   "e": 224.92,
+   "text": "Domani si parla della strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 224.92,
+   "e": 227.66,
+   "text": "Ma stasera basta sapere",
+   "hort": "4/4"
+  },
+  {
+   "t": 227.66,
+   "e": 231.82,
+   "text": "Che vogliamo tutti la stessa cosa",
+   "hort": "6/6"
+  },
+  {
+   "t": 231.82,
+   "e": 234.14,
+   "text": "Quanto manca...",
+   "hort": "2/2"
+  },
+  {
+   "t": 239.0,
+   "e": 241.3,
+   "text": "Quanto manca...",
+   "hort": "2/2"
+  }
+ ]
+}

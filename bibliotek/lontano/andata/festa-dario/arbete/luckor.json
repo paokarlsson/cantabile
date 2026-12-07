@@ -1,0 +1,366 @@
+{
+ "titel": "Festa Dario",
+ "id": "festa-dario",
+ "langd": 231.96,
+ "ljud": "drive/Lontano - Andata/Festa Dario.wav",
+ "text": "bibliotek/lontano/andata/festa-dario/text.txt",
+ "luckor": [],
+ "svaga_rader": [
+  {
+   "t": 83.52,
+   "e": 87.22,
+   "text": "Di chi è questa festa",
+   "hort": "0/5"
+  }
+ ],
+ "rader": [
+  {
+   "t": 15.1,
+   "e": 18.46,
+   "text": "Qualcuno conosce qualcuno che abita qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 18.46,
+   "e": 22.12,
+   "text": "Non è chiaro chi ha invitato chi",
+   "hort": "7/7"
+  },
+  {
+   "t": 22.12,
+   "e": 26.14,
+   "text": "Saliamo le scale con una bottiglia",
+   "hort": "6/6"
+  },
+  {
+   "t": 26.14,
+   "e": 29.84,
+   "text": "E facciamo finta di essere a posto",
+   "hort": "7/7"
+  },
+  {
+   "t": 29.84,
+   "e": 32.84,
+   "text": "La musica si sente già dal terzo piano",
+   "hort": "8/8"
+  },
+  {
+   "t": 32.84,
+   "e": 36.46,
+   "text": "La porta è aperta, entriamo dentro",
+   "hort": "5/6"
+  },
+  {
+   "t": 36.46,
+   "e": 40.24,
+   "text": "Gente che non conosciamo ci guarda un secondo",
+   "hort": "8/8"
+  },
+  {
+   "t": 40.24,
+   "e": 44.0,
+   "text": "Poi torna a parlare con i suoi amici",
+   "hort": "8/8"
+  },
+  {
+   "t": 44.0,
+   "e": 47.72,
+   "text": "Per un momento sembra tutto facile",
+   "hort": "6/6"
+  },
+  {
+   "t": 48.34,
+   "e": 51.16,
+   "text": "Per un momento siamo anche noi qui",
+   "hort": "7/7"
+  },
+  {
+   "t": 51.16,
+   "e": 55.1,
+   "text": "Dario balla già con qualcuno",
+   "hort": "5/5"
+  },
+  {
+   "t": 55.1,
+   "e": 58.28,
+   "text": "E io mi chiedo come fa",
+   "hort": "6/6"
+  },
+  {
+   "t": 58.28,
+   "e": 62.08,
+   "text": "È la festa di qualcun altro",
+   "hort": "5/6"
+  },
+  {
+   "t": 62.08,
+   "e": 65.78,
+   "text": "Ma balliamo lo stesso, balliamo lo stesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 65.78,
+   "e": 69.16,
+   "text": "È la festa di qualcun altro",
+   "hort": "5/6"
+  },
+  {
+   "t": 69.16,
+   "e": 72.98,
+   "text": "Ma ridiamo lo stesso, ridiamo lo stesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 72.98,
+   "e": 76.2,
+   "text": "Per stanotte siamo anche noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 76.5,
+   "e": 79.56,
+   "text": "Per stanotte va bene così",
+   "hort": "5/5"
+  },
+  {
+   "t": 79.56,
+   "e": 83.52,
+   "text": "Per stanotte non importa",
+   "hort": "4/4"
+  },
+  {
+   "t": 83.52,
+   "e": 87.22,
+   "text": "Di chi è questa festa",
+   "hort": "0/5"
+  },
+  {
+   "t": 87.22,
+   "e": 90.9,
+   "text": "Giulia parla con una ragazza del posto",
+   "hort": "7/7"
+  },
+  {
+   "t": 90.9,
+   "e": 94.28,
+   "text": "Sembrano amiche da sempre, non lo sono",
+   "hort": "7/7"
+  },
+  {
+   "t": 94.28,
+   "e": 98.84,
+   "text": "Marco beve qualcosa che non conosce",
+   "hort": "6/6"
+  },
+  {
+   "t": 98.84,
+   "e": 101.3,
+   "text": "Sorride ma guarda la porta",
+   "hort": "5/5"
+  },
+  {
+   "t": 101.3,
+   "e": 104.3,
+   "text": "Io sono in un angolo con Sofia",
+   "hort": "7/7"
+  },
+  {
+   "t": 104.66,
+   "e": 107.92,
+   "text": "Lei dice \"non conosco nessuno qui\"",
+   "hort": "6/6"
+  },
+  {
+   "t": 107.92,
+   "e": 111.84,
+   "text": "Io dico \"neanch'io\" e lei ride",
+   "hort": "6/6"
+  },
+  {
+   "t": 111.84,
+   "e": 115.58,
+   "text": "E per un momento è abbastanza",
+   "hort": "5/6"
+  },
+  {
+   "t": 115.58,
+   "e": 119.1,
+   "text": "Per un momento sembra tutto facile",
+   "hort": "6/6"
+  },
+  {
+   "t": 119.3,
+   "e": 122.34,
+   "text": "Per un momento siamo anche noi qui",
+   "hort": "7/7"
+  },
+  {
+   "t": 122.34,
+   "e": 126.22,
+   "text": "Dario balla già con qualcuno",
+   "hort": "5/5"
+  },
+  {
+   "t": 126.22,
+   "e": 129.36,
+   "text": "E io mi chiedo come fa",
+   "hort": "6/6"
+  },
+  {
+   "t": 130.28,
+   "e": 133.06,
+   "text": "È la festa di qualcun altro",
+   "hort": "5/6"
+  },
+  {
+   "t": 133.06,
+   "e": 136.72,
+   "text": "Ma balliamo lo stesso, balliamo lo stesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 136.72,
+   "e": 140.08,
+   "text": "È la festa di qualcun altro",
+   "hort": "5/6"
+  },
+  {
+   "t": 140.08,
+   "e": 143.74,
+   "text": "Ma ridiamo lo stesso, ridiamo lo stesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 143.74,
+   "e": 147.0,
+   "text": "Per stanotte siamo anche noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 147.24,
+   "e": 150.24,
+   "text": "Per stanotte va bene così",
+   "hort": "5/5"
+  },
+  {
+   "t": 150.24,
+   "e": 154.04,
+   "text": "Per stanotte non importa",
+   "hort": "4/4"
+  },
+  {
+   "t": 155.24,
+   "e": 157.74,
+   "text": "Di chi è questa festa",
+   "hort": "5/5"
+  },
+  {
+   "t": 158.32,
+   "e": 161.46,
+   "text": "A mezzanotte la musica cambia",
+   "hort": "5/5"
+  },
+  {
+   "t": 161.46,
+   "e": 164.78,
+   "text": "E io non conosco questa canzone",
+   "hort": "6/6"
+  },
+  {
+   "t": 164.78,
+   "e": 168.46,
+   "text": "Guardo gli altri che cantano insieme",
+   "hort": "6/6"
+  },
+  {
+   "t": 168.46,
+   "e": 171.56,
+   "text": "E capisco che non sono loro",
+   "hort": "6/6"
+  },
+  {
+   "t": 171.56,
+   "e": 176.24,
+   "text": "Siamo ospiti in una vita diversa",
+   "hort": "6/6"
+  },
+  {
+   "t": 176.24,
+   "e": 179.58,
+   "text": "Siamo cinque ragazzi di passaggio",
+   "hort": "5/5"
+  },
+  {
+   "t": 179.58,
+   "e": 182.66,
+   "text": "Domani loro si svegliano qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 182.66,
+   "e": 185.1,
+   "text": "E noi siamo già in macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 185.1,
+   "e": 189.06,
+   "text": "È la festa di qualcun altro",
+   "hort": "5/6"
+  },
+  {
+   "t": 189.06,
+   "e": 192.74,
+   "text": "E lo sapevamo, lo sapevamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 192.74,
+   "e": 195.98,
+   "text": "È la festa di qualcun altro",
+   "hort": "5/6"
+  },
+  {
+   "t": 195.98,
+   "e": 199.18,
+   "text": "E va bene così, va bene così",
+   "hort": "7/7"
+  },
+  {
+   "t": 199.18,
+   "e": 202.82,
+   "text": "Per stanotte eravamo anche noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 203.0,
+   "e": 206.0,
+   "text": "Per stanotte bastava così",
+   "hort": "4/4"
+  },
+  {
+   "t": 206.0,
+   "e": 209.96,
+   "text": "Per stanotte non importava",
+   "hort": "4/4"
+  },
+  {
+   "t": 210.22,
+   "e": 213.38,
+   "text": "Di chi era questa festa",
+   "hort": "5/5"
+  },
+  {
+   "t": 215.98,
+   "e": 218.32,
+   "text": "Di chi era questa festa...",
+   "hort": "3/5"
+  },
+  {
+   "t": 218.8,
+   "e": 221.72,
+   "text": "Non importa...",
+   "hort": "2/2"
+  }
+ ]
+}

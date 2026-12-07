@@ -1,0 +1,343 @@
+{
+ "titel": "Noi",
+ "id": "noi",
+ "langd": 209.88,
+ "ljud": "drive/Lontano - Alba & Luca/Noi.wav",
+ "text": "bibliotek/lontano/alba-e-luca/noi/text.txt",
+ "luckor": [
+  {
+   "start": 183.12,
+   "slut": 189.7,
+   "tid": "03:03.12",
+   "med_ledtrad": "noi, noi, noi",
+   "med_ledtrad_sakerhet": 0.99,
+   "utan_ledtrad": "Da dire Noi Noi Noi",
+   "utan_ledtrad_sakerhet": 0.73,
+   "rad_fore": "E nient'altro da dire",
+   "rad_efter": "Noi",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 207.86,
+   "slut": 209.86,
+   "tid": "03:27.86",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.8,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.82,
+   "rad_fore": "Noi",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 47.06,
+   "e": 57.12,
+   "text": "Per arrivare qui, dove tutto è fermo",
+   "hort": "3/7"
+  },
+  {
+   "t": 162.14,
+   "e": 165.66,
+   "text": "(Together) ...",
+   "hort": "0/1"
+  },
+  {
+   "t": 169.44,
+   "e": 169.68,
+   "text": "Noi",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 13.0,
+   "e": 16.74,
+   "text": "Marzo, e il mondo fuori cambia piano",
+   "hort": "7/7"
+  },
+  {
+   "t": 16.74,
+   "e": 20.2,
+   "text": "Le sere sono più lunghe adesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 20.2,
+   "e": 23.54,
+   "text": "Lui è in cucina, sento i piatti",
+   "hort": "7/7"
+  },
+  {
+   "t": 23.54,
+   "e": 27.6,
+   "text": "Il rumore più bello che conosco",
+   "hort": "6/6"
+  },
+  {
+   "t": 29.74,
+   "e": 33.82,
+   "text": "Lei è sul divano con il suo libro",
+   "hort": "8/8"
+  },
+  {
+   "t": 33.82,
+   "e": 37.78,
+   "text": "Ogni tanto alza gli occhi e mi guarda",
+   "hort": "8/8"
+  },
+  {
+   "t": 37.78,
+   "e": 41.12,
+   "text": "Non dice niente, torna a leggere",
+   "hort": "6/6"
+  },
+  {
+   "t": 41.12,
+   "e": 43.7,
+   "text": "E io non ho bisogno di più",
+   "hort": "7/7"
+  },
+  {
+   "t": 43.7,
+   "e": 47.06,
+   "text": "Abbiamo corso tanto",
+   "hort": "3/3"
+  },
+  {
+   "t": 47.06,
+   "e": 57.12,
+   "text": "Per arrivare qui, dove tutto è fermo",
+   "hort": "3/7"
+  },
+  {
+   "t": 57.12,
+   "e": 58.0,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 58.0,
+   "e": 60.64,
+   "text": "Come una porta che si chiude piano",
+   "hort": "7/7"
+  },
+  {
+   "t": 60.64,
+   "e": 64.82,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 64.82,
+   "e": 69.52,
+   "text": "Come il respiro quando smetti di pensare",
+   "hort": "7/7"
+  },
+  {
+   "t": 69.52,
+   "e": 72.42,
+   "text": "Non la fine e non l'inizio",
+   "hort": "5/6"
+  },
+  {
+   "t": 72.42,
+   "e": 76.08,
+   "text": "Solo il mezzo, solo adesso",
+   "hort": "5/5"
+  },
+  {
+   "t": 76.1,
+   "e": 77.96,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 78.26,
+   "e": 84.26,
+   "text": "La parola più semplice che so",
+   "hort": "6/6"
+  },
+  {
+   "t": 86.98,
+   "e": 91.1,
+   "text": "Potrei raccontare tutta la storia",
+   "hort": "5/5"
+  },
+  {
+   "t": 91.1,
+   "e": 93.82,
+   "text": "Settembre, il mercato, le prime parole",
+   "hort": "5/6"
+  },
+  {
+   "t": 93.82,
+   "e": 96.48,
+   "text": "La panchina, il silenzio, il treno",
+   "hort": "6/6"
+  },
+  {
+   "t": 96.48,
+   "e": 101.2,
+   "text": "Ma a cosa serve, siamo già qui",
+   "hort": "6/7"
+  },
+  {
+   "t": 101.2,
+   "e": 103.58,
+   "text": "Potrei dire che ti amo",
+   "hort": "5/5"
+  },
+  {
+   "t": 103.58,
+   "e": 107.26,
+   "text": "Ma stasera è meglio così",
+   "hort": "5/5"
+  },
+  {
+   "t": 107.26,
+   "e": 111.18,
+   "text": "Il vino nel bicchiere, il mare lontano",
+   "hort": "7/7"
+  },
+  {
+   "t": 111.18,
+   "e": 114.52,
+   "text": "E nessuna fretta di dire niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 114.52,
+   "e": 117.52,
+   "text": "Non stiamo andando da nessuna parte",
+   "hort": "6/6"
+  },
+  {
+   "t": 117.52,
+   "e": 123.12,
+   "text": "Siamo già dove volevamo essere",
+   "hort": "5/5"
+  },
+  {
+   "t": 124.54,
+   "e": 125.58,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 125.58,
+   "e": 128.24,
+   "text": "Come una porta che si chiude piano",
+   "hort": "7/7"
+  },
+  {
+   "t": 131.42,
+   "e": 132.58,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 132.58,
+   "e": 137.22,
+   "text": "Come il respiro quando smetti di pensare",
+   "hort": "7/7"
+  },
+  {
+   "t": 137.22,
+   "e": 140.16,
+   "text": "Non la fine e non l'inizio",
+   "hort": "5/6"
+  },
+  {
+   "t": 140.16,
+   "e": 143.26,
+   "text": "Solo il mezzo, solo adesso",
+   "hort": "5/5"
+  },
+  {
+   "t": 143.26,
+   "e": 146.04,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 146.04,
+   "e": 151.94,
+   "text": "La parola più semplice che so",
+   "hort": "6/6"
+  },
+  {
+   "t": 151.94,
+   "e": 159.1,
+   "text": "(Alba) Sei qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 159.1,
+   "e": 162.14,
+   "text": "(Luca) Sei qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 162.14,
+   "e": 165.66,
+   "text": "(Together) ...",
+   "hort": "0/1"
+  },
+  {
+   "t": 165.66,
+   "e": 167.06,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 167.06,
+   "e": 169.44,
+   "text": "Dopo tutto",
+   "hort": "2/2"
+  },
+  {
+   "t": 169.44,
+   "e": 169.68,
+   "text": "Noi",
+   "hort": "0/1"
+  },
+  {
+   "t": 169.68,
+   "e": 172.86,
+   "text": "Stasera",
+   "hort": "1/1"
+  },
+  {
+   "t": 172.86,
+   "e": 177.86,
+   "text": "La finestra aperta e il mare",
+   "hort": "6/6"
+  },
+  {
+   "t": 177.86,
+   "e": 182.7,
+   "text": "E nient'altro da dire",
+   "hort": "3/4"
+  },
+  {
+   "t": 193.7,
+   "e": 195.1,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 195.1,
+   "e": 196.5,
+   "text": "Noi",
+   "hort": "1/1"
+  },
+  {
+   "t": 196.8,
+   "e": 199.78,
+   "text": "Noi",
+   "hort": "1/1"
+  }
+ ]
+}

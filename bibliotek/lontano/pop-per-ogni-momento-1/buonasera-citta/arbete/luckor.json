@@ -1,0 +1,499 @@
+{
+ "titel": "Buonasera città",
+ "id": "buonasera-citta",
+ "langd": 230.84,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Buonasera città.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/buonasera-citta/text.txt",
+ "luckor": [
+  {
+   "start": 202.16,
+   "slut": 211.46,
+   "tid": "03:22.16",
+   "med_ledtrad": "Oh, oh, oh, oh, oh,",
+   "med_ledtrad_sakerhet": 0.71,
+   "utan_ledtrad": "Andiamo",
+   "utan_ledtrad_sakerhet": 0.82,
+   "rad_fore": "Oh-oh, andiamo",
+   "rad_efter": "Oh-oh, oh-oh",
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 15.42,
+   "e": 16.7,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 16.7,
+   "e": 17.98,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 48.52,
+   "e": 50.04,
+   "text": "Un anno va",
+   "hort": "1/3"
+  },
+  {
+   "t": 89.96,
+   "e": 90.3,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 216.46,
+   "e": 216.92,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  }
+ ],
+ "rader": [
+  {
+   "t": 15.42,
+   "e": 16.7,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 16.7,
+   "e": 17.98,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 17.98,
+   "e": 20.32,
+   "text": "Buonasera, città",
+   "hort": "2/2"
+  },
+  {
+   "t": 20.32,
+   "e": 23.48,
+   "text": "La strada è grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 23.48,
+   "e": 27.02,
+   "text": "Io sono qui",
+   "hort": "3/3"
+  },
+  {
+   "t": 27.02,
+   "e": 30.74,
+   "text": "Tu sei lì",
+   "hort": "3/3"
+  },
+  {
+   "t": 30.74,
+   "e": 34.74,
+   "text": "Ho un telefono",
+   "hort": "3/3"
+  },
+  {
+   "t": 34.8,
+   "e": 38.18,
+   "text": "Ma tu non parli",
+   "hort": "4/4"
+  },
+  {
+   "t": 38.2,
+   "e": 41.64,
+   "text": "Io non parlo",
+   "hort": "3/3"
+  },
+  {
+   "t": 41.76,
+   "e": 45.06,
+   "text": "Mi dispiace",
+   "hort": "2/2"
+  },
+  {
+   "t": 45.16,
+   "e": 48.32,
+   "text": "Un giorno va",
+   "hort": "3/3"
+  },
+  {
+   "t": 48.52,
+   "e": 50.04,
+   "text": "Un anno va",
+   "hort": "1/3"
+  },
+  {
+   "t": 50.26,
+   "e": 52.02,
+   "text": "Noi siamo grandi",
+   "hort": "3/3"
+  },
+  {
+   "t": 52.4,
+   "e": 53.7,
+   "text": "Sì, va bene",
+   "hort": "3/3"
+  },
+  {
+   "t": 53.78,
+   "e": 55.68,
+   "text": "Tu vai",
+   "hort": "2/2"
+  },
+  {
+   "t": 55.74,
+   "e": 56.6,
+   "text": "Io vado",
+   "hort": "2/2"
+  },
+  {
+   "t": 56.72,
+   "e": 58.32,
+   "text": "La casa è lì",
+   "hort": "4/4"
+  },
+  {
+   "t": 58.32,
+   "e": 61.14,
+   "text": "La strada è qui",
+   "hort": "2/4"
+  },
+  {
+   "t": 61.14,
+   "e": 65.28,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 65.68,
+   "e": 68.74,
+   "text": "Oh-oh, io sono qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 69.06,
+   "e": 72.4,
+   "text": "Oh-oh, tu sei lì",
+   "hort": "4/4"
+  },
+  {
+   "t": 72.58,
+   "e": 76.28,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 77.0,
+   "e": 79.4,
+   "text": "Oh-oh, un giorno va",
+   "hort": "4/4"
+  },
+  {
+   "t": 79.72,
+   "e": 82.94,
+   "text": "Oh-oh, un anno va",
+   "hort": "4/4"
+  },
+  {
+   "t": 83.22,
+   "e": 86.7,
+   "text": "Oh-oh, noi siamo grandi",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.06,
+   "e": 89.96,
+   "text": "Oh-oh, andiamo",
+   "hort": "2/2"
+  },
+  {
+   "t": 89.96,
+   "e": 90.3,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 90.3,
+   "e": 93.76,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 93.82,
+   "e": 97.08,
+   "text": "Oh-oh, oh-oh",
+   "hort": "1/2"
+  },
+  {
+   "t": 97.52,
+   "e": 100.58,
+   "text": "Oh-oh, andiamo",
+   "hort": "2/2"
+  },
+  {
+   "t": 103.52,
+   "e": 105.38,
+   "text": "Ciao, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 105.54,
+   "e": 106.3,
+   "text": "Come stai?",
+   "hort": "2/2"
+  },
+  {
+   "t": 106.52,
+   "e": 108.16,
+   "text": "Io sto bene",
+   "hort": "3/3"
+  },
+  {
+   "t": 108.2,
+   "e": 109.86,
+   "text": "E tu, come stai?",
+   "hort": "4/4"
+  },
+  {
+   "t": 110.12,
+   "e": 112.22,
+   "text": "La città è grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 112.66,
+   "e": 114.54,
+   "text": "La casa è piccola",
+   "hort": "4/4"
+  },
+  {
+   "t": 114.62,
+   "e": 115.8,
+   "text": "Tu sei lì",
+   "hort": "3/3"
+  },
+  {
+   "t": 115.9,
+   "e": 117.48,
+   "text": "Io sono qui",
+   "hort": "3/3"
+  },
+  {
+   "t": 117.48,
+   "e": 119.66,
+   "text": "Non è facile",
+   "hort": "3/3"
+  },
+  {
+   "t": 119.88,
+   "e": 121.2,
+   "text": "Non è male",
+   "hort": "3/3"
+  },
+  {
+   "t": 121.52,
+   "e": 123.3,
+   "text": "Sono stanco",
+   "hort": "2/2"
+  },
+  {
+   "t": 123.3,
+   "e": 124.44,
+   "text": "Ma sto bene",
+   "hort": "3/3"
+  },
+  {
+   "t": 124.44,
+   "e": 126.36,
+   "text": "Tu vai",
+   "hort": "2/2"
+  },
+  {
+   "t": 126.52,
+   "e": 127.42,
+   "text": "Io vado",
+   "hort": "2/2"
+  },
+  {
+   "t": 127.52,
+   "e": 129.42,
+   "text": "Non parli",
+   "hort": "2/2"
+  },
+  {
+   "t": 129.48,
+   "e": 131.18,
+   "text": "Non parlo",
+   "hort": "2/2"
+  },
+  {
+   "t": 133.14,
+   "e": 136.1,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 136.34,
+   "e": 139.46,
+   "text": "Oh-oh, io sono qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 139.46,
+   "e": 143.28,
+   "text": "Oh-oh, tu sei lì",
+   "hort": "4/4"
+  },
+  {
+   "t": 143.28,
+   "e": 146.68,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 146.68,
+   "e": 150.0,
+   "text": "Oh-oh, un giorno va",
+   "hort": "4/4"
+  },
+  {
+   "t": 150.32,
+   "e": 153.52,
+   "text": "Oh-oh, un anno va",
+   "hort": "4/4"
+  },
+  {
+   "t": 153.52,
+   "e": 157.14,
+   "text": "Oh-oh, noi siamo grandi",
+   "hort": "4/4"
+  },
+  {
+   "t": 157.14,
+   "e": 160.28,
+   "text": "Oh-oh, andiamo",
+   "hort": "2/2"
+  },
+  {
+   "t": 160.28,
+   "e": 162.54,
+   "text": "Io e tu",
+   "hort": "3/3"
+  },
+  {
+   "t": 162.54,
+   "e": 164.4,
+   "text": "Qui e lì",
+   "hort": "3/3"
+  },
+  {
+   "t": 164.4,
+   "e": 166.0,
+   "text": "Un giorno va",
+   "hort": "3/3"
+  },
+  {
+   "t": 166.18,
+   "e": 167.6,
+   "text": "Un anno va",
+   "hort": "3/3"
+  },
+  {
+   "t": 167.6,
+   "e": 169.78,
+   "text": "Mi dispiace",
+   "hort": "2/2"
+  },
+  {
+   "t": 169.78,
+   "e": 171.46,
+   "text": "Ma va bene",
+   "hort": "3/3"
+  },
+  {
+   "t": 171.46,
+   "e": 173.7,
+   "text": "Io sono qui",
+   "hort": "3/3"
+  },
+  {
+   "t": 173.84,
+   "e": 175.26,
+   "text": "Amico mio",
+   "hort": "2/2"
+  },
+  {
+   "t": 175.26,
+   "e": 178.2,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 178.2,
+   "e": 181.52,
+   "text": "Oh-oh, io sono qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 181.52,
+   "e": 185.08,
+   "text": "Oh-oh, tu sei lì",
+   "hort": "4/4"
+  },
+  {
+   "t": 185.18,
+   "e": 188.68,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 188.68,
+   "e": 191.94,
+   "text": "Oh-oh, un giorno va",
+   "hort": "4/4"
+  },
+  {
+   "t": 192.24,
+   "e": 195.46,
+   "text": "Oh-oh, un anno va",
+   "hort": "4/4"
+  },
+  {
+   "t": 195.46,
+   "e": 199.02,
+   "text": "Oh-oh, noi siamo grandi",
+   "hort": "4/4"
+  },
+  {
+   "t": 199.48,
+   "e": 202.16,
+   "text": "Oh-oh, andiamo",
+   "hort": "2/2"
+  },
+  {
+   "t": 211.46,
+   "e": 212.38,
+   "text": "Oh-oh, oh-oh",
+   "hort": "2/2"
+  },
+  {
+   "t": 212.62,
+   "e": 216.46,
+   "text": "Oh-oh, amico mio",
+   "hort": "3/3"
+  },
+  {
+   "t": 216.46,
+   "e": 216.92,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 216.92,
+   "e": 223.66,
+   "text": "Io sono qui",
+   "hort": "3/3"
+  }
+ ]
+}

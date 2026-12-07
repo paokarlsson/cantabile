@@ -1,0 +1,257 @@
+{
+ "titel": "Ultima pagina",
+ "id": "ultima-pagina",
+ "langd": 232.24,
+ "ljud": "drive/Lontano - Alba & Luca/Ultima pagina.wav",
+ "text": "bibliotek/lontano/alba-e-luca/ultima-pagina/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 14.04,
+   "e": 17.62,
+   "text": "Leggi sempre l'ultima pagina prima",
+   "hort": "5/5"
+  },
+  {
+   "t": 20.78,
+   "e": 24.8,
+   "text": "Come se il finale ti desse coraggio",
+   "hort": "7/7"
+  },
+  {
+   "t": 27.58,
+   "e": 30.44,
+   "text": "Bevi il tè con troppo miele",
+   "hort": "6/6"
+  },
+  {
+   "t": 30.44,
+   "e": 35.52,
+   "text": "E dici che è perfetto, ogni volta",
+   "hort": "7/7"
+  },
+  {
+   "t": 35.52,
+   "e": 42.7,
+   "text": "Parli nel sonno in una lingua che non capisco",
+   "hort": "9/9"
+  },
+  {
+   "t": 44.6,
+   "e": 49.28,
+   "text": "Resto sveglio e ascolto lo stesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 51.78,
+   "e": 56.64,
+   "text": "Hai un segno sul ginocchio sinistro",
+   "hort": "5/6"
+  },
+  {
+   "t": 56.64,
+   "e": 63.12,
+   "text": "Di quando sei caduta a nove anni",
+   "hort": "7/7"
+  },
+  {
+   "t": 65.38,
+   "e": 69.06,
+   "text": "E me lo mostri come fosse un trofeo",
+   "hort": "8/8"
+  },
+  {
+   "t": 69.06,
+   "e": 77.0,
+   "text": "E io penso, non ho mai guardato nessuno così",
+   "hort": "9/9"
+  },
+  {
+   "t": 79.28,
+   "e": 81.46,
+   "text": "Le tue mani",
+   "hort": "3/3"
+  },
+  {
+   "t": 81.46,
+   "e": 85.72,
+   "text": "Intorno a una tazza la mattina",
+   "hort": "6/6"
+  },
+  {
+   "t": 85.72,
+   "e": 88.44,
+   "text": "Le tue mani",
+   "hort": "3/3"
+  },
+  {
+   "t": 88.44,
+   "e": 93.44,
+   "text": "Che cercano le mie senza pensare",
+   "hort": "6/6"
+  },
+  {
+   "t": 93.44,
+   "e": 97.98,
+   "text": "Non ho mai visto qualcuno così da vicino",
+   "hort": "8/8"
+  },
+  {
+   "t": 97.98,
+   "e": 100.6,
+   "text": "E adesso ho paura",
+   "hort": "4/4"
+  },
+  {
+   "t": 100.6,
+   "e": 105.76,
+   "text": "Che tutto questo un giorno possa finire",
+   "hort": "7/7"
+  },
+  {
+   "t": 107.72,
+   "e": 112.72,
+   "text": "Chiudi gli occhi quando ascolti una canzone bella",
+   "hort": "8/8"
+  },
+  {
+   "t": 112.72,
+   "e": 119.64,
+   "text": "Ti fermi in mezzo alla strada per un gatto",
+   "hort": "9/9"
+  },
+  {
+   "t": 122.4,
+   "e": 126.68,
+   "text": "Dimentichi le chiavi ogni lunedì",
+   "hort": "5/5"
+  },
+  {
+   "t": 127.2,
+   "e": 133.9,
+   "text": "E ridi di te stessa, e io rido con te",
+   "hort": "10/10"
+  },
+  {
+   "t": 133.9,
+   "e": 137.68,
+   "text": "E non so quando è successo",
+   "hort": "6/6"
+  },
+  {
+   "t": 137.68,
+   "e": 142.64,
+   "text": "Che i tuoi dettagli sono diventati il mio mondo",
+   "hort": "9/9"
+  },
+  {
+   "t": 142.64,
+   "e": 144.78,
+   "text": "Le tue mani",
+   "hort": "3/3"
+  },
+  {
+   "t": 144.78,
+   "e": 148.96,
+   "text": "Intorno a una tazza la mattina",
+   "hort": "6/6"
+  },
+  {
+   "t": 148.96,
+   "e": 151.82,
+   "text": "Le tue mani",
+   "hort": "3/3"
+  },
+  {
+   "t": 151.82,
+   "e": 156.86,
+   "text": "Che cercano le mie senza pensare",
+   "hort": "6/6"
+  },
+  {
+   "t": 156.86,
+   "e": 161.34,
+   "text": "Non ho mai visto qualcuno così da vicino",
+   "hort": "8/8"
+  },
+  {
+   "t": 161.34,
+   "e": 164.0,
+   "text": "E adesso ho paura",
+   "hort": "4/4"
+  },
+  {
+   "t": 164.0,
+   "e": 169.22,
+   "text": "Che tutto questo un giorno possa finire",
+   "hort": "7/7"
+  },
+  {
+   "t": 171.76,
+   "e": 175.18,
+   "text": "Non sono bravo con le parole grandi",
+   "hort": "7/7"
+  },
+  {
+   "t": 175.18,
+   "e": 177.92,
+   "text": "Non so dire quello che sei",
+   "hort": "6/6"
+  },
+  {
+   "t": 177.92,
+   "e": 182.46,
+   "text": "Ma so che il lunedì cerco le tue chiavi",
+   "hort": "8/9"
+  },
+  {
+   "t": 182.46,
+   "e": 187.08,
+   "text": "E il martedì le nascondo per vederti ridere",
+   "hort": "8/8"
+  },
+  {
+   "t": 187.08,
+   "e": 190.62,
+   "text": "Le tue mani",
+   "hort": "3/3"
+  },
+  {
+   "t": 190.62,
+   "e": 194.84,
+   "text": "Intorno a una tazza la mattina",
+   "hort": "6/6"
+  },
+  {
+   "t": 195.74,
+   "e": 197.7,
+   "text": "Le tue mani",
+   "hort": "3/3"
+  },
+  {
+   "t": 197.7,
+   "e": 202.62,
+   "text": "Che trovano le mie senza cercare",
+   "hort": "6/6"
+  },
+  {
+   "t": 202.62,
+   "e": 207.28,
+   "text": "Ho visto qualcuno così da vicino",
+   "hort": "6/6"
+  },
+  {
+   "t": 207.28,
+   "e": 209.74,
+   "text": "E ho più paura",
+   "hort": "4/4"
+  },
+  {
+   "t": 209.84,
+   "e": 221.68,
+   "text": "Ma non cambierei niente, niente",
+   "hort": "5/5"
+  }
+ ]
+}

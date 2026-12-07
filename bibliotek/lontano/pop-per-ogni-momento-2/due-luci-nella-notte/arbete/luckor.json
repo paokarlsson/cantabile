@@ -1,0 +1,312 @@
+{
+ "titel": "Due luci nella notte",
+ "id": "due-luci-nella-notte",
+ "langd": 229.2,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Due luci nella notte.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/due-luci-nella-notte/text.txt",
+ "luckor": [],
+ "svaga_rader": [
+  {
+   "t": 5.5,
+   "e": 6.86,
+   "text": "Piano, piano",
+   "hort": "0/2"
+  }
+ ],
+ "rader": [
+  {
+   "t": 5.5,
+   "e": 6.86,
+   "text": "Piano, piano",
+   "hort": "0/2"
+  },
+  {
+   "t": 6.86,
+   "e": 10.16,
+   "text": "Io ti sento ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 10.16,
+   "e": 13.98,
+   "text": "Nella notte",
+   "hort": "2/2"
+  },
+  {
+   "t": 30.52,
+   "e": 33.34,
+   "text": "Tu sei qui, ma sei lontana",
+   "hort": "6/6"
+  },
+  {
+   "t": 33.52,
+   "e": 36.32,
+   "text": "Parli poco con me",
+   "hort": "4/4"
+  },
+  {
+   "t": 37.36,
+   "e": 40.36,
+   "text": "La tua voce è come il vento",
+   "hort": "6/7"
+  },
+  {
+   "t": 40.36,
+   "e": 43.14,
+   "text": "Va via piano da me",
+   "hort": "5/5"
+  },
+  {
+   "t": 44.32,
+   "e": 47.0,
+   "text": "Io ti guardo ogni sera",
+   "hort": "5/5"
+  },
+  {
+   "t": 47.0,
+   "e": 50.1,
+   "text": "Ma non so cosa dire",
+   "hort": "5/5"
+  },
+  {
+   "t": 51.3,
+   "e": 53.86,
+   "text": "Nella stessa casa insieme",
+   "hort": "4/4"
+  },
+  {
+   "t": 53.86,
+   "e": 57.02,
+   "text": "E non posso capire",
+   "hort": "3/4"
+  },
+  {
+   "t": 57.02,
+   "e": 61.1,
+   "text": "Dimmi adesso cosa senti",
+   "hort": "4/4"
+  },
+  {
+   "t": 61.1,
+   "e": 64.96,
+   "text": "Perché tutto cambia così?",
+   "hort": "4/4"
+  },
+  {
+   "t": 64.96,
+   "e": 68.52,
+   "text": "Oh-oh, resta con me",
+   "hort": "4/4"
+  },
+  {
+   "t": 68.88,
+   "e": 71.98,
+   "text": "Oh-oh, non andare via",
+   "hort": "4/4"
+  },
+  {
+   "t": 71.98,
+   "e": 75.76,
+   "text": "Anche se il tempo cambia noi",
+   "hort": "6/6"
+  },
+  {
+   "t": 76.28,
+   "e": 79.2,
+   "text": "Io ti porto ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 79.2,
+   "e": 82.2,
+   "text": "Oh-oh, guardami adesso",
+   "hort": "3/3"
+  },
+  {
+   "t": 82.68,
+   "e": 85.96,
+   "text": "Oh-oh, parlami ancora",
+   "hort": "3/3"
+  },
+  {
+   "t": 85.96,
+   "e": 90.18,
+   "text": "Siamo due luci nella notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 90.18,
+   "e": 92.88,
+   "text": "Che non brillano più",
+   "hort": "4/4"
+  },
+  {
+   "t": 94.54,
+   "e": 98.8,
+   "text": "La mattina fai colazione",
+   "hort": "4/4"
+  },
+  {
+   "t": 98.92,
+   "e": 101.96,
+   "text": "Poi lavori fino a tardi",
+   "hort": "5/5"
+  },
+  {
+   "t": 102.86,
+   "e": 105.7,
+   "text": "Io cammino nella pioggia",
+   "hort": "4/4"
+  },
+  {
+   "t": 105.7,
+   "e": 108.86,
+   "text": "Con i nostri vecchi giorni",
+   "hort": "5/5"
+  },
+  {
+   "t": 108.86,
+   "e": 112.58,
+   "text": "Le fotografie sul tavolo",
+   "hort": "4/4"
+  },
+  {
+   "t": 112.58,
+   "e": 115.44,
+   "text": "Parlano più di noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 115.44,
+   "e": 119.1,
+   "text": "Ma il silenzio nella stanza",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.1,
+   "e": 122.18,
+   "text": "Fa più rumore ormai",
+   "hort": "4/4"
+  },
+  {
+   "t": 122.18,
+   "e": 126.18,
+   "text": "Dimmi adesso cosa senti",
+   "hort": "4/4"
+  },
+  {
+   "t": 126.18,
+   "e": 130.46,
+   "text": "Perché tutto cambia così?",
+   "hort": "4/4"
+  },
+  {
+   "t": 130.46,
+   "e": 133.62,
+   "text": "Oh-oh, resta con me",
+   "hort": "3/4"
+  },
+  {
+   "t": 133.62,
+   "e": 137.04,
+   "text": "Oh-oh, non andare via",
+   "hort": "3/4"
+  },
+  {
+   "t": 137.04,
+   "e": 141.06,
+   "text": "Anche se il tempo cambia noi",
+   "hort": "6/6"
+  },
+  {
+   "t": 141.4,
+   "e": 144.3,
+   "text": "Io ti porto ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 144.3,
+   "e": 147.4,
+   "text": "Oh-oh, guardami adesso",
+   "hort": "2/3"
+  },
+  {
+   "t": 147.4,
+   "e": 150.64,
+   "text": "Oh-oh, parlami ancora",
+   "hort": "2/3"
+  },
+  {
+   "t": 150.64,
+   "e": 155.24,
+   "text": "Siamo due luci nella notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 155.24,
+   "e": 157.94,
+   "text": "Che non brillano più",
+   "hort": "4/4"
+  },
+  {
+   "t": 171.26,
+   "e": 173.62,
+   "text": "Forse un giorno capirai",
+   "hort": "4/4"
+  },
+  {
+   "t": 173.62,
+   "e": 177.16,
+   "text": "Quanto manca dentro noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 177.16,
+   "e": 180.62,
+   "text": "Io non voglio un'altra vita",
+   "hort": "5/5"
+  },
+  {
+   "t": 180.62,
+   "e": 183.76,
+   "text": "Io volevo solo te",
+   "hort": "4/4"
+  },
+  {
+   "t": 183.76,
+   "e": 188.36,
+   "text": "Oh-oh, resta con me",
+   "hort": "3/4"
+  },
+  {
+   "t": 188.36,
+   "e": 192.06,
+   "text": "Oh-oh, almeno stanotte",
+   "hort": "2/3"
+  },
+  {
+   "t": 192.06,
+   "e": 196.18,
+   "text": "Anche se siamo già lontani",
+   "hort": "5/5"
+  },
+  {
+   "t": 196.42,
+   "e": 200.7,
+   "text": "Io ti sento ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 212.04,
+   "e": 214.96,
+   "text": "Piano, piano",
+   "hort": "2/2"
+  },
+  {
+   "t": 215.14,
+   "e": 219.74,
+   "text": "Tu vai via da me",
+   "hort": "5/5"
+  }
+ ]
+}

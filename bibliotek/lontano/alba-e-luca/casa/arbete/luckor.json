@@ -1,0 +1,240 @@
+{
+ "titel": "Casa",
+ "id": "casa",
+ "langd": 151.88,
+ "ljud": "drive/Lontano - Alba & Luca/Casa.wav",
+ "text": "bibliotek/lontano/alba-e-luca/casa/text.txt",
+ "luckor": [
+  {
+   "start": 148.08,
+   "slut": 151.54,
+   "tid": "02:28.08",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.77,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.8,
+   "rad_fore": "È leggere nella stessa stanza",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 11.96,
+   "e": 15.02,
+   "text": "Dicembre, non torno in Svezia quest'anno",
+   "hort": "6/6"
+  },
+  {
+   "t": 15.46,
+   "e": 21.44,
+   "text": "Resto qui con te e i tuoi coltelli da cucina",
+   "hort": "10/10"
+  },
+  {
+   "t": 21.44,
+   "e": 24.96,
+   "text": "Mi insegni il pesto nel mortaio",
+   "hort": "6/6"
+  },
+  {
+   "t": 24.96,
+   "e": 33.94,
+   "text": "Io voglio usare il frullatore, e tu mi guardi come se fosse un crimine",
+   "hort": "14/14"
+  },
+  {
+   "t": 33.94,
+   "e": 37.92,
+   "text": "Lei prova a fare i biscotti del suo paese",
+   "hort": "9/9"
+  },
+  {
+   "t": 37.92,
+   "e": 41.92,
+   "text": "Brucia tutto, la cucina è piena di fumo",
+   "hort": "8/8"
+  },
+  {
+   "t": 41.92,
+   "e": 44.2,
+   "text": "Apro la finestra e rido",
+   "hort": "5/5"
+  },
+  {
+   "t": 44.2,
+   "e": 46.88,
+   "text": "Lei dice \"in Svezia funzionava\"",
+   "hort": "5/5"
+  },
+  {
+   "t": 46.88,
+   "e": 49.9,
+   "text": "Non è il momento grande",
+   "hort": "5/5"
+  },
+  {
+   "t": 49.9,
+   "e": 53.46,
+   "text": "Non è la storia che racconti",
+   "hort": "6/6"
+  },
+  {
+   "t": 53.46,
+   "e": 57.12,
+   "text": "È questo, solo questo",
+   "hort": "3/4"
+  },
+  {
+   "t": 57.12,
+   "e": 57.72,
+   "text": "Casa",
+   "hort": "1/1"
+  },
+  {
+   "t": 58.32,
+   "e": 61.78,
+   "text": "Non è un posto, è dove sei tu",
+   "hort": "6/8"
+  },
+  {
+   "t": 61.78,
+   "e": 63.94,
+   "text": "Casa",
+   "hort": "1/1"
+  },
+  {
+   "t": 64.52,
+   "e": 68.34,
+   "text": "È lavare i piatti senza parlare",
+   "hort": "5/6"
+  },
+  {
+   "t": 68.34,
+   "e": 71.28,
+   "text": "È scegliere un film e non guardarlo",
+   "hort": "6/7"
+  },
+  {
+   "t": 71.28,
+   "e": 74.4,
+   "text": "È leggere nella stessa stanza",
+   "hort": "4/5"
+  },
+  {
+   "t": 74.4,
+   "e": 75.86,
+   "text": "Casa",
+   "hort": "1/1"
+  },
+  {
+   "t": 77.52,
+   "e": 80.86,
+   "text": "Non sapevo che cercavo questo",
+   "hort": "5/5"
+  },
+  {
+   "t": 84.0,
+   "e": 87.76,
+   "text": "Facciamo la spesa il sabato mattina",
+   "hort": "6/6"
+  },
+  {
+   "t": 87.76,
+   "e": 90.36,
+   "text": "Lei compra cose che non servono",
+   "hort": "5/6"
+  },
+  {
+   "t": 90.36,
+   "e": 94.18,
+   "text": "Tre tipi di tè, un giornale che non legge",
+   "hort": "9/9"
+  },
+  {
+   "t": 94.18,
+   "e": 99.48,
+   "text": "Io non dico niente, mi piace guardarla scegliere",
+   "hort": "8/8"
+  },
+  {
+   "t": 99.48,
+   "e": 102.1,
+   "text": "Lui si addormenta sul divano alle dieci",
+   "hort": "7/7"
+  },
+  {
+   "t": 102.1,
+   "e": 105.16,
+   "text": "Con la televisione accesa",
+   "hort": "4/4"
+  },
+  {
+   "t": 105.16,
+   "e": 107.22,
+   "text": "Lo copro con una coperta",
+   "hort": "5/5"
+  },
+  {
+   "t": 107.22,
+   "e": 110.98,
+   "text": "E resto lì, perché non voglio un'altra stanza",
+   "hort": "8/8"
+  },
+  {
+   "t": 110.98,
+   "e": 113.06,
+   "text": "Non è il momento grande",
+   "hort": "5/5"
+  },
+  {
+   "t": 113.4,
+   "e": 115.98,
+   "text": "Non è la storia che racconti",
+   "hort": "6/6"
+  },
+  {
+   "t": 115.98,
+   "e": 120.2,
+   "text": "È questo, solo questo",
+   "hort": "3/4"
+  },
+  {
+   "t": 120.2,
+   "e": 120.86,
+   "text": "Casa",
+   "hort": "1/1"
+  },
+  {
+   "t": 121.38,
+   "e": 124.88,
+   "text": "Non è un posto, è dove sei tu",
+   "hort": "7/8"
+  },
+  {
+   "t": 125.9,
+   "e": 126.84,
+   "text": "Casa",
+   "hort": "1/1"
+  },
+  {
+   "t": 127.64,
+   "e": 131.44,
+   "text": "È lavare i piatti senza parlare",
+   "hort": "6/6"
+  },
+  {
+   "t": 131.44,
+   "e": 134.4,
+   "text": "È scegliere un film e non guardarlo",
+   "hort": "6/7"
+  },
+  {
+   "t": 134.4,
+   "e": 137.5,
+   "text": "È leggere nella stessa stanza",
+   "hort": "4/5"
+  }
+ ]
+}

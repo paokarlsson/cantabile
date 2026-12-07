@@ -1,0 +1,312 @@
+{
+ "titel": "Stanza vuota",
+ "id": "stanza-vuota",
+ "langd": 234.64,
+ "ljud": "drive/Lontano - Alba & Luca/Stanza vuota.wav",
+ "text": "bibliotek/lontano/alba-e-luca/stanza-vuota/text.txt",
+ "luckor": [
+  {
+   "start": 218.14,
+   "slut": 220.1,
+   "tid": "03:38.14",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.78,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.77,
+   "rad_fore": "Ma non me ne vado, non ancora",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 12.02,
+   "e": 14.98,
+   "text": "Ripasso le nostre conversazioni",
+   "hort": "4/4"
+  },
+  {
+   "t": 14.98,
+   "e": 18.28,
+   "text": "Cerco il momento in cui è cambiato",
+   "hort": "7/7"
+  },
+  {
+   "t": 18.28,
+   "e": 21.66,
+   "text": "Non trovo niente, nessun errore",
+   "hort": "5/5"
+  },
+  {
+   "t": 21.66,
+   "e": 26.36,
+   "text": "Solo un giorno lei era qui, e il giorno dopo no",
+   "hort": "11/11"
+  },
+  {
+   "t": 30.76,
+   "e": 33.44,
+   "text": "Le chiedo come stai, dice bene",
+   "hort": "6/6"
+  },
+  {
+   "t": 33.78,
+   "e": 36.48,
+   "text": "Con una voce che dice il contrario",
+   "hort": "7/7"
+  },
+  {
+   "t": 37.34,
+   "e": 40.38,
+   "text": "Le chiedo cosa c'è, dice niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 40.42,
+   "e": 44.32,
+   "text": "E niente è la parola più pesante che conosco",
+   "hort": "9/9"
+  },
+  {
+   "t": 45.24,
+   "e": 48.46,
+   "text": "Non sono bravo con il silenzio",
+   "hort": "6/6"
+  },
+  {
+   "t": 49.2,
+   "e": 51.04,
+   "text": "L'ultimo amore è morto così",
+   "hort": "5/5"
+  },
+  {
+   "t": 52.4,
+   "e": 54.76,
+   "text": "Piano, senza rumore",
+   "hort": "3/3"
+  },
+  {
+   "t": 54.8,
+   "e": 58.46,
+   "text": "Finché non c'era più niente da salvare",
+   "hort": "7/7"
+  },
+  {
+   "t": 58.46,
+   "e": 59.92,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 60.16,
+   "e": 64.72,
+   "text": "Sei qui ma non ti trovo",
+   "hort": "6/6"
+  },
+  {
+   "t": 64.72,
+   "e": 66.44,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 67.06,
+   "e": 71.44,
+   "text": "Parlo e la mia voce non arriva",
+   "hort": "7/7"
+  },
+  {
+   "t": 71.44,
+   "e": 74.12,
+   "text": "Come gridare sott'acqua",
+   "hort": "3/3"
+  },
+  {
+   "t": 74.24,
+   "e": 77.78,
+   "text": "Come bussare a una porta che non si apre",
+   "hort": "9/9"
+  },
+  {
+   "t": 77.78,
+   "e": 79.52,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 80.16,
+   "e": 85.28,
+   "text": "E non so cosa ho fatto",
+   "hort": "6/6"
+  },
+  {
+   "t": 96.68,
+   "e": 100.52,
+   "text": "Siedo nel ristorante dopo mezzanotte",
+   "hort": "5/5"
+  },
+  {
+   "t": 100.52,
+   "e": 103.58,
+   "text": "Le luci spente, un bicchiere di vino",
+   "hort": "7/7"
+  },
+  {
+   "t": 103.58,
+   "e": 106.76,
+   "text": "Chiamo il mio amico, dice \"dalle tempo\"",
+   "hort": "7/7"
+  },
+  {
+   "t": 106.76,
+   "e": 110.42,
+   "text": "Ma il tempo è quello che mi fa paura",
+   "hort": "9/9"
+  },
+  {
+   "t": 110.42,
+   "e": 113.72,
+   "text": "Perché conosco questa storia",
+   "hort": "4/4"
+  },
+  {
+   "t": 113.72,
+   "e": 116.82,
+   "text": "Il silenzio che diventa distanza",
+   "hort": "5/5"
+  },
+  {
+   "t": 116.82,
+   "e": 119.44,
+   "text": "La distanza che diventa normale",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.95,
+   "e": 123.96,
+   "text": "Finché un giorno non vi riconoscete più",
+   "hort": "7/7"
+  },
+  {
+   "t": 124.48,
+   "e": 126.52,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 127.7,
+   "e": 131.32,
+   "text": "Sei qui ma non ti trovo",
+   "hort": "6/6"
+  },
+  {
+   "t": 131.32,
+   "e": 133.06,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 133.06,
+   "e": 137.92,
+   "text": "Parlo e la mia voce non arriva",
+   "hort": "7/7"
+  },
+  {
+   "t": 137.92,
+   "e": 140.56,
+   "text": "Come gridare sott'acqua",
+   "hort": "3/3"
+  },
+  {
+   "t": 140.56,
+   "e": 144.24,
+   "text": "Come bussare a una porta che non si apre",
+   "hort": "9/9"
+  },
+  {
+   "t": 144.24,
+   "e": 145.92,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 146.82,
+   "e": 151.6,
+   "text": "E non so cosa ho fatto",
+   "hort": "6/6"
+  },
+  {
+   "t": 151.6,
+   "e": 154.98,
+   "text": "Non voglio essere quello che aspetta",
+   "hort": "6/6"
+  },
+  {
+   "t": 154.98,
+   "e": 158.06,
+   "text": "Non voglio essere quello che insiste",
+   "hort": "6/6"
+  },
+  {
+   "t": 158.06,
+   "e": 160.28,
+   "text": "Ma non voglio essere quello",
+   "hort": "5/5"
+  },
+  {
+   "t": 160.28,
+   "e": 164.32,
+   "text": "Che lascia morire le cose in silenzio",
+   "hort": "7/7"
+  },
+  {
+   "t": 166.74,
+   "e": 168.26,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 169.66,
+   "e": 173.0,
+   "text": "Sei qui ma non ti trovo",
+   "hort": "6/6"
+  },
+  {
+   "t": 173.0,
+   "e": 174.68,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 174.68,
+   "e": 179.46,
+   "text": "E la mia voce non arriva",
+   "hort": "6/6"
+  },
+  {
+   "t": 179.46,
+   "e": 182.66,
+   "text": "Non so gridare, non so bussare",
+   "hort": "6/6"
+  },
+  {
+   "t": 182.66,
+   "e": 185.92,
+   "text": "Non so restare fermo",
+   "hort": "4/4"
+  },
+  {
+   "t": 185.92,
+   "e": 187.32,
+   "text": "Stanza vuota",
+   "hort": "2/2"
+  },
+  {
+   "t": 187.32,
+   "e": 199.12,
+   "text": "Ma non me ne vado, non ancora",
+   "hort": "7/7"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "titel": "Ancora qui",
+ "id": "ancora-qui",
+ "langd": 181.04,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Ancora qui.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/ancora-qui/text.txt",
+ "luckor": [
+  {
+   "start": 165.36,
+   "slut": 169.2,
+   "tid": "02:45.36",
+   "med_ledtrad": "Oh, oh, oh, oh",
+   "med_ledtrad_sakerhet": 0.75,
+   "utan_ledtrad": "Grazie a tutti per aver guardato il video!",
+   "utan_ledtrad_sakerhet": 0.72,
+   "rad_fore": "Sono qui",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 13.46,
+   "e": 15.58,
+   "text": "Io sono ancora qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 15.58,
+   "e": 19.02,
+   "text": "La scuola non è qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 19.02,
+   "e": 22.44,
+   "text": "La famiglia non è qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 22.44,
+   "e": 25.84,
+   "text": "Ma io, sono ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 25.84,
+   "e": 29.32,
+   "text": "Sono vecchio? No",
+   "hort": "3/3"
+  },
+  {
+   "t": 30.0,
+   "e": 32.68,
+   "text": "Sono nuovo? No",
+   "hort": "3/3"
+  },
+  {
+   "t": 32.88,
+   "e": 39.56,
+   "text": "Sono solo io, ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 41.46,
+   "e": 46.6,
+   "text": "Ancora qui, ancora qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 46.6,
+   "e": 56.8,
+   "text": "Tu dove sei? Io sono qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 57.14,
+   "e": 60.22,
+   "text": "Ancora qui, ancora qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 61.46,
+   "e": 65.78,
+   "text": "Non è bello, non è brutto",
+   "hort": "6/6"
+  },
+  {
+   "t": 65.8,
+   "e": 66.86,
+   "text": "Sono qui",
+   "hort": "2/2"
+  },
+  {
+   "t": 69.08,
+   "e": 72.5,
+   "text": "Ho un nome. Ho un paese",
+   "hort": "6/6"
+  },
+  {
+   "t": 72.56,
+   "e": 75.72,
+   "text": "Ho un fratello e una sorella",
+   "hort": "6/6"
+  },
+  {
+   "t": 75.72,
+   "e": 78.74,
+   "text": "Ma loro non sono qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 78.74,
+   "e": 82.16,
+   "text": "E io, sono ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 82.16,
+   "e": 87.5,
+   "text": "Ancora qui, ancora qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.82,
+   "e": 94.08,
+   "text": "Tu dove sei? Io sono qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 94.62,
+   "e": 101.12,
+   "text": "Ancora qui, ancora qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 101.72,
+   "e": 106.62,
+   "text": "Non è bello, non è brutto",
+   "hort": "6/6"
+  },
+  {
+   "t": 106.64,
+   "e": 107.82,
+   "text": "Sono qui",
+   "hort": "2/2"
+  },
+  {
+   "t": 107.82,
+   "e": 111.06,
+   "text": "Uno, due, tre, quattro, cinque",
+   "hort": "5/5"
+  },
+  {
+   "t": 111.1,
+   "e": 113.68,
+   "text": "Gli anni sono tanti",
+   "hort": "4/4"
+  },
+  {
+   "t": 113.76,
+   "e": 117.9,
+   "text": "Ma io sono ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 130.06,
+   "e": 135.14,
+   "text": "Ancora qui. Ancora qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 135.14,
+   "e": 138.56,
+   "text": "Tu dove sei?",
+   "hort": "3/3"
+  },
+  {
+   "t": 139.02,
+   "e": 141.74,
+   "text": "Io sono qui",
+   "hort": "3/3"
+  },
+  {
+   "t": 142.08,
+   "e": 145.1,
+   "text": "Sono qui",
+   "hort": "2/2"
+  }
+ ]
+}

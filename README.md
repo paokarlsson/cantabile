@@ -3,44 +3,63 @@
 Gör karaoke av låtar och deras texter: Whisper ger tider per ord, och
 spelaren visar texten i takt med låten på Spotify.
 
-## Biblioteket
+## Flödet
 
-Allt om låtarna ligger i `bibliotek/`, ordnat artist → album → låt:
+En låt går igenom fem steg. Varje steg har ett eget avsnitt nedan.
+
+| steg | du gör | kommando | det blir |
+|---|---|---|---|
+| 1. Text | skriver `text.txt` | `python3 bibliotek.py ny …` | låtens mapp |
+| 2. Tider | – | `./kor-alla.sh ID` | `tider.json`, `karaoke/`, `granskning/` |
+| 3. Bild | skriver `scen.json` | `uv run bildsnurra.py` | `bild.jpg` och `bild.prompt.txt` |
+| 4. Spotify | klistrar in albumlänken | `python3 spotify.py …` | länkar, längder och `omslag.jpg` |
+| 5. Spela | – | `python3 spelare.py` | karaoke på http://localhost:8765 |
+
+## Var ligger vad
+
+Allt om en sak ligger i dess mapp: allt om en låt i låtens mapp, allt om
+ett album i albumets. ✎ betyder att du skriver filen, ⚙ att ett skript gör det.
 
 ```
-bibliotek/
-  lontano/                       artisten
-    artist.json                  namn, språk, albumens ordning
-    artist.jpg                   bild på artisten
-    bakgrund.svg/png             artistens videobakgrund (bild.py)
-    bilder/foto/                 Nano Banana-bilder (bildsnurra.py)
-      <album>/<låt>.jpg          en bild per låt – spelaren visar dem
-      rollista/<namn>.jpg        ark för personer och rekvisita
-      grupp-<album>.jpg          gruppbilderna
-    bilder/prompter.txt          exakt vad som skickades för varje bild
-    songs.md                     originaldokumentet med texter och stilrader
-    andata/                      ett album
-      album.json                 titel, del, spotifylänk, mapp i drive/, låtarnas ordning
-      scener.json                bildernas scener, ljus och rekvisita (bildsnurra.py)
-      omslag.jpg                 omslaget (spotify.py hämtar det)
-      bakgrund.svg/png           albumets videobakgrund
-      festa-dario/               en låt
-        lat.json                 titel, spotifylänk, längd, ljudfil i drive/, stilrad
-        text.txt                 låttexten
-        tider.json               tider per ord – det spelaren läser
-        karaoke/                 festa-dario.lrc .ord.lrc .srt .ass .js
-        granskning/              rapport.txt, granska.md, granska.json, forslag.txt
-        arbete/                  Whispers resultat och luckor.json (går att återskapa)
+karaoke-rigg/
+  README.md                      det här
+  kor-alla.sh                    steg 2 för en eller alla låtar
+  bibliotek.py karaoke.py …      skripten, se varje steg
+  spelare/                       webbspelaren (steg 5)
+  drive/                         ljudet – det enda som inte är med i git
+  bibliotek/
+    lontano/                     ARTISTEN
+      artist.json              ✎ namn, språk, albumens ordning
+      bildprompter.md          ✎ handskrivna prompter till Nano Banana
+      rollista/                ⚙ ark för personerna som återkommer i flera album
+        marco.jpg                  …med sin prompt i marco.prompt.txt
+      andata/                    ETT ALBUM
+        album.json             ✎ titel, del, mapp i drive/, låtarnas ordning
+        scener.json            ✎ bildernas look, albumets egna personer och rekvisita, gruppbilden
+        omslag.jpg             ⚙ spotify.py
+        omslag-original.png      omslaget i full storlek (där det finns)
+        grupp.jpg              ⚙ gruppbilden, prompten i grupp.prompt.txt
+        rollista/              ⚙ ark för albumets egna personer och rekvisita (bilen)
+        festa-dario/             EN LÅT
+          text.txt             ✎ låttexten – det är här texten rättas
+          lat.json             ✎ titel, ljudfil i drive/, stilrad (spotify.py fyller i länk och längd)
+          scen.json            ✎ vad låtens bild ska visa
+          bild.jpg             ⚙ låtens bild, den spelaren visar
+          bild.prompt.txt      ⚙ exakt vad som skickades till Nano Banana för bilden
+          tider.json           ⚙ tider per ord – det spelaren läser
+          karaoke/             ⚙ samma tider som festa-dario.lrc .ord.lrc .srt .ass .js
+          granskning/          ⚙ rapport.txt, granska.md, forslag.txt: att läsa när något ser fel ut
+          arbete/              ⚙ Whispers råresultat, så att en omkörning går fort
 ```
 
 Mappnamnen är id:n, utan å, ä och ö. Låt-id:n är unika i hela biblioteket,
-så skripten tar bara låtens id. Låtarnas ordning står i `album.json`.
-Ljudfilerna ligger kvar i `drive/`, och `lat.json` pekar dit; `drive/`
-är aldrig med i git.
+så skripten tar bara låtens id.
 
 ```sh
 python3 bibliotek.py           # hela trädet, med vad som finns för varje låt
 ```
+
+## 1. Text
 
 Lägg till en låt:
 
@@ -53,7 +72,11 @@ Texten är en vanlig `.txt` med en rad per sjungen rad. Tomma rader och
 märken som `[Vers]` och `[Refräng]` hoppas över. Skriv ut refrängen varje
 gång den sjungs, inte "Refräng x2".
 
-## Göra tiderna
+`text.txt` är den enda platsen där texten finns som original. Allt annat
+(`tider.json`, `karaoke/`) görs från den. Rätta alltså alltid i `text.txt`
+och kör sedan steg 2 igen.
+
+## 2. Tider
 
 ```sh
 ./kor-alla.sh                  # alla låtar
@@ -72,7 +95,6 @@ För varje låt:
    text i `granskning/granska.md` och `granskning/forslag.txt`.
 
 Den rätta texten är alltid den som syns. Whisper står bara för tiderna.
-Loggen hamnar i `loggar/`.
 
 `uv` installerar faster-whisper första gången. Whisper-modellen hämtas
 också första gången: large-v3 är cirka 3 GB och läggs i
@@ -109,15 +131,26 @@ du skriver efter flaggan). Ljudet läggs i `audio/<id>.mp3` (wav och annat
 görs om till mp3), modulen i `js/data/<id>.js` och en rad i
 `js/data/karaoke.js`. Om låten redan finns där skrivs raden över.
 
-## Bilder
+## 3. Bild
 
-En bild per låt görs i Nano Banana (Gemini API) med `bildsnurra.py`. Varje
-album beskrivs i sin `scener.json`: albumets ljus och färger (hämtade från
-omslaget), personer och rekvisita som ska se likadana ut i flera bilder,
-en gruppbild och en scen per låt. Personerna och rekvisitan får varsitt
-ark (fyra vyer) som bifogas i varje bild där de syns; arken görs
-automatiskt när de saknas. Det som är gemensamt för alla album – Lontanos
-sätt att se, mediet och de återkommande personerna – står i `nano.py`.
+En bild per låt görs i Nano Banana (Gemini API) med `bildsnurra.py`. Vad
+bilden ska visa står på tre nivåer, och prompten byggs ihop av dem:
+
+| nivå | fil | vad |
+|---|---|---|
+| artist | `nano.py` | Lontanos sätt att se, mediet (35 mm film), personerna som återkommer |
+| album | `<album>/scener.json` | albumets ljus och färger (från omslaget), egna personer och rekvisita, gruppbilden |
+| låt | `<album>/<låt>/scen.json` | scenen: vilka som är med, vilken rekvisita, platsen |
+
+Personer och rekvisita som ska se likadana ut i flera bilder får varsitt ark
+(fyra vyer) i en `rollista/`, och arket bifogas i varje bild där de syns.
+Arken görs automatiskt när de saknas. De återkommande personerna (Marco,
+Dario, Giulia …) har sina ark hos artisten, albumets egna (bilen i Andata)
+i albumet.
+
+Varje bild får sin prompt bredvid sig, `bild.prompt.txt`, med exakt det som
+skickades och vilka bilder som bifogades. När en bild görs om skrivs
+prompten över; git har de gamla.
 
 ```sh
 export GEMINI_API_KEY=…                          # från aistudio.google.com
@@ -127,15 +160,17 @@ uv run bildsnurra.py alba-e-luca                 # ett album
 uv run bildsnurra.py --latar casa resta --om --varianter 3   # gör om, välj bland tre
 uv run bildsnurra.py andata --grupp              # gruppbilden
 uv run bildsnurra.py andata --ark bil --varianter 3          # gör om ett ark
-uv run bild.py                                   # videobakgrunderna (bakgrund.svg/png)
 ```
 
-Med `--varianter` blir filerna `<namn>-v1.jpg` …; döp om den bästa till
-`<namn>.jpg`. `"fasta_klader": false` i `scener.json` (Alba e Luca) låter
-kläderna följa scenen; personerna känns då igen på ansikte och hår.
-Ersatta bilder kan läggas i `bilder/arkiv/`, som inte är med i git.
+Med `--varianter` blir filerna `bild-v1.jpg` …; döp om den bästa till
+`bild.jpg` (och dess prompt till `bild.prompt.txt`) och radera resten.
+`"fasta_klader": false` i `scener.json` (Alba e Luca) låter kläderna följa
+scenen; personerna känns då igen på ansikte och hår.
 
-## Spotify
+`bildprompter.md` hos artisten är prompter att köra för hand i Nano Banana,
+i en grafisk stil (horisont, skiva, linjer) i stället för foto.
+
+## 4. Spotify
 
 Koppla ett album till Spotify en gång:
 
@@ -148,7 +183,7 @@ spotifylänkarna i `album.json` och `lat.json`, ordnar låtarna som på
 Spotify och sparar omslaget som `omslag.jpg`. Det går också att klistra in
 hela `<iframe>`-koden. Alla fyra albumen är kopplade.
 
-## Spelaren
+## 5. Spelaren
 
 ```sh
 python3 spelare.py             # öppna http://localhost:8765
@@ -177,7 +212,7 @@ Tangenter: mellanslag spela/pausa, ←/→ 5 s, N/P nästa/föregående,
 L låtlistan, V Platta/Puls/Bild/Bara bild, F helskärm, `[` och `]` flyttar texten 0,1 s
 senare/tidigare om den inte ligger i takt. Klicka på en rad för att hoppa dit.
 
-## GitHub Pages
+### GitHub Pages
 
 Spelaren publiceras som statisk sajt vid varje push till `main`
 (`.github/workflows/pages.yml`). Slå på det en gång: **Settings → Pages →
@@ -188,11 +223,12 @@ python3 spelare.py --bygg _site   # samma bygge lokalt
 ```
 
 Bygget tar med spelaren, en färdig `bibliotek.json` och bara filerna den
-pekar på: tider, omslag och låtbilder. Inga texter, inget arbete och inget
-ljud. Sidan är offentlig; ljudet kommer fortfarande från Spotify.
+pekar på: tider, omslag och låtbilder. Inga texter, prompter, inget arbete
+och inget ljud. Sidan är offentlig; ljudet kommer fortfarande från Spotify.
 
-## Inte i git
+## Git
 
-Se `.gitignore`: `drive/` (ljudet), `arbete/` och `loggar/` (går att
-återskapa), `bilder/arkiv/` och `.sakerhetskopia/`. Säkerhetskopian är
-riggen som den såg ut före omflytten till `bibliotek/`.
+Allt är med i git utom ljudet. `.gitignore` stoppar ljudfiler på ändelsen
+(`.wav`, `.mp3`, `.flac` …) var de än ligger, plus det som byggs av sig
+självt (`__pycache__/`, `_site/`). Ljudet ligger i `drive/`, och `lat.json`
+pekar dit.

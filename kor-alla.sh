@@ -11,13 +11,10 @@
 # startas om: klara låtar går på några sekunder. Inget läggs in i sing-appen.
 set -uo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
-mkdir -p loggar
-log="loggar/kor-alla-$(date +%Y%m%d-%H%M).log"
 
 python3 bibliotek.py --ids "$@" > /dev/null || exit 1   # okända id avbryter här
 mapfile -t ids < <(python3 bibliotek.py --ids "$@")
 [[ ${#ids[@]} -eq 0 ]] && { echo "Inga låtar i biblioteket."; exit 1; }
-exec > >(tee -a "$log") 2>&1
 
 fel=()
 for id in "${ids[@]}"; do
@@ -39,6 +36,5 @@ for f in bibliotek/*/*/*/granskning/forslag.txt; do
   [[ " ${ids[*]} " == *" $id "* ]] && echo "  förslag: $f"
 done
 if [[ ${#fel[@]} -gt 0 ]]; then
-  echo "Fel:"; printf '  %s\n' "${fel[@]}"; echo "Logg: $log"; exit 1
+  echo "Fel:"; printf '  %s\n' "${fel[@]}"; exit 1
 fi
-echo "Logg: $log"

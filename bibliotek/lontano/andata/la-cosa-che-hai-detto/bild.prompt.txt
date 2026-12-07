@@ -1,0 +1,15 @@
+The attached images are reference sheets: image 1 is Marco, image 2 is Luca, image 3 is Giulia, image 4 is Dario, image 5 is Sofia, image 6 is the car. Keep each person's face, hair, build and clothes exactly as in their sheet. The car is always this exact car: same body shape, dark blue colour, antenna and tail lights as in its sheet. 
+
+Night in a street nobody knows. The car parked under a street lamp, seen from a distance through its windscreen: Marco in the driver's seat and Luca in the passenger seat, talking quietly without looking at each other. Further down the street, small, Giulia, Dario and Sofia stand outside a closed bar getting some air, pretending not to look back.
+
+The friends' car is the one on the album cover: a small, dark midnight-blue Italian three-door hatchback from the early 1990s, rounded-boxy shape, worn paint with a dull sheen, a thin black roof antenna, a rear wiper, slim horizontal red tail lights on either side of the hatch, a black plastic rear bumper, a blank white number plate. Dusty and a little dented, far too small for five people and their bags. No badges, no logos, no brand names.
+
+The way of seeing: everything is seen from a little too far away. People are small in the frame, often from behind or in profile, with a lot of space around them – sky, road, sea, empty pavement. Ordinary, unglamorous Italian places, nothing staged or touristy. Somewhere in the image there is one small warm light. Wistful, quiet, tender, a little funny. Cinematic 16:9 framing: the main subject and the horizon sit in the upper two thirds, and the bottom of the image is a simple, uncluttered surface (road, water, floor, tabletop, pavement) where song lyrics will later be placed. No readable text anywhere: signs, labels and screens are blank or blurred. No logos.
+
+The album's look, taken from its cover: where the scene allows, the hour around dusk or dawn, a soft pastel sky of peach, lilac and dusty blue-grey with long thin clouds. The landscape of central and southern Italy: long straight country roads running to a central vanishing point, rows of dark cypresses, olive trees, hilltop villages with a church tower, a line of soft blue mountains on the horizon. The small warm lights are the car's red tail lights and the yellow windows of distant villages. Even in daylight or at night the colours stay muted and slightly desaturated, with deep blue-black shadows. Calm, still, a little melancholic.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: marco.jpg, luca.jpg, giulia.jpg, dario.jpg, sofia.jpg, bil.jpg

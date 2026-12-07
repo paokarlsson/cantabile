@@ -1,0 +1,359 @@
+{
+ "titel": "Marco",
+ "id": "marco",
+ "langd": 262.4,
+ "ljud": "drive/Lontano - Andata/Marco.wav",
+ "text": "bibliotek/lontano/andata/marco/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 12.66,
+   "e": 16.38,
+   "text": "Sono stato io a comprare i biglietti",
+   "hort": "7/7"
+  },
+  {
+   "t": 16.38,
+   "e": 20.06,
+   "text": "Sono stato io a scegliere il percorso",
+   "hort": "7/7"
+  },
+  {
+   "t": 20.06,
+   "e": 23.36,
+   "text": "Ho mandato i messaggi a tutti",
+   "hort": "6/6"
+  },
+  {
+   "t": 23.36,
+   "e": 27.04,
+   "text": "Ho aspettato le risposte per settimane",
+   "hort": "6/6"
+  },
+  {
+   "t": 28.34,
+   "e": 31.1,
+   "text": "Pensavo che volevano venire",
+   "hort": "4/4"
+  },
+  {
+   "t": 31.1,
+   "e": 35.1,
+   "text": "Pensavo che era un'idea bellissima",
+   "hort": "5/5"
+  },
+  {
+   "t": 35.1,
+   "e": 38.38,
+   "text": "Adesso non sono più sicuro",
+   "hort": "5/5"
+  },
+  {
+   "t": 38.38,
+   "e": 42.52,
+   "text": "Forse volevano solo non deludermi",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.52,
+   "e": 45.64,
+   "text": "Luca non parla come prima",
+   "hort": "5/5"
+  },
+  {
+   "t": 45.64,
+   "e": 49.36,
+   "text": "Risponde poco, guarda fuori",
+   "hort": "4/4"
+  },
+  {
+   "t": 49.36,
+   "e": 53.06,
+   "text": "Non so cosa ho fatto di sbagliato",
+   "hort": "6/7"
+  },
+  {
+   "t": 53.06,
+   "e": 56.38,
+   "text": "O forse non ho fatto niente",
+   "hort": "5/6"
+  },
+  {
+   "t": 56.38,
+   "e": 61.28,
+   "text": "Marco ha organizzato tutto",
+   "hort": "3/4"
+  },
+  {
+   "t": 61.28,
+   "e": 65.22,
+   "text": "Marco sa sempre cosa fare",
+   "hort": "5/5"
+  },
+  {
+   "t": 65.22,
+   "e": 70.26,
+   "text": "Ma stanotte Marco non sa",
+   "hort": "5/5"
+  },
+  {
+   "t": 70.26,
+   "e": 76.02,
+   "text": "Perché Luca è così lontano",
+   "hort": "5/5"
+  },
+  {
+   "t": 76.02,
+   "e": 79.0,
+   "text": "Anche qui, anche adesso",
+   "hort": "4/4"
+  },
+  {
+   "t": 79.0,
+   "e": 83.86,
+   "text": "Anche in questa macchina piccola",
+   "hort": "5/5"
+  },
+  {
+   "t": 86.38,
+   "e": 89.28,
+   "text": "Quanto si può essere lontani",
+   "hort": "5/5"
+  },
+  {
+   "t": 89.28,
+   "e": 93.54,
+   "text": "Da qualcuno che conosci da sempre",
+   "hort": "6/6"
+  },
+  {
+   "t": 96.14,
+   "e": 99.8,
+   "text": "Da piccoli eravamo sempre insieme",
+   "hort": "5/5"
+  },
+  {
+   "t": 99.92,
+   "e": 103.22,
+   "text": "Abitavamo nella stessa strada",
+   "hort": "4/4"
+  },
+  {
+   "t": 103.22,
+   "e": 106.94,
+   "text": "Andavamo a scuola con lo stesso zaino",
+   "hort": "7/7"
+  },
+  {
+   "t": 106.94,
+   "e": 110.22,
+   "text": "Adesso non so più cosa pensa",
+   "hort": "6/6"
+  },
+  {
+   "t": 110.22,
+   "e": 113.38,
+   "text": "Ho provato a chiedergli come sta",
+   "hort": "6/6"
+  },
+  {
+   "t": 113.58,
+   "e": 117.42,
+   "text": "Lui ha detto \"bene\" e ha cambiato argomento",
+   "hort": "6/8"
+  },
+  {
+   "t": 117.42,
+   "e": 120.18,
+   "text": "Forse è normale, forse cresciamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 120.5,
+   "e": 124.78,
+   "text": "Forse è questo che non riesco ad accettare",
+   "hort": "8/8"
+  },
+  {
+   "t": 124.78,
+   "e": 128.38,
+   "text": "Luca non parla come prima",
+   "hort": "5/5"
+  },
+  {
+   "t": 128.88,
+   "e": 132.02,
+   "text": "Risponde poco, guarda fuori",
+   "hort": "4/4"
+  },
+  {
+   "t": 132.02,
+   "e": 135.82,
+   "text": "Non so cosa ho fatto di sbagliato",
+   "hort": "7/7"
+  },
+  {
+   "t": 135.88,
+   "e": 138.94,
+   "text": "O forse non ho fatto niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 138.94,
+   "e": 143.86,
+   "text": "Marco ha organizzato tutto",
+   "hort": "4/4"
+  },
+  {
+   "t": 144.54,
+   "e": 147.48,
+   "text": "Marco sa sempre cosa fare",
+   "hort": "5/5"
+  },
+  {
+   "t": 147.48,
+   "e": 152.6,
+   "text": "Ma stanotte Marco non sa",
+   "hort": "5/5"
+  },
+  {
+   "t": 152.6,
+   "e": 158.26,
+   "text": "Perché Luca è così lontano",
+   "hort": "5/5"
+  },
+  {
+   "t": 158.26,
+   "e": 161.24,
+   "text": "Anche qui, anche adesso",
+   "hort": "4/4"
+  },
+  {
+   "t": 161.7,
+   "e": 165.76,
+   "text": "Anche in questa macchina piccola",
+   "hort": "5/5"
+  },
+  {
+   "t": 168.02,
+   "e": 171.24,
+   "text": "Quanto si può essere lontani",
+   "hort": "5/5"
+  },
+  {
+   "t": 171.24,
+   "e": 175.44,
+   "text": "Da qualcuno che conosci da sempre",
+   "hort": "6/6"
+  },
+  {
+   "t": 175.44,
+   "e": 178.2,
+   "text": "Forse questo viaggio era un errore",
+   "hort": "6/6"
+  },
+  {
+   "t": 178.24,
+   "e": 181.96,
+   "text": "Forse volevo salvare qualcosa",
+   "hort": "4/4"
+  },
+  {
+   "t": 181.96,
+   "e": 185.76,
+   "text": "Che stava già cambiando da solo",
+   "hort": "6/6"
+  },
+  {
+   "t": 185.76,
+   "e": 188.5,
+   "text": "E non si può fermare",
+   "hort": "5/5"
+  },
+  {
+   "t": 188.5,
+   "e": 192.02,
+   "text": "Ho paura che quando torniamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 192.02,
+   "e": 195.74,
+   "text": "Tutto sarà diverso per sempre",
+   "hort": "5/5"
+  },
+  {
+   "t": 195.74,
+   "e": 198.64,
+   "text": "E io sarò ancora qui",
+   "hort": "4/5"
+  },
+  {
+   "t": 198.64,
+   "e": 202.24,
+   "text": "Con i biglietti in mano",
+   "hort": "5/5"
+  },
+  {
+   "t": 202.24,
+   "e": 207.48,
+   "text": "Marco ha organizzato tutto",
+   "hort": "4/4"
+  },
+  {
+   "t": 208.14,
+   "e": 211.0,
+   "text": "Marco sa sempre cosa fare",
+   "hort": "5/5"
+  },
+  {
+   "t": 211.0,
+   "e": 216.14,
+   "text": "Ma stanotte Marco non sa",
+   "hort": "5/5"
+  },
+  {
+   "t": 216.14,
+   "e": 221.88,
+   "text": "Perché Luca è così lontano",
+   "hort": "5/5"
+  },
+  {
+   "t": 221.88,
+   "e": 224.68,
+   "text": "Anche qui, anche adesso",
+   "hort": "4/4"
+  },
+  {
+   "t": 224.68,
+   "e": 229.2,
+   "text": "Anche in questa macchina piccola",
+   "hort": "5/5"
+  },
+  {
+   "t": 231.2,
+   "e": 234.7,
+   "text": "Quanto si può essere lontani",
+   "hort": "5/5"
+  },
+  {
+   "t": 234.7,
+   "e": 238.82,
+   "text": "Da qualcuno che conosci da sempre",
+   "hort": "6/6"
+  },
+  {
+   "t": 242.62,
+   "e": 252.24,
+   "text": "Da qualcuno che conosci da sempre...",
+   "hort": "6/6"
+  },
+  {
+   "t": 252.24,
+   "e": 256.44,
+   "text": "Da sempre...",
+   "hort": "2/2"
+  }
+ ]
+}

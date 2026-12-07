@@ -1,25 +1,32 @@
 #!/usr/bin/env python3
 """Biblioteket: artist -> album -> låt, en mapp per nivå.
 
+Allt om en sak ligger i dess mapp. Tecknet visar vem som skriver filen:
+  ✎  du, för hand
+  ⚙  ett skript (namnet står efter)
+
     bibliotek/
       <artist>/
-        artist.json        namn, språk, albumens ordning
-        artist.jpg         porträtt/gruppbild
-        bakgrund.svg/png   artistens videobakgrund (bild.py)
-        bilder/            Nano Banana-bilder (bildsnurra.py);
-                           bilder/<stil>/<album>/<låt>.jpg visas i spelaren
-        songs.md           originaldokumentet med texter och stilrader
+        artist.json        ✎ namn, språk, albumens ordning
+        artist.jpg         ✎ bild på artisten (valfri)
+        bildprompter.md    ✎ handskrivna Nano Banana-prompter
+        rollista/          ⚙ bildsnurra.py: ark för personerna som återkommer i flera album
         <album>/
-          album.json       titel, del, spotifylänk, mapp i drive/, låtarnas ordning
-          omslag.jpg       omslaget (spotify.py hämtar det)
-          bakgrund.svg/png albumets videobakgrund (bild.py)
+          album.json       ✎ titel, del, mapp i drive/, låtarnas ordning (⚙ spotify.py: länk, ordning)
+          scener.json      ✎ bildernas look, albumets egna personer och rekvisita, gruppbild
+          omslag.jpg       ⚙ spotify.py
+          omslag-original.png  omslaget i full storlek, där det finns
+          grupp.jpg        ⚙ bildsnurra.py, med sin prompt i grupp.prompt.txt
+          rollista/        ⚙ bildsnurra.py: ark för albumets egna personer och rekvisita
           <låt>/
-            lat.json       titel, spotifylänk, längd, ljudfil i drive/, stilrad
-            text.txt       låttexten, en sjungen rad per rad
-            tider.json     tider per ord (karaoke.py) – det spelaren läser
-            karaoke/       <id>.lrc .ord.lrc .srt .ass .js
-            granskning/    rapport.txt, granska.md/.json, forslag.txt
-            arbete/        Whispers resultat och luckor.json (går att återskapa)
+            text.txt       ✎ låttexten, en sjungen rad per rad – rätta här
+            lat.json       ✎ titel, ljudfil i drive/, stilrad (⚙ spotify.py: länk, längd)
+            scen.json      ✎ vad låtens bild ska visa
+            bild.jpg       ⚙ bildsnurra.py: det spelaren visar; prompten i bild.prompt.txt
+            tider.json     ⚙ karaoke.py: tider per ord – det spelaren läser
+            karaoke/       ⚙ karaoke.py: <id>.lrc .ord.lrc .srt .ass .js
+            granskning/    ⚙ karaoke.py, granska.py: rapport.txt, granska.md, forslag.txt
+            arbete/        ⚙ karaoke.py, luckor.py: Whispers råresultat (sparas så omkörning går fort)
 
 Mappnamnen är id:n (utan å, ä, ö). Låt-id:n är unika i hela biblioteket,
 så skripten tar bara låtens id. Ljudet ligger kvar i drive/; lat.json pekar dit.
@@ -41,7 +48,7 @@ from pathlib import Path
 
 RIGG = Path(__file__).resolve().parent
 BIBLIOTEK = RIGG / 'bibliotek'
-BILDSTILAR = ('foto', 'gouache', 'riso')   # i den ordning en låts bild letas
+BILDSTILAR = ('foto', 'gouache', 'riso')   # i den ordning en låts bild letas; foto heter bara bild.jpg
 
 
 def las(p: Path) -> dict:
@@ -74,7 +81,6 @@ class Artist:
     id = property(lambda s: s.mapp.name)
     namn = property(lambda s: s.data['namn'])
     bild = property(lambda s: s.mapp / 'artist.jpg')
-    bilder = property(lambda s: s.mapp / 'bilder')
 
     @property
     def album(self) -> list[Album]:
@@ -127,12 +133,10 @@ class Lat:
 
     @property
     def bild(self) -> Path | None:
-        """Låtens bild från artistens bildbank (bildsnurra.py):
-        bilder/<stil>/<album>/<låt>.jpg, foto först."""
-        for stil in BILDSTILAR:
+        """Låtens bild (bildsnurra.py): bild.jpg i låtens mapp, annars en i någon av de andra stilarna."""
+        for stam in ('bild',) + tuple(f'bild-{s}' for s in BILDSTILAR[1:]):
             for ext in ('.jpg', '.png'):
-                p = self.album.artist.bilder / stil / self.album.id / (self.id + ext)
-                if p.is_file():
+                if (p := self.mapp / (stam + ext)).is_file():
                     return p
         return None
 
@@ -217,6 +221,7 @@ def visa():
             print(f'  {al.titel}  [{al.id}, {sp}, {len(al.data.get("latar", []))} låtar]')
             for l in al.latar:
                 status = [s for s, ok in (('tider', l.tider.exists()), ('spotify', bool(l.spotify)),
+                                          ('bild', l.bild is not None),
                                           ('förslag', (l.granskning / 'forslag.txt').exists())) if ok]
                 saknas = '' if l.ljud.exists() else '  LJUDFILEN SAKNAS'
                 print(f'    {l.nr:2}. {l.titel:<36} {l.id:<34} {", ".join(status)}{saknas}')

@@ -1,0 +1,204 @@
+{
+ "titel": "Notte a Bogliasco",
+ "id": "notte-a-bogliasco",
+ "langd": 179.6,
+ "ljud": "drive/Lontano - Alba & Luca/Notte a Bogliasco.wav",
+ "text": "bibliotek/lontano/alba-e-luca/notte-a-bogliasco/text.txt",
+ "luckor": [
+  {
+   "start": 160.7,
+   "slut": 162.22,
+   "tid": "02:40.70",
+   "med_ledtrad": "Oh, oh, oh",
+   "med_ledtrad_sakerhet": 0.61,
+   "utan_ledtrad": "Oh, oh, oh",
+   "utan_ledtrad_sakerhet": 0.61,
+   "rad_fore": "Non so dove andiamo",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 16.1,
+   "e": 20.02,
+   "text": "Una sera di ottobre sopra Bogliasco",
+   "hort": "6/6"
+  },
+  {
+   "t": 20.02,
+   "e": 23.32,
+   "text": "Il mare è nero sotto di noi",
+   "hort": "7/7"
+  },
+  {
+   "t": 23.32,
+   "e": 26.52,
+   "text": "Solo il faro nella notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 26.52,
+   "e": 32.28,
+   "text": "E il suono delle onde lontano",
+   "hort": "5/6"
+  },
+  {
+   "t": 34.6,
+   "e": 38.5,
+   "text": "Non so perché stasera è diverso",
+   "hort": "6/6"
+  },
+  {
+   "t": 38.5,
+   "e": 42.3,
+   "text": "Forse il vino, forse il silenzio",
+   "hort": "6/6"
+  },
+  {
+   "t": 42.3,
+   "e": 45.2,
+   "text": "Ma sento che qualcosa aspetta",
+   "hort": "5/5"
+  },
+  {
+   "t": 45.2,
+   "e": 49.7,
+   "text": "Dietro le parole che non diciamo",
+   "hort": "6/6"
+  },
+  {
+   "t": 49.7,
+   "e": 53.5,
+   "text": "E allora parlo",
+   "hort": "3/3"
+  },
+  {
+   "t": 53.5,
+   "e": 58.28,
+   "text": "Di mia madre, della canzone che cantava",
+   "hort": "7/7"
+  },
+  {
+   "t": 58.28,
+   "e": 62.14,
+   "text": "Che adesso fa male ogni volta",
+   "hort": "6/6"
+  },
+  {
+   "t": 64.86,
+   "e": 67.48,
+   "text": "E io ascolto",
+   "hort": "3/3"
+  },
+  {
+   "t": 67.48,
+   "e": 70.74,
+   "text": "E poi racconto del mio silenzio",
+   "hort": "6/6"
+  },
+  {
+   "t": 70.74,
+   "e": 77.78,
+   "text": "Di chi mi amava e non mi trovava",
+   "hort": "8/8"
+  },
+  {
+   "t": 77.78,
+   "e": 81.9,
+   "text": "Caduta libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 81.9,
+   "e": 85.64,
+   "text": "Non so dove andiamo",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.64,
+   "e": 88.94,
+   "text": "Caduta libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 88.94,
+   "e": 92.66,
+   "text": "Ma la tua mano è nella mia",
+   "hort": "7/7"
+  },
+  {
+   "t": 92.66,
+   "e": 96.7,
+   "text": "E forse non serve sapere",
+   "hort": "5/5"
+  },
+  {
+   "t": 96.8,
+   "e": 99.98,
+   "text": "Forse basta cadere",
+   "hort": "3/3"
+  },
+  {
+   "t": 99.98,
+   "e": 102.88,
+   "text": "Caduta libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 102.88,
+   "e": 109.82,
+   "text": "E non ho più paura di sentire",
+   "hort": "6/7"
+  },
+  {
+   "t": 109.82,
+   "e": 112.1,
+   "text": "Nessuno mi ha mai ascoltata così",
+   "hort": "6/6"
+  },
+  {
+   "t": 112.1,
+   "e": 115.72,
+   "text": "Senza cercare di aggiustare niente",
+   "hort": "5/5"
+  },
+  {
+   "t": 115.72,
+   "e": 119.56,
+   "text": "Nessuno ha mai visto quello che nascondo",
+   "hort": "6/7"
+  },
+  {
+   "t": 119.56,
+   "e": 123.28,
+   "text": "E restato lì lo stesso",
+   "hort": "4/5"
+  },
+  {
+   "t": 123.28,
+   "e": 127.8,
+   "text": "Due persone che smettono",
+   "hort": "4/4"
+  },
+  {
+   "t": 127.8,
+   "e": 131.74,
+   "text": "Di trattenere il respiro",
+   "hort": "4/4"
+  },
+  {
+   "t": 131.74,
+   "e": 135.8,
+   "text": "Caduta libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 138.62,
+   "e": 143.76,
+   "text": "Non so dove andiamo",
+   "hort": "4/4"
+  }
+ ]
+}

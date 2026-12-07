@@ -1,0 +1,311 @@
+{
+ "titel": "Stazione 23:40",
+ "id": "stazione-23-40",
+ "langd": 218.4,
+ "ljud": "drive/Lontano - Andata/Stazione 23_40.wav",
+ "text": "bibliotek/lontano/andata/stazione-23-40/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 9.4,
+   "e": 12.92,
+   "text": "Parcheggiamo sotto le luci bianche",
+   "hort": "5/5"
+  },
+  {
+   "t": 12.92,
+   "e": 16.96,
+   "text": "La macchina fa un rumore e poi tace",
+   "hort": "8/8"
+  },
+  {
+   "t": 16.96,
+   "e": 21.52,
+   "text": "Sono le undici e quaranta di sera",
+   "hort": "7/7"
+  },
+  {
+   "t": 21.52,
+   "e": 25.58,
+   "text": "Non sappiamo ancora dove dormiamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 25.58,
+   "e": 29.92,
+   "text": "Marco va a prendere qualcosa da bere",
+   "hort": "7/7"
+  },
+  {
+   "t": 29.92,
+   "e": 33.98,
+   "text": "Dario cerca una macchina del caffè",
+   "hort": "6/6"
+  },
+  {
+   "t": 34.68,
+   "e": 38.9,
+   "text": "Io resto fuori con le mani in tasca",
+   "hort": "8/8"
+  },
+  {
+   "t": 39.2,
+   "e": 41.14,
+   "text": "L'aria è calda, il cielo è scuro",
+   "hort": "7/7"
+  },
+  {
+   "t": 43.94,
+   "e": 47.0,
+   "text": "C'è qualcuno che telefona",
+   "hort": "4/4"
+  },
+  {
+   "t": 47.0,
+   "e": 51.24,
+   "text": "Si è allontanato un po'",
+   "hort": "5/5"
+  },
+  {
+   "t": 51.4,
+   "e": 55.6,
+   "text": "Non sento le parole",
+   "hort": "4/4"
+  },
+  {
+   "t": 55.6,
+   "e": 58.36,
+   "text": "Ma sento il tono",
+   "hort": "4/4"
+  },
+  {
+   "t": 60.04,
+   "e": 63.94,
+   "text": "Stazione di servizio, 23:40",
+   "hort": "4/4"
+  },
+  {
+   "t": 63.94,
+   "e": 67.98,
+   "text": "Le luci sono troppo forti per quest'ora",
+   "hort": "7/7"
+  },
+  {
+   "t": 68.62,
+   "e": 72.52,
+   "text": "Stazione di servizio, 23:40",
+   "hort": "4/4"
+  },
+  {
+   "t": 72.52,
+   "e": 76.84,
+   "text": "Ognuno è solo per un momento",
+   "hort": "6/6"
+  },
+  {
+   "t": 76.97,
+   "e": 79.12,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 79.12,
+   "e": 83.22,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 86.86,
+   "e": 89.9,
+   "text": "La macchina mangia i soldi di Giulia",
+   "hort": "7/7"
+  },
+  {
+   "t": 89.92,
+   "e": 91.9,
+   "text": "Lei dice \"dai\" e prova un'altra volta",
+   "hort": "6/7"
+  },
+  {
+   "t": 95.06,
+   "e": 98.26,
+   "text": "Alla fine compra qualcosa di sbagliato",
+   "hort": "6/6"
+  },
+  {
+   "t": 98.36,
+   "e": 101.12,
+   "text": "Lo mangia lo stesso, non dice niente",
+   "hort": "7/7"
+  },
+  {
+   "t": 103.1,
+   "e": 105.52,
+   "text": "Luca è ancora al telefono fuori",
+   "hort": "5/6"
+  },
+  {
+   "t": 105.6,
+   "e": 107.52,
+   "text": "Non guarda dalla nostra parte",
+   "hort": "5/5"
+  },
+  {
+   "t": 107.52,
+   "e": 109.98,
+   "text": "Nessuno fa finta di non vedere",
+   "hort": "6/6"
+  },
+  {
+   "t": 110.36,
+   "e": 112.04,
+   "text": "Ma nessuno chiede niente",
+   "hort": "4/4"
+  },
+  {
+   "t": 112.52,
+   "e": 115.62,
+   "text": "C'è qualcuno che telefona",
+   "hort": "4/4"
+  },
+  {
+   "t": 115.72,
+   "e": 119.76,
+   "text": "Si è allontanato un po'",
+   "hort": "4/5"
+  },
+  {
+   "t": 120.17,
+   "e": 124.14,
+   "text": "Non sento le parole",
+   "hort": "4/4"
+  },
+  {
+   "t": 124.74,
+   "e": 126.88,
+   "text": "Ma sento il tono",
+   "hort": "4/4"
+  },
+  {
+   "t": 128.8,
+   "e": 132.4,
+   "text": "Stazione di servizio, 23:40",
+   "hort": "4/4"
+  },
+  {
+   "t": 132.7,
+   "e": 136.52,
+   "text": "Le luci sono troppo forti per quest'ora",
+   "hort": "7/7"
+  },
+  {
+   "t": 137.16,
+   "e": 141.02,
+   "text": "Stazione di servizio, 23:40",
+   "hort": "4/4"
+  },
+  {
+   "t": 141.8,
+   "e": 145.4,
+   "text": "Ognuno è solo per un momento",
+   "hort": "6/6"
+  },
+  {
+   "t": 145.55,
+   "e": 147.66,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 147.66,
+   "e": 151.82,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 154.32,
+   "e": 158.56,
+   "text": "Un camionista beve il caffè da solo",
+   "hort": "7/7"
+  },
+  {
+   "t": 158.56,
+   "e": 162.16,
+   "text": "Una famiglia dorme in macchina",
+   "hort": "5/5"
+  },
+  {
+   "t": 162.54,
+   "e": 167.38,
+   "text": "Noi siamo in mezzo, non siamo niente",
+   "hort": "7/7"
+  },
+  {
+   "t": 167.38,
+   "e": 171.06,
+   "text": "Solo cinque ragazzi che si fermano",
+   "hort": "6/6"
+  },
+  {
+   "t": 171.06,
+   "e": 175.96,
+   "text": "Luca torna, non spiega niente",
+   "hort": "5/5"
+  },
+  {
+   "t": 175.96,
+   "e": 180.34,
+   "text": "Marco non chiede, io non chiedo",
+   "hort": "6/6"
+  },
+  {
+   "t": 180.34,
+   "e": 183.8,
+   "text": "Sofia lo guarda un secondo",
+   "hort": "4/5"
+  },
+  {
+   "t": 183.8,
+   "e": 188.7,
+   "text": "Poi guarda un'altra parte",
+   "hort": "4/4"
+  },
+  {
+   "t": 188.7,
+   "e": 192.38,
+   "text": "Stazione di servizio, 23:40",
+   "hort": "4/4"
+  },
+  {
+   "t": 192.38,
+   "e": 196.42,
+   "text": "Le luci sono troppo forti per quest'ora",
+   "hort": "7/7"
+  },
+  {
+   "t": 197.48,
+   "e": 200.94,
+   "text": "Stazione di servizio, 23:40",
+   "hort": "4/4"
+  },
+  {
+   "t": 200.94,
+   "e": 205.36,
+   "text": "Ognuno è solo per un momento",
+   "hort": "5/6"
+  },
+  {
+   "t": 205.38,
+   "e": 207.56,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 207.56,
+   "e": 211.84,
+   "text": "E va bene così",
+   "hort": "4/4"
+  }
+ ]
+}

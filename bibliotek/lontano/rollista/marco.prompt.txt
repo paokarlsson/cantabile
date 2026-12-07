@@ -1,0 +1,9 @@
+Marco, 24, Italian. The one who organised the trip and always knows what to do – until he doesn't. Tall and solid, short neat dark hair, light stubble, serious steady eyes, a small frown of responsibility. Wears a navy quarter-zip sweatshirt over a white T-shirt, beige chinos, worn white sneakers, a cheap digital watch. Stands with his arms crossed or carrying bags.
+
+Character reference sheet. The same single person shown four times side by side on a plain warm light-grey background: a head-and-shoulders portrait facing the camera, a three-quarter view, a profile, and a full-body view standing. Face, hair, body and clothes are identical in all four views. Even soft light, the face clearly visible and in sharp focus. No text, no labels, no captions.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: -

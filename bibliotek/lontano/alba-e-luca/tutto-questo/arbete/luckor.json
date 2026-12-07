@@ -1,0 +1,288 @@
+{
+ "titel": "Tutto questo",
+ "id": "tutto-questo",
+ "langd": 212.72,
+ "ljud": "drive/Lontano - Alba & Luca/Tutto questo.wav",
+ "text": "bibliotek/lontano/alba-e-luca/tutto-questo/text.txt",
+ "luckor": [
+  {
+   "start": 192.06,
+   "slut": 211.3,
+   "tid": "03:12.06",
+   "med_ledtrad": "Oh, oh, oh",
+   "med_ledtrad_sakerhet": 0.82,
+   "utan_ledtrad": "Oh, oh, oh, oh, oh, oh",
+   "utan_ledtrad_sakerhet": 0.89,
+   "rad_fore": "Tutto questo è abbastanza",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 15.42,
+   "e": 18.82,
+   "text": "Febbraio, domenica lungo il mare",
+   "hort": "5/5"
+  },
+  {
+   "t": 18.82,
+   "e": 25.62,
+   "text": "Il vento è freddo, il sole è basso",
+   "hort": "8/8"
+  },
+  {
+   "t": 25.62,
+   "e": 29.76,
+   "text": "Parliamo dei nostri errori",
+   "hort": "4/4"
+  },
+  {
+   "t": 29.76,
+   "e": 35.3,
+   "text": "Come se fossero vecchie foto, con un sorriso",
+   "hort": "8/8"
+  },
+  {
+   "t": 36.94,
+   "e": 40.2,
+   "text": "Io che sparivo, tu che sorridevi",
+   "hort": "6/6"
+  },
+  {
+   "t": 40.2,
+   "e": 43.16,
+   "text": "Come se andasse tutto bene",
+   "hort": "5/5"
+  },
+  {
+   "t": 43.16,
+   "e": 46.7,
+   "text": "Lo sappiamo adesso, lo diciamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 46.7,
+   "e": 49.96,
+   "text": "E dirlo è già qualcosa di nuovo",
+   "hort": "6/7"
+  },
+  {
+   "t": 49.96,
+   "e": 54.28,
+   "text": "Non siamo quelli di settembre",
+   "hort": "5/5"
+  },
+  {
+   "t": 54.28,
+   "e": 57.74,
+   "text": "Siamo quelli che sono restati",
+   "hort": "5/5"
+  },
+  {
+   "t": 59.5,
+   "e": 61.58,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 61.76,
+   "e": 65.2,
+   "text": "Il bello e il difficile insieme",
+   "hort": "6/6"
+  },
+  {
+   "t": 65.2,
+   "e": 68.04,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 68.48,
+   "e": 72.16,
+   "text": "La cena fredda e il treno per Nervi",
+   "hort": "8/8"
+  },
+  {
+   "t": 72.16,
+   "e": 75.48,
+   "text": "Le tre settimane senza parlare",
+   "hort": "5/5"
+  },
+  {
+   "t": 75.54,
+   "e": 78.44,
+   "text": "La porta del ristorante",
+   "hort": "4/4"
+  },
+  {
+   "t": 78.44,
+   "e": 81.04,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 81.28,
+   "e": 85.0,
+   "text": "Lo sceglierei un'altra volta",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.32,
+   "e": 91.62,
+   "text": "Mi hai vista costruire muri con il silenzio",
+   "hort": "8/8"
+  },
+  {
+   "t": 91.62,
+   "e": 94.6,
+   "text": "E hai aspettato dall'altra parte",
+   "hort": "5/5"
+  },
+  {
+   "t": 94.6,
+   "e": 97.96,
+   "text": "Mi hai visto fingere che andava tutto bene",
+   "hort": "8/8"
+  },
+  {
+   "t": 97.96,
+   "e": 101.32,
+   "text": "E sei rimasta a guardare",
+   "hort": "5/5"
+  },
+  {
+   "t": 101.32,
+   "e": 104.84,
+   "text": "Non siamo facili, non lo saremo mai",
+   "hort": "7/7"
+  },
+  {
+   "t": 104.84,
+   "e": 109.54,
+   "text": "Ma facile non era quello che cercavo",
+   "hort": "7/7"
+  },
+  {
+   "t": 111.4,
+   "e": 113.36,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 113.56,
+   "e": 116.9,
+   "text": "Il bello e il difficile insieme",
+   "hort": "6/6"
+  },
+  {
+   "t": 116.9,
+   "e": 119.84,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 120.64,
+   "e": 123.4,
+   "text": "I messaggi che non ho mandato",
+   "hort": "6/6"
+  },
+  {
+   "t": 123.4,
+   "e": 127.1,
+   "text": "Le parole che non hai detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 127.34,
+   "e": 129.44,
+   "text": "La panchina a Boccadasse",
+   "hort": "4/4"
+  },
+  {
+   "t": 130.24,
+   "e": 132.72,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 132.98,
+   "e": 136.82,
+   "text": "Lo sceglierei un'altra volta",
+   "hort": "4/4"
+  },
+  {
+   "t": 136.82,
+   "e": 141.0,
+   "text": "(Alba) Ho ancora paura",
+   "hort": "3/4"
+  },
+  {
+   "t": 141.0,
+   "e": 144.02,
+   "text": "(Luca) Ho ancora paura",
+   "hort": "3/4"
+  },
+  {
+   "t": 144.02,
+   "e": 148.74,
+   "text": "(Together) Ma non di te, di perderti",
+   "hort": "6/7"
+  },
+  {
+   "t": 148.74,
+   "e": 155.6,
+   "text": "E quella è una paura che voglio tenere",
+   "hort": "8/8"
+  },
+  {
+   "t": 155.6,
+   "e": 158.58,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 158.76,
+   "e": 162.06,
+   "text": "Non ho bisogno che sia perfetto",
+   "hort": "6/6"
+  },
+  {
+   "t": 162.06,
+   "e": 164.9,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 164.9,
+   "e": 168.58,
+   "text": "Ho bisogno che sia vero",
+   "hort": "5/5"
+  },
+  {
+   "t": 168.94,
+   "e": 172.22,
+   "text": "Il caffè e il tè la mattina",
+   "hort": "6/7"
+  },
+  {
+   "t": 172.22,
+   "e": 175.26,
+   "text": "Il silenzio che non fa più male",
+   "hort": "7/7"
+  },
+  {
+   "t": 175.26,
+   "e": 177.82,
+   "text": "Tutto questo",
+   "hort": "2/2"
+  },
+  {
+   "t": 177.82,
+   "e": 181.98,
+   "text": "Tutto questo è abbastanza",
+   "hort": "4/4"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+The attached image is a scene from this album. Make a reference sheet of exactly Luca's restaurant in it – same shape, colours and details – and show its other sides consistently. Ignore the people and any lettering.
+
+Location reference sheet of this restaurant, the same place shown four times in a 2x2 grid: the room seen from the street door looking toward the kitchen pass, the room seen from the kitchen pass looking toward the glass door, a closer view of the small table beside the pass, and the street front from outside with the window and green door. Furniture, colours and layout identical in every view. Even soft light, no people, no text, no labels.
+
+Luca's restaurant is a small, plain trattoria in a narrow street in Nervi near the sea: one long narrow room, about ten small wooden tables with white cloths and bentwood chairs, whitewashed walls with a pale sea-green band along the bottom, a worn terracotta floor, a short wooden bar by the door, an open kitchen pass at the back under one warm hanging lamp, and a glass street door in a dark green frame. No sign, no lettering.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: le-prime-parole.jpg

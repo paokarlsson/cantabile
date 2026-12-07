@@ -1,0 +1,180 @@
+{
+ "titel": "Telefono muto",
+ "id": "telefono-muto",
+ "langd": 174.36,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Telefono muto.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/telefono-muto/text.txt",
+ "luckor": [
+  {
+   "start": 171.5,
+   "slut": 174.1,
+   "tid": "02:51.50",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.79,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.78,
+   "rad_fore": "Quando vieni?",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 18.22,
+   "e": 20.46,
+   "text": "Buonasera, città",
+   "hort": "2/2"
+  },
+  {
+   "t": 20.46,
+   "e": 24.66,
+   "text": "La strada è fredda e io sono stanco",
+   "hort": "8/8"
+  },
+  {
+   "t": 24.66,
+   "e": 28.82,
+   "text": "Il telefono non parla",
+   "hort": "4/4"
+  },
+  {
+   "t": 30.16,
+   "e": 32.76,
+   "text": "Tu non vieni",
+   "hort": "3/3"
+  },
+  {
+   "t": 32.88,
+   "e": 36.28,
+   "text": "Fa freddo qui",
+   "hort": "3/3"
+  },
+  {
+   "t": 36.28,
+   "e": 40.7,
+   "text": "Le persone vanno, ma io non vado",
+   "hort": "7/7"
+  },
+  {
+   "t": 40.7,
+   "e": 44.44,
+   "text": "Sono qui. Sono solo",
+   "hort": "4/4"
+  },
+  {
+   "t": 47.8,
+   "e": 52.12,
+   "text": "Quando vieni? Quando vieni?",
+   "hort": "4/4"
+  },
+  {
+   "t": 52.12,
+   "e": 56.18,
+   "text": "Io sono qui, anche questa sera",
+   "hort": "6/6"
+  },
+  {
+   "t": 56.18,
+   "e": 60.18,
+   "text": "Quando vieni, quando vieni?",
+   "hort": "4/4"
+  },
+  {
+   "t": 60.18,
+   "e": 64.14,
+   "text": "La città è grande e io sono piccolo",
+   "hort": "7/8"
+  },
+  {
+   "t": 64.14,
+   "e": 68.22,
+   "text": "Quando vieni, quando vieni?",
+   "hort": "4/4"
+  },
+  {
+   "t": 68.22,
+   "e": 71.98,
+   "text": "Il giorno va, la sera viene",
+   "hort": "6/6"
+  },
+  {
+   "t": 87.32,
+   "e": 89.2,
+   "text": "Ho il tuo numero",
+   "hort": "4/4"
+  },
+  {
+   "t": 89.52,
+   "e": 93.22,
+   "text": "Ma non parlo. Non è facile",
+   "hort": "6/6"
+  },
+  {
+   "t": 95.36,
+   "e": 98.02,
+   "text": "Tu sei lì, io sono qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 98.24,
+   "e": 101.28,
+   "text": "Anche lui capisce, non è facile",
+   "hort": "6/6"
+  },
+  {
+   "t": 103.92,
+   "e": 107.5,
+   "text": "Quando vieni, quando vieni?",
+   "hort": "4/4"
+  },
+  {
+   "t": 107.72,
+   "e": 111.44,
+   "text": "La città è grande e io sono piccolo",
+   "hort": "7/8"
+  },
+  {
+   "t": 111.44,
+   "e": 115.58,
+   "text": "Quando vieni, quando vieni?",
+   "hort": "4/4"
+  },
+  {
+   "t": 115.58,
+   "e": 119.48,
+   "text": "Il giorno va, la sera viene",
+   "hort": "6/6"
+  },
+  {
+   "t": 119.48,
+   "e": 122.7,
+   "text": "Uno, due, tre, quattro, cinque",
+   "hort": "5/5"
+  },
+  {
+   "t": 122.7,
+   "e": 126.32,
+   "text": "Quanti giorni? Non capisco",
+   "hort": "4/4"
+  },
+  {
+   "t": 126.32,
+   "e": 130.38,
+   "text": "Vieni. Per favore, vieni",
+   "hort": "4/4"
+  },
+  {
+   "t": 137.88,
+   "e": 140.68,
+   "text": "Quando vieni?",
+   "hort": "2/2"
+  },
+  {
+   "t": 142.6,
+   "e": 144.72,
+   "text": "Quando vieni?",
+   "hort": "2/2"
+  }
+ ]
+}

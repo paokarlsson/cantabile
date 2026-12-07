@@ -1,0 +1,227 @@
+{
+ "titel": "Qualcosa nell'aria",
+ "id": "qualcosa-nellaria",
+ "langd": 224.52,
+ "ljud": "drive/Lontano - Alba & Luca/Qualcosa nell_aria.wav",
+ "text": "bibliotek/lontano/alba-e-luca/qualcosa-nellaria/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 10.28,
+   "e": 14.9,
+   "text": "Giovedì mattina, il mercato di Nervi",
+   "hort": "6/6"
+  },
+  {
+   "t": 14.9,
+   "e": 18.32,
+   "text": "Una donna che guarda i libri",
+   "hort": "6/6"
+  },
+  {
+   "t": 18.32,
+   "e": 23.16,
+   "text": "Ha aperto una pagina e l'ha portata al viso",
+   "hort": "9/9"
+  },
+  {
+   "t": 23.16,
+   "e": 28.48,
+   "text": "Non so perché, ma ho sorriso",
+   "hort": "6/6"
+  },
+  {
+   "t": 28.48,
+   "e": 30.8,
+   "text": "Non so il suo nome",
+   "hort": "5/5"
+  },
+  {
+   "t": 31.12,
+   "e": 33.46,
+   "text": "Non so la sua voce",
+   "hort": "5/5"
+  },
+  {
+   "t": 33.46,
+   "e": 37.88,
+   "text": "Ma quella scena non va via",
+   "hort": "6/6"
+  },
+  {
+   "t": 37.88,
+   "e": 41.14,
+   "text": "Qualcosa nell'aria",
+   "hort": "2/2"
+  },
+  {
+   "t": 41.14,
+   "e": 45.2,
+   "text": "Qualcosa che non ha un nome ancora",
+   "hort": "7/7"
+  },
+  {
+   "t": 48.4,
+   "e": 50.92,
+   "text": "Qualcosa nell'aria",
+   "hort": "2/2"
+  },
+  {
+   "t": 50.92,
+   "e": 54.8,
+   "text": "Come il sole prima della sera",
+   "hort": "6/6"
+  },
+  {
+   "t": 58.48,
+   "e": 64.14,
+   "text": "Non è amore, non lo so cos'è",
+   "hort": "7/7"
+  },
+  {
+   "t": 67.34,
+   "e": 74.98,
+   "text": "Ma penso a te, e non ti conosco",
+   "hort": "8/8"
+  },
+  {
+   "t": 76.92,
+   "e": 82.28,
+   "text": "Quella sera in cucina ho bruciato il riso",
+   "hort": "8/8"
+  },
+  {
+   "t": 82.28,
+   "e": 86.86,
+   "text": "Il mio collega ha chiesto, che è successo?",
+   "hort": "8/8"
+  },
+  {
+   "t": 86.86,
+   "e": 92.12,
+   "text": "Non ho una risposta, solo un'immagine",
+   "hort": "6/6"
+  },
+  {
+   "t": 92.12,
+   "e": 96.72,
+   "text": "Una donna, un libro, e un sorriso",
+   "hort": "7/7"
+  },
+  {
+   "t": 96.72,
+   "e": 101.18,
+   "text": "Torno al mercato il giovedì dopo",
+   "hort": "6/6"
+  },
+  {
+   "t": 101.18,
+   "e": 103.58,
+   "text": "E il giovedì dopo ancora",
+   "hort": "4/5"
+  },
+  {
+   "t": 104.2,
+   "e": 107.44,
+   "text": "Ma lei non c'è",
+   "hort": "4/4"
+  },
+  {
+   "t": 107.44,
+   "e": 111.88,
+   "text": "Qualcosa nell'aria",
+   "hort": "2/2"
+  },
+  {
+   "t": 112.14,
+   "e": 117.32,
+   "text": "Qualcosa che non ha un nome ancora",
+   "hort": "7/7"
+  },
+  {
+   "t": 117.32,
+   "e": 121.28,
+   "text": "Qualcosa nell'aria",
+   "hort": "2/2"
+  },
+  {
+   "t": 121.28,
+   "e": 125.44,
+   "text": "Come il sole prima della sera",
+   "hort": "6/6"
+  },
+  {
+   "t": 128.02,
+   "e": 134.34,
+   "text": "Non è amore, non lo so cos'è",
+   "hort": "7/7"
+  },
+  {
+   "t": 137.36,
+   "e": 145.1,
+   "text": "Ma penso a te, e non ti conosco",
+   "hort": "8/8"
+  },
+  {
+   "t": 147.08,
+   "e": 151.08,
+   "text": "Tre settimane, e poi una sera",
+   "hort": "6/6"
+  },
+  {
+   "t": 151.08,
+   "e": 156.06,
+   "text": "Entra nel mio ristorante",
+   "hort": "4/4"
+  },
+  {
+   "t": 156.06,
+   "e": 161.04,
+   "text": "Con un libro sotto il braccio",
+   "hort": "6/6"
+  },
+  {
+   "t": 161.04,
+   "e": 166.5,
+   "text": "E io dimentico tutto il resto",
+   "hort": "6/6"
+  },
+  {
+   "t": 169.02,
+   "e": 171.7,
+   "text": "Qualcosa nell'aria",
+   "hort": "2/2"
+  },
+  {
+   "t": 171.7,
+   "e": 176.34,
+   "text": "Qualcosa che adesso ha un posto",
+   "hort": "6/6"
+  },
+  {
+   "t": 178.6,
+   "e": 181.26,
+   "text": "Qualcosa nell'aria",
+   "hort": "2/2"
+  },
+  {
+   "t": 181.26,
+   "e": 185.46,
+   "text": "Come il sole quando arriva l'ora",
+   "hort": "6/6"
+  },
+  {
+   "t": 187.62,
+   "e": 194.76,
+   "text": "Forse non è amore, non ancora",
+   "hort": "6/6"
+  },
+  {
+   "t": 197.4,
+   "e": 204.88,
+   "text": "Ma sei qui, e il mondo è diverso",
+   "hort": "8/8"
+  }
+ ]
+}

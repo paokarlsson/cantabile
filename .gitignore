@@ -1,14 +1,17 @@
-# Ljudet: stort, och ska aldrig ut på nätet. lat.json pekar hit.
-drive/
+# Allt är med i git utom ljudet och det som byggs.
 
-# Går att återskapa
+# Ljudet: stort, och ska aldrig ut på nätet. lat.json pekar på det i drive/.
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+*.aif
+*.aiff
+*.ogg
+*.opus
+
+# Byggs om av sig självt
 __pycache__/
 *.pyc
-bibliotek/**/arbete/
-loggar/
 _site/
-
-# Lokalt: säkerhetskopian och bilder som ersatts
-.sakerhetskopia/
-bibliotek/**/bilder/arkiv/
-ut/

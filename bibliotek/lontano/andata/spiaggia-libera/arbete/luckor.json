@@ -1,0 +1,372 @@
+{
+ "titel": "Spiaggia libera",
+ "id": "spiaggia-libera",
+ "langd": 199.12,
+ "ljud": "drive/Lontano - Andata/Spiaggia libera.wav",
+ "text": "bibliotek/lontano/andata/spiaggia-libera/text.txt",
+ "luckor": [
+  {
+   "start": 196.16,
+   "slut": 197.84,
+   "tid": "03:16.16",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.73,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.76,
+   "rad_fore": "Basta questo...",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 5.7,
+   "e": 8.44,
+   "text": "Non è la spiaggia delle fotografie",
+   "hort": "6/6"
+  },
+  {
+   "t": 8.44,
+   "e": 11.54,
+   "text": "Non è quella dei depliant del turismo",
+   "hort": "7/7"
+  },
+  {
+   "t": 12.22,
+   "e": 14.16,
+   "text": "C'è un chiosco che vende granite",
+   "hort": "6/6"
+  },
+  {
+   "t": 14.16,
+   "e": 17.06,
+   "text": "E ombrelloni troppo vicini",
+   "hort": "4/4"
+  },
+  {
+   "t": 17.06,
+   "e": 19.56,
+   "text": "Una famiglia mangia accanto a noi",
+   "hort": "6/6"
+  },
+  {
+   "t": 19.56,
+   "e": 22.54,
+   "text": "Un bambino piange, poi smette",
+   "hort": "5/5"
+  },
+  {
+   "t": 22.54,
+   "e": 24.9,
+   "text": "La sabbia non è bianca, è normale",
+   "hort": "7/7"
+  },
+  {
+   "t": 24.9,
+   "e": 27.22,
+   "text": "E il mare è uguale lo stesso",
+   "hort": "7/7"
+  },
+  {
+   "t": 27.22,
+   "e": 30.78,
+   "text": "Non abbiamo scelto il posto migliore",
+   "hort": "6/6"
+  },
+  {
+   "t": 30.78,
+   "e": 33.64,
+   "text": "Abbiamo scelto il posto libero",
+   "hort": "5/5"
+  },
+  {
+   "t": 33.64,
+   "e": 34.98,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 35.24,
+   "e": 37.8,
+   "text": "Va bene così",
+   "hort": "3/3"
+  },
+  {
+   "t": 37.8,
+   "e": 40.72,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 40.72,
+   "e": 43.8,
+   "text": "Non c'è niente di speciale",
+   "hort": "5/5"
+  },
+  {
+   "t": 43.8,
+   "e": 46.28,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 46.28,
+   "e": 48.74,
+   "text": "E siamo tutti qui lo stesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 48.74,
+   "e": 52.0,
+   "text": "Il sole scalda uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 52.38,
+   "e": 54.72,
+   "text": "L'acqua è fredda uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 54.72,
+   "e": 57.16,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 57.16,
+   "e": 60.1,
+   "text": "E per oggi basta questo",
+   "hort": "5/5"
+  },
+  {
+   "t": 60.1,
+   "e": 63.54,
+   "text": "Dario dorme già sulla sabbia",
+   "hort": "5/5"
+  },
+  {
+   "t": 63.54,
+   "e": 66.3,
+   "text": "Con la maglietta sulla faccia",
+   "hort": "5/5"
+  },
+  {
+   "t": 66.3,
+   "e": 69.22,
+   "text": "Giulia e Sofia sono in acqua",
+   "hort": "6/6"
+  },
+  {
+   "t": 69.22,
+   "e": 72.2,
+   "text": "Ridono di qualcosa che non sento",
+   "hort": "6/6"
+  },
+  {
+   "t": 72.2,
+   "e": 74.24,
+   "text": "Marco sta leggendo qualcosa",
+   "hort": "4/4"
+  },
+  {
+   "t": 74.24,
+   "e": 77.36,
+   "text": "O forse fa finta di leggere",
+   "hort": "5/6"
+  },
+  {
+   "t": 77.36,
+   "e": 79.7,
+   "text": "Luca è seduto vicino a me",
+   "hort": "6/6"
+  },
+  {
+   "t": 79.7,
+   "e": 82.68,
+   "text": "Non parliamo, ma è diverso da prima",
+   "hort": "7/7"
+  },
+  {
+   "t": 82.68,
+   "e": 85.68,
+   "text": "Non abbiamo scelto il posto migliore",
+   "hort": "6/6"
+  },
+  {
+   "t": 85.7,
+   "e": 88.58,
+   "text": "Abbiamo scelto il posto libero",
+   "hort": "5/5"
+  },
+  {
+   "t": 88.58,
+   "e": 89.96,
+   "text": "E va bene così",
+   "hort": "4/4"
+  },
+  {
+   "t": 90.26,
+   "e": 92.8,
+   "text": "Va bene così",
+   "hort": "3/3"
+  },
+  {
+   "t": 92.8,
+   "e": 95.74,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 95.74,
+   "e": 98.78,
+   "text": "Non c'è niente di speciale",
+   "hort": "5/5"
+  },
+  {
+   "t": 98.78,
+   "e": 101.26,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 101.26,
+   "e": 103.68,
+   "text": "E siamo tutti qui lo stesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 103.68,
+   "e": 106.94,
+   "text": "Il sole scalda uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 107.34,
+   "e": 109.66,
+   "text": "L'acqua è fredda uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 109.66,
+   "e": 112.18,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 112.18,
+   "e": 114.88,
+   "text": "E per oggi basta questo",
+   "hort": "5/5"
+  },
+  {
+   "t": 114.88,
+   "e": 118.82,
+   "text": "Ho pensato che volevo qualcosa di più bello",
+   "hort": "8/8"
+  },
+  {
+   "t": 118.82,
+   "e": 121.06,
+   "text": "Una spiaggia in una cartolina",
+   "hort": "5/5"
+  },
+  {
+   "t": 121.06,
+   "e": 124.56,
+   "text": "Invece sono qui con i piedi nella sabbia normale",
+   "hort": "9/9"
+  },
+  {
+   "t": 125.18,
+   "e": 129.92,
+   "text": "E non mi manca niente di preciso",
+   "hort": "7/7"
+  },
+  {
+   "t": 131.7,
+   "e": 135.38,
+   "text": "La gente intorno non ci conosce",
+   "hort": "6/6"
+  },
+  {
+   "t": 135.38,
+   "e": 138.14,
+   "text": "Non sa cosa è successo ieri",
+   "hort": "6/6"
+  },
+  {
+   "t": 138.14,
+   "e": 141.98,
+   "text": "Per loro siamo solo cinque ragazzi",
+   "hort": "6/6"
+  },
+  {
+   "t": 141.98,
+   "e": 147.88,
+   "text": "E forse è la cosa più bella",
+   "hort": "7/7"
+  },
+  {
+   "t": 147.88,
+   "e": 151.82,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 151.82,
+   "e": 154.84,
+   "text": "Non c'è niente di speciale",
+   "hort": "5/5"
+  },
+  {
+   "t": 154.84,
+   "e": 157.38,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 157.38,
+   "e": 159.98,
+   "text": "E siamo tutti qui lo stesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 159.98,
+   "e": 163.24,
+   "text": "Il sole scalda uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 163.4,
+   "e": 166.0,
+   "text": "L'acqua è fredda uguale",
+   "hort": "4/4"
+  },
+  {
+   "t": 166.0,
+   "e": 168.4,
+   "text": "Spiaggia libera",
+   "hort": "2/2"
+  },
+  {
+   "t": 168.4,
+   "e": 171.38,
+   "text": "E per oggi basta questo",
+   "hort": "5/5"
+  },
+  {
+   "t": 175.96,
+   "e": 178.1,
+   "text": "Basta questo...",
+   "hort": "2/2"
+  },
+  {
+   "t": 187.08,
+   "e": 189.06,
+   "text": "Basta questo...",
+   "hort": "2/2"
+  }
+ ]
+}

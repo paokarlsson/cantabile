@@ -1,0 +1,11 @@
+Six in the morning in winter, still dark, under the high iron-and-glass roof of a big city railway station. A long, cold, almost empty platform; a regional train waits with its doors open and its windows lit. Near the platform edge one traveller, a shoulder bag at his feet, holds a paper cup of coffee in both hands, steam rising, looking down the tracks toward the dark opening at the end of the roof. A tiny coffee kiosk far behind him is the only warm light.
+
+The way of seeing: everything is seen from a little too far away. People are small in the frame, often from behind or in profile, with a lot of space around them – sky, road, sea, empty pavement. Ordinary, unglamorous Italian places, nothing staged or touristy. Somewhere in the image there is one small warm light. Wistful, quiet, tender, a little funny. Cinematic 16:9 framing: the main subject and the horizon sit in the upper two thirds, and the bottom of the image is a simple, uncluttered surface (road, water, floor, tabletop, pavement) where song lyrics will later be placed. No readable text anywhere: signs, labels and screens are blank or blurred. No logos.
+
+The album's look, taken from its cover: where the scene allows, a moonlit night on the southern Italian coast, a full moon breaking through heavy torn clouds and laying a silver path on dark water. Deep ink-blue, slate-teal and near-black dominate, against warm amber and rust-red: old weathered brick and plaster walls, arched doorways, a seafront road along a low wall, a small town stacked on a dark cliff. The small warm lights are amber windows and street lamps, doubled in wet asphalt and still water. In daylight the colours stay cool, muted and slightly desaturated. Nostalgic, cinematic, a little lonely.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: -

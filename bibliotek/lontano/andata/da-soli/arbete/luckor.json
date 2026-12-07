@@ -1,0 +1,485 @@
+{
+ "titel": "Da soli",
+ "id": "da-soli",
+ "langd": 287.96,
+ "ljud": "drive/Lontano - Andata/Da soli.wav",
+ "text": "bibliotek/lontano/andata/da-soli/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 3.0,
+   "e": 6.16,
+   "text": "Cammino in una strada che non conosco",
+   "hort": "7/7"
+  },
+  {
+   "t": 6.16,
+   "e": 9.5,
+   "text": "Non so il nome, non importa",
+   "hort": "6/6"
+  },
+  {
+   "t": 9.5,
+   "e": 12.94,
+   "text": "Guardo i negozi senza entrare",
+   "hort": "5/5"
+  },
+  {
+   "t": 12.94,
+   "e": 17.68,
+   "text": "Guardo la gente senza vederla",
+   "hort": "5/5"
+  },
+  {
+   "t": 17.68,
+   "e": 20.62,
+   "text": "Ho il telefono in tasca",
+   "hort": "5/5"
+  },
+  {
+   "t": 20.62,
+   "e": 22.98,
+   "text": "Non lo prendo",
+   "hort": "3/3"
+  },
+  {
+   "t": 22.98,
+   "e": 25.56,
+   "text": "Non so cosa scrivere",
+   "hort": "4/4"
+  },
+  {
+   "t": 25.56,
+   "e": 30.84,
+   "text": "Non so a chi",
+   "hort": "4/4"
+  },
+  {
+   "t": 30.84,
+   "e": 36.98,
+   "text": "Ho trovato una panchina vicino a una chiesa",
+   "hort": "7/8"
+  },
+  {
+   "t": 36.98,
+   "e": 40.06,
+   "text": "Mi sono seduto per un'ora",
+   "hort": "5/5"
+  },
+  {
+   "t": 40.06,
+   "e": 42.98,
+   "text": "Non ho fatto niente",
+   "hort": "4/4"
+  },
+  {
+   "t": 42.98,
+   "e": 46.02,
+   "text": "Non ho pensato a niente di preciso",
+   "hort": "7/7"
+  },
+  {
+   "t": 46.02,
+   "e": 50.44,
+   "text": "A volte è più facile",
+   "hort": "5/5"
+  },
+  {
+   "t": 50.44,
+   "e": 53.8,
+   "text": "Stare da soli tra gli sconosciuti",
+   "hort": "6/6"
+  },
+  {
+   "t": 54.9,
+   "e": 56.86,
+   "text": "Che stare in silenzio",
+   "hort": "4/4"
+  },
+  {
+   "t": 56.86,
+   "e": 61.72,
+   "text": "Con qualcuno che conosci",
+   "hort": "4/4"
+  },
+  {
+   "t": 63.52,
+   "e": 66.48,
+   "text": "Siamo nella stessa città",
+   "hort": "4/4"
+  },
+  {
+   "t": 66.48,
+   "e": 70.02,
+   "text": "Siamo a pochi chilometri",
+   "hort": "4/4"
+  },
+  {
+   "t": 71.04,
+   "e": 73.38,
+   "text": "Siamo ancora in cinque",
+   "hort": "4/4"
+  },
+  {
+   "t": 73.54,
+   "e": 74.58,
+   "text": "Ma oggi no",
+   "hort": "3/3"
+  },
+  {
+   "t": 74.74,
+   "e": 76.48,
+   "text": "Oggi no",
+   "hort": "2/2"
+  },
+  {
+   "t": 78.86,
+   "e": 80.78,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 80.78,
+   "e": 83.86,
+   "text": "Ognuno nella sua direzione",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.74,
+   "e": 88.22,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 88.22,
+   "e": 91.54,
+   "text": "In una città che non è nostra",
+   "hort": "7/7"
+  },
+  {
+   "t": 91.54,
+   "e": 95.62,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 95.62,
+   "e": 98.62,
+   "text": "Non è una punizione",
+   "hort": "4/4"
+  },
+  {
+   "t": 100.46,
+   "e": 103.02,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 103.02,
+   "e": 106.2,
+   "text": "È solo quello che serve adesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 106.2,
+   "e": 110.34,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 111.34,
+   "e": 114.84,
+   "text": "Ho comprato qualcosa in un mercato",
+   "hort": "6/6"
+  },
+  {
+   "t": 114.98,
+   "e": 117.16,
+   "text": "Non so perché, non mi serviva",
+   "hort": "6/6"
+  },
+  {
+   "t": 118.3,
+   "e": 121.3,
+   "text": "L'ho tenuto in mano per un po'",
+   "hort": "7/7"
+  },
+  {
+   "t": 121.3,
+   "e": 124.94,
+   "text": "Poi l'ho messo in borsa",
+   "hort": "5/5"
+  },
+  {
+   "t": 126.52,
+   "e": 128.86,
+   "text": "Ho pensato a casa",
+   "hort": "4/4"
+  },
+  {
+   "t": 129.18,
+   "e": 131.98,
+   "text": "Non con nostalgia",
+   "hort": "3/3"
+  },
+  {
+   "t": 133.98,
+   "e": 136.8,
+   "text": "Solo come a un posto",
+   "hort": "5/5"
+  },
+  {
+   "t": 136.8,
+   "e": 139.3,
+   "text": "Che esiste ancora",
+   "hort": "3/3"
+  },
+  {
+   "t": 140.74,
+   "e": 144.14,
+   "text": "Li ho visti andare ognuno per la sua strada",
+   "hort": "8/9"
+  },
+  {
+   "t": 144.14,
+   "e": 145.92,
+   "text": "E non ho detto niente",
+   "hort": "5/5"
+  },
+  {
+   "t": 145.92,
+   "e": 149.48,
+   "text": "A volte il gruppo ha bisogno di rompersi",
+   "hort": "8/8"
+  },
+  {
+   "t": 149.48,
+   "e": 153.94,
+   "text": "Per capire se vuole restare insieme",
+   "hort": "6/6"
+  },
+  {
+   "t": 155.44,
+   "e": 158.44,
+   "text": "Ho camminato lungo un fiume",
+   "hort": "5/5"
+  },
+  {
+   "t": 158.46,
+   "e": 160.18,
+   "text": "Ho guardato l'acqua",
+   "hort": "3/3"
+  },
+  {
+   "t": 160.18,
+   "e": 163.52,
+   "text": "Non ho cercato nessuno",
+   "hort": "4/4"
+  },
+  {
+   "t": 163.62,
+   "e": 168.62,
+   "text": "Nessuno ha cercato me",
+   "hort": "4/4"
+  },
+  {
+   "t": 170.62,
+   "e": 173.7,
+   "text": "Siamo nella stessa città",
+   "hort": "4/4"
+  },
+  {
+   "t": 173.7,
+   "e": 177.18,
+   "text": "Siamo a pochi chilometri",
+   "hort": "4/4"
+  },
+  {
+   "t": 177.18,
+   "e": 180.36,
+   "text": "Siamo ancora in cinque",
+   "hort": "4/4"
+  },
+  {
+   "t": 180.58,
+   "e": 181.52,
+   "text": "Ma oggi no",
+   "hort": "3/3"
+  },
+  {
+   "t": 181.72,
+   "e": 183.36,
+   "text": "Oggi no",
+   "hort": "2/2"
+  },
+  {
+   "t": 185.32,
+   "e": 187.52,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 187.52,
+   "e": 190.6,
+   "text": "Ognuno nella sua direzione",
+   "hort": "4/4"
+  },
+  {
+   "t": 192.62,
+   "e": 194.74,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 194.74,
+   "e": 198.02,
+   "text": "In una città che non è nostra",
+   "hort": "7/7"
+  },
+  {
+   "t": 199.82,
+   "e": 202.04,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 202.04,
+   "e": 205.04,
+   "text": "Non è una punizione",
+   "hort": "4/4"
+  },
+  {
+   "t": 207.02,
+   "e": 209.26,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 209.26,
+   "e": 212.4,
+   "text": "È solo quello che serve adesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 214.24,
+   "e": 216.34,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 216.34,
+   "e": 218.9,
+   "text": "Io non volevo stare da solo",
+   "hort": "6/6"
+  },
+  {
+   "t": 218.9,
+   "e": 222.5,
+   "text": "Ma non sapevo come stare con loro",
+   "hort": "7/7"
+  },
+  {
+   "t": 222.5,
+   "e": 224.94,
+   "text": "Così ho camminato",
+   "hort": "3/3"
+  },
+  {
+   "t": 224.94,
+   "e": 228.86,
+   "text": "Finché non ero più arrabbiato",
+   "hort": "5/5"
+  },
+  {
+   "t": 228.86,
+   "e": 230.56,
+   "text": "Ho trovato un bar",
+   "hort": "4/4"
+  },
+  {
+   "t": 230.8,
+   "e": 231.98,
+   "text": "Ho ordinato qualcosa",
+   "hort": "3/3"
+  },
+  {
+   "t": 233.06,
+   "e": 234.32,
+   "text": "L'uomo dietro al banco",
+   "hort": "4/4"
+  },
+  {
+   "t": 234.32,
+   "e": 239.34,
+   "text": "Non sapeva niente di noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 241.2,
+   "e": 243.36,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 243.36,
+   "e": 246.42,
+   "text": "Ognuno nella sua direzione",
+   "hort": "4/4"
+  },
+  {
+   "t": 248.02,
+   "e": 250.48,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 250.48,
+   "e": 253.66,
+   "text": "In una città che non è nostra",
+   "hort": "7/7"
+  },
+  {
+   "t": 253.66,
+   "e": 257.58,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 257.58,
+   "e": 261.08,
+   "text": "Non è la fine di niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 261.08,
+   "e": 264.72,
+   "text": "Da soli",
+   "hort": "2/2"
+  },
+  {
+   "t": 264.72,
+   "e": 270.1,
+   "text": "È solo oggi",
+   "hort": "3/3"
+  },
+  {
+   "t": 270.1,
+   "e": 273.36,
+   "text": "Solo oggi",
+   "hort": "2/2"
+  },
+  {
+   "t": 278.22,
+   "e": 280.56,
+   "text": "Solo oggi...",
+   "hort": "2/2"
+  },
+  {
+   "t": 283.62,
+   "e": 285.66,
+   "text": "Domani vediamo...",
+   "hort": "2/2"
+  }
+ ]
+}

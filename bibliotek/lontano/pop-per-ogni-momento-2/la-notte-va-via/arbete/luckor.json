@@ -1,0 +1,426 @@
+{
+ "titel": "La notte va via",
+ "id": "la-notte-va-via",
+ "langd": 219.84,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/La notte va via.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/la-notte-va-via/text.txt",
+ "luckor": [
+  {
+   "start": 0.0,
+   "slut": 3.24,
+   "tid": "00:00.00",
+   "med_ledtrad": "Oh -oh -oh,",
+   "med_ledtrad_sakerhet": 0.53,
+   "utan_ledtrad": "",
+   "utan_ledtrad_sakerhet": 0,
+   "rad_fore": null,
+   "rad_efter": "La notte va via",
+   "textord_gissade_har": [
+    "Oh-oh-oh",
+    "Oh-oh-oh"
+   ]
+  },
+  {
+   "start": 4.98,
+   "slut": 16.08,
+   "tid": "00:04.98",
+   "med_ledtrad": "notte va via Oh -oh -oh, la",
+   "med_ledtrad_sakerhet": 0.82,
+   "utan_ledtrad": "La notte avvia",
+   "utan_ledtrad_sakerhet": 0.67,
+   "rad_fore": "Oh-oh-oh",
+   "rad_efter": "Oh-oh-oh",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 23.0,
+   "slut": 29.98,
+   "tid": "00:23.00",
+   "med_ledtrad": "Oh -oh -oh, la notte va via 'è",
+   "med_ledtrad_sakerhet": 0.94,
+   "utan_ledtrad": "La notte va via Tu prendi sempre questo auto",
+   "utan_ledtrad_sakerhet": 0.82,
+   "rad_fore": "La notte va via",
+   "rad_efter": "Io il treno delle sei",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  },
+  {
+   "start": 81.56,
+   "slut": 83.3,
+   "tid": "01:21.56",
+   "med_ledtrad": "Oh oh oh,",
+   "med_ledtrad_sakerhet": 0.6,
+   "utan_ledtrad": "Senza noi Oh oh oh Resta qui",
+   "utan_ledtrad_sakerhet": 0.74,
+   "rad_fore": "La città è grande senza noi",
+   "rad_efter": "Ancora un minuto così",
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 0.0,
+   "e": 1.62,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 1.62,
+   "e": 3.24,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 23.0,
+   "e": 25.99,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 191.42,
+   "e": 196.32,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 198.1,
+   "e": 198.72,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 0.0,
+   "e": 1.62,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 1.62,
+   "e": 3.24,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 3.24,
+   "e": 23.0,
+   "text": "La notte va via",
+   "hort": "4/4"
+  },
+  {
+   "t": 23.0,
+   "e": 25.99,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 25.99,
+   "e": 32.34,
+   "text": "Tu prendi sempre questo autobus",
+   "hort": "3/5"
+  },
+  {
+   "t": 32.34,
+   "e": 34.38,
+   "text": "Io il treno delle sei",
+   "hort": "4/5"
+  },
+  {
+   "t": 34.66,
+   "e": 38.24,
+   "text": "Parliamo poco nella sera",
+   "hort": "4/4"
+  },
+  {
+   "t": 38.36,
+   "e": 41.58,
+   "text": "Come due persone nuove",
+   "hort": "4/4"
+  },
+  {
+   "t": 41.76,
+   "e": 45.0,
+   "text": "La piazza è piena di rumore",
+   "hort": "6/6"
+  },
+  {
+   "t": 45.1,
+   "e": 48.12,
+   "text": "Le luci sono già blu",
+   "hort": "5/5"
+  },
+  {
+   "t": 48.12,
+   "e": 51.7,
+   "text": "Io ti guardo nella strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 51.82,
+   "e": 54.6,
+   "text": "Ma non guardi più me",
+   "hort": "5/5"
+  },
+  {
+   "t": 54.6,
+   "e": 58.14,
+   "text": "E il tempo passa piano",
+   "hort": "5/5"
+  },
+  {
+   "t": 58.44,
+   "e": 61.34,
+   "text": "Ma cambia tutto qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 61.34,
+   "e": 64.76,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 64.96,
+   "e": 68.44,
+   "text": "Anche solo questa notte",
+   "hort": "4/4"
+  },
+  {
+   "t": 68.44,
+   "e": 71.44,
+   "text": "Oh-oh-oh, canta con me",
+   "hort": "3/4"
+  },
+  {
+   "t": 71.7,
+   "e": 74.92,
+   "text": "Come prima, io e te",
+   "hort": "5/5"
+  },
+  {
+   "t": 74.92,
+   "e": 78.14,
+   "text": "Oh-oh-oh, non andare via",
+   "hort": "3/4"
+  },
+  {
+   "t": 78.5,
+   "e": 81.56,
+   "text": "La città è grande senza noi",
+   "hort": "6/6"
+  },
+  {
+   "t": 81.56,
+   "e": 84.78,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 84.78,
+   "e": 88.04,
+   "text": "Ancora un minuto così",
+   "hort": "4/4"
+  },
+  {
+   "t": 89.66,
+   "e": 92.98,
+   "text": "La mattina bevo piano",
+   "hort": "4/4"
+  },
+  {
+   "t": 93.64,
+   "e": 96.52,
+   "text": "Un caffè vicino al bar",
+   "hort": "5/5"
+  },
+  {
+   "t": 96.52,
+   "e": 100.14,
+   "text": "Guardo gente alla fermata",
+   "hort": "4/4"
+  },
+  {
+   "t": 100.28,
+   "e": 103.22,
+   "text": "Tutti vanno, tutti via",
+   "hort": "4/4"
+  },
+  {
+   "t": 103.22,
+   "e": 106.86,
+   "text": "Ho la tua vecchia maglietta",
+   "hort": "5/5"
+  },
+  {
+   "t": 106.86,
+   "e": 109.92,
+   "text": "Sopra la sedia da ieri",
+   "hort": "5/5"
+  },
+  {
+   "t": 109.92,
+   "e": 113.2,
+   "text": "Fuori il vento della sera",
+   "hort": "5/5"
+  },
+  {
+   "t": 113.52,
+   "e": 116.24,
+   "text": "Dentro il silenzio qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 116.24,
+   "e": 119.82,
+   "text": "E la musica nel bar",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.82,
+   "e": 123.4,
+   "text": "Parla ancora un po' di noi",
+   "hort": "6/6"
+  },
+  {
+   "t": 123.4,
+   "e": 126.46,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 126.66,
+   "e": 130.16,
+   "text": "Anche solo questa notte",
+   "hort": "4/4"
+  },
+  {
+   "t": 130.16,
+   "e": 133.18,
+   "text": "Oh-oh-oh, canta con me",
+   "hort": "3/4"
+  },
+  {
+   "t": 133.34,
+   "e": 136.5,
+   "text": "Come prima, io e te",
+   "hort": "5/5"
+  },
+  {
+   "t": 136.5,
+   "e": 139.82,
+   "text": "Oh-oh-oh, non andare via",
+   "hort": "3/4"
+  },
+  {
+   "t": 140.1,
+   "e": 143.24,
+   "text": "La città è grande senza noi",
+   "hort": "6/6"
+  },
+  {
+   "t": 143.24,
+   "e": 146.46,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 146.64,
+   "e": 149.4,
+   "text": "Ancora un minuto così",
+   "hort": "4/4"
+  },
+  {
+   "t": 150.74,
+   "e": 153.94,
+   "text": "Forse domani cambia tutto",
+   "hort": "4/4"
+  },
+  {
+   "t": 154.48,
+   "e": 157.2,
+   "text": "La tua strada e anche me",
+   "hort": "6/6"
+  },
+  {
+   "t": 157.2,
+   "e": 161.04,
+   "text": "Ma stanotte sotto queste luci",
+   "hort": "5/5"
+  },
+  {
+   "t": 161.04,
+   "e": 164.54,
+   "text": "Io ti sento ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 164.54,
+   "e": 168.2,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 168.2,
+   "e": 171.4,
+   "text": "Tutta la notte insieme a me",
+   "hort": "6/6"
+  },
+  {
+   "t": 171.4,
+   "e": 174.78,
+   "text": "Oh-oh-oh, non andare",
+   "hort": "2/3"
+  },
+  {
+   "t": 174.78,
+   "e": 178.08,
+   "text": "Sotto il cielo della città",
+   "hort": "5/5"
+  },
+  {
+   "t": 178.08,
+   "e": 181.36,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 181.36,
+   "e": 184.66,
+   "text": "Come tanti giorni fa",
+   "hort": "4/4"
+  },
+  {
+   "t": 184.66,
+   "e": 187.92,
+   "text": "Anche se il tempo corre via",
+   "hort": "6/6"
+  },
+  {
+   "t": 187.92,
+   "e": 191.42,
+   "text": "Io ricordo io e te",
+   "hort": "5/5"
+  },
+  {
+   "t": 191.42,
+   "e": 196.32,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 196.32,
+   "e": 198.1,
+   "text": "La notte va via",
+   "hort": "3/4"
+  },
+  {
+   "t": 198.1,
+   "e": 198.72,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ]
+}

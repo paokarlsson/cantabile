@@ -1,0 +1,347 @@
+{
+ "titel": "Due verità",
+ "id": "due-verita",
+ "langd": 219.6,
+ "ljud": "drive/Lontano - Alba & Luca/Due verità.wav",
+ "text": "bibliotek/lontano/alba-e-luca/due-verita/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 14.72,
+   "e": 19.64,
+   "text": "Ci vediamo sulla panchina a Boccadasse",
+   "hort": "6/6"
+  },
+  {
+   "t": 19.64,
+   "e": 24.88,
+   "text": "Ho portato queste parole per tre settimane",
+   "hort": "7/7"
+  },
+  {
+   "t": 24.88,
+   "e": 27.62,
+   "text": "E adesso pesano troppo",
+   "hort": "4/4"
+  },
+  {
+   "t": 27.62,
+   "e": 32.86,
+   "text": "Giulia, i messaggi, i cuori, \"ci vediamo domani\"",
+   "hort": "8/8"
+  },
+  {
+   "t": 32.94,
+   "e": 35.5,
+   "text": "Mi guarda e finalmente parla",
+   "hort": "5/5"
+  },
+  {
+   "t": 35.58,
+   "e": 39.8,
+   "text": "E io prima mi sento leggero, è solo questo?",
+   "hort": "9/9"
+  },
+  {
+   "t": 40.34,
+   "e": 42.56,
+   "text": "Giulia è come una sorella",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.76,
+   "e": 46.12,
+   "text": "Non c'è niente, non c'è mai stato niente",
+   "hort": "8/8"
+  },
+  {
+   "t": 46.12,
+   "e": 48.22,
+   "text": "Ma poi capisco",
+   "hort": "3/3"
+  },
+  {
+   "t": 48.94,
+   "e": 52.32,
+   "text": "Tre settimane, e non hai detto una parola",
+   "hort": "8/8"
+  },
+  {
+   "t": 52.32,
+   "e": 57.18,
+   "text": "Non ti fidavi abbastanza per chiedere",
+   "hort": "6/6"
+  },
+  {
+   "t": 59.0,
+   "e": 61.4,
+   "text": "E tu non vedevi",
+   "hort": "4/4"
+  },
+  {
+   "t": 61.4,
+   "e": 64.48,
+   "text": "Che stavo sparendo un po' ogni giorno",
+   "hort": "7/7"
+  },
+  {
+   "t": 65.94,
+   "e": 71.74,
+   "text": "Non dovevo chiedere, dovevi vedere",
+   "hort": "5/5"
+  },
+  {
+   "t": 73.5,
+   "e": 75.22,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 75.22,
+   "e": 79.16,
+   "text": "La tua e la mia, e nessuna è sbagliata",
+   "hort": "8/9"
+  },
+  {
+   "t": 79.16,
+   "e": 82.28,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 82.28,
+   "e": 85.82,
+   "text": "Che fanno male allo stesso modo",
+   "hort": "6/6"
+  },
+  {
+   "t": 87.0,
+   "e": 89.62,
+   "text": "Tu dici fiducia",
+   "hort": "3/3"
+  },
+  {
+   "t": 89.62,
+   "e": 91.46,
+   "text": "Io dico attenzione",
+   "hort": "3/3"
+  },
+  {
+   "t": 91.46,
+   "e": 93.04,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 93.7,
+   "e": 99.52,
+   "text": "E in mezzo il silenzio che ci ha portato qui",
+   "hort": "9/10"
+  },
+  {
+   "t": 99.52,
+   "e": 102.88,
+   "text": "Hai ragione, dovevo parlare",
+   "hort": "4/4"
+  },
+  {
+   "t": 102.9,
+   "e": 106.26,
+   "text": "È quello che faccio, mi chiudo, aspetto",
+   "hort": "7/7"
+  },
+  {
+   "t": 106.3,
+   "e": 109.82,
+   "text": "Costruisco una storia nella mia testa",
+   "hort": "6/6"
+  },
+  {
+   "t": 109.82,
+   "e": 112.9,
+   "text": "E quando crolla do la colpa a te",
+   "hort": "8/8"
+  },
+  {
+   "t": 113.7,
+   "e": 116.8,
+   "text": "Hai ragione, dovevo guardare",
+   "hort": "4/4"
+  },
+  {
+   "t": 116.86,
+   "e": 120.3,
+   "text": "È quello che faccio, dico che va tutto bene",
+   "hort": "9/9"
+  },
+  {
+   "t": 120.3,
+   "e": 123.6,
+   "text": "Sorrido, cucino, parlo con tutti",
+   "hort": "5/5"
+  },
+  {
+   "t": 123.6,
+   "e": 126.22,
+   "text": "E non vedo chi ho davanti",
+   "hort": "6/6"
+  },
+  {
+   "t": 126.22,
+   "e": 130.06,
+   "text": "Lo stesso errore da due lati",
+   "hort": "6/6"
+  },
+  {
+   "t": 130.06,
+   "e": 133.64,
+   "text": "La stessa paura con due nomi",
+   "hort": "6/6"
+  },
+  {
+   "t": 133.64,
+   "e": 134.96,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 135.04,
+   "e": 138.7,
+   "text": "La tua e la mia, e nessuna è sbagliata",
+   "hort": "9/9"
+  },
+  {
+   "t": 139.96,
+   "e": 142.0,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 142.0,
+   "e": 145.42,
+   "text": "Che fanno male allo stesso modo",
+   "hort": "6/6"
+  },
+  {
+   "t": 146.68,
+   "e": 149.24,
+   "text": "Tu dici fiducia",
+   "hort": "3/3"
+  },
+  {
+   "t": 149.24,
+   "e": 150.92,
+   "text": "Io dico attenzione",
+   "hort": "3/3"
+  },
+  {
+   "t": 150.92,
+   "e": 152.68,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 152.92,
+   "e": 159.14,
+   "text": "E in mezzo il silenzio che ci ha portato qui",
+   "hort": "9/10"
+  },
+  {
+   "t": 159.14,
+   "e": 162.48,
+   "text": "(Alba) Me ne vado, è la prima volta",
+   "hort": "8/8"
+  },
+  {
+   "t": 162.48,
+   "e": 166.0,
+   "text": "(Luca) Se ne va, è la prima volta",
+   "hort": "8/8"
+  },
+  {
+   "t": 166.0,
+   "e": 169.62,
+   "text": "(Alba) Cammino verso casa e non mi giro",
+   "hort": "8/8"
+  },
+  {
+   "t": 169.62,
+   "e": 173.42,
+   "text": "(Luca) La guardo andare e non la chiamo",
+   "hort": "8/8"
+  },
+  {
+   "t": 173.42,
+   "e": 175.42,
+   "text": "(Together) È la prima volta",
+   "hort": "4/5"
+  },
+  {
+   "t": 175.64,
+   "e": 177.02,
+   "text": "Che fa così male",
+   "hort": "4/4"
+  },
+  {
+   "t": 177.02,
+   "e": 179.12,
+   "text": "Perché è la prima volta",
+   "hort": "5/5"
+  },
+  {
+   "t": 179.3,
+   "e": 181.16,
+   "text": "Che conta davvero",
+   "hort": "3/3"
+  },
+  {
+   "t": 186.14,
+   "e": 187.38,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 187.62,
+   "e": 189.1,
+   "text": "La tua e la mia",
+   "hort": "5/5"
+  },
+  {
+   "t": 189.1,
+   "e": 190.86,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 190.86,
+   "e": 194.04,
+   "text": "E adesso, silenzio",
+   "hort": "3/3"
+  },
+  {
+   "t": 194.62,
+   "e": 196.28,
+   "text": "Nessuno ha vinto",
+   "hort": "3/3"
+  },
+  {
+   "t": 196.44,
+   "e": 198.2,
+   "text": "Nessuno ha perso",
+   "hort": "3/3"
+  },
+  {
+   "t": 198.2,
+   "e": 201.26,
+   "text": "Due verità",
+   "hort": "2/2"
+  },
+  {
+   "t": 201.26,
+   "e": 205.12,
+   "text": "E andiamo via da soli",
+   "hort": "5/5"
+  }
+ ]
+}

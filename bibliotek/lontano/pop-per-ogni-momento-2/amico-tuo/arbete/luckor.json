@@ -1,0 +1,217 @@
+{
+ "titel": "Amico tuo",
+ "id": "amico-tuo",
+ "langd": 177.28,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Amico tuo.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/amico-tuo/text.txt",
+ "luckor": [
+  {
+   "start": 139.42,
+   "slut": 144.28,
+   "tid": "02:19.42",
+   "med_ledtrad": "dove sei? Dove sei?",
+   "med_ledtrad_sakerhet": 1.0,
+   "utan_ledtrad": "Dove sei? Dove sei?",
+   "utan_ledtrad_sakerhet": 0.98,
+   "rad_fore": "Mi chiamo ancora amico tuo",
+   "rad_efter": "Dove sei? Dove sei?",
+   "textord_gissade_har": []
+  },
+  {
+   "start": 176.02,
+   "slut": 177.26,
+   "tid": "02:56.02",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.77,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.74,
+   "rad_fore": "Dove sei?",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 38.18,
+   "e": 44.12,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 48.08,
+   "e": 51.02,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 80.7,
+   "e": 86.98,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 90.52,
+   "e": 93.32,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  }
+ ],
+ "rader": [
+  {
+   "t": 15.04,
+   "e": 16.94,
+   "text": "Tu non sei qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 16.94,
+   "e": 22.24,
+   "text": "La casa è grande, e io sono solo",
+   "hort": "8/8"
+  },
+  {
+   "t": 23.78,
+   "e": 27.66,
+   "text": "Parlo, ma tu non sei qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 30.0,
+   "e": 32.98,
+   "text": "Dove sei, dove sei?",
+   "hort": "4/4"
+  },
+  {
+   "t": 33.5,
+   "e": 38.18,
+   "text": "Io sono qui, ma tu, dove sei?",
+   "hort": "7/7"
+  },
+  {
+   "t": 38.18,
+   "e": 44.12,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 44.12,
+   "e": 48.08,
+   "text": "Mi chiamo ancora amico tuo",
+   "hort": "5/5"
+  },
+  {
+   "t": 48.08,
+   "e": 51.02,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 51.02,
+   "e": 56.02,
+   "text": "Dove sei? Dove sei?",
+   "hort": "4/4"
+  },
+  {
+   "t": 58.16,
+   "e": 61.58,
+   "text": "Ho una penna, ho un libro",
+   "hort": "6/6"
+  },
+  {
+   "t": 61.76,
+   "e": 64.78,
+   "text": "Ho questo giorno, ma non ho te",
+   "hort": "7/7"
+  },
+  {
+   "t": 64.78,
+   "e": 69.28,
+   "text": "La strada è fredda e lunga",
+   "hort": "6/6"
+  },
+  {
+   "t": 72.64,
+   "e": 75.46,
+   "text": "Dove sei, dove sei?",
+   "hort": "4/4"
+  },
+  {
+   "t": 75.9,
+   "e": 80.7,
+   "text": "Io sono qui, ma tu, dove sei?",
+   "hort": "7/7"
+  },
+  {
+   "t": 80.7,
+   "e": 86.98,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 86.98,
+   "e": 90.52,
+   "text": "Mi chiamo ancora amico tuo",
+   "hort": "5/5"
+  },
+  {
+   "t": 90.52,
+   "e": 93.32,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "0/2"
+  },
+  {
+   "t": 93.32,
+   "e": 98.42,
+   "text": "Dove sei? Dove sei?",
+   "hort": "4/4"
+  },
+  {
+   "t": 101.97,
+   "e": 104.92,
+   "text": "Sei a casa? Stai bene?",
+   "hort": "5/5"
+  },
+  {
+   "t": 104.92,
+   "e": 108.2,
+   "text": "Io non capisco",
+   "hort": "3/3"
+  },
+  {
+   "t": 108.2,
+   "e": 112.58,
+   "text": "Solo, dove sei?",
+   "hort": "3/3"
+  },
+  {
+   "t": 112.58,
+   "e": 131.4,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "1/2"
+  },
+  {
+   "t": 131.4,
+   "e": 136.38,
+   "text": "Mi chiamo ancora amico tuo",
+   "hort": "5/5"
+  },
+  {
+   "t": 136.38,
+   "e": 144.28,
+   "text": "Oh-oh, oh-oh,",
+   "hort": "1/2"
+  },
+  {
+   "t": 149.86,
+   "e": 169.2,
+   "text": "Dove sei? Dove sei?",
+   "hort": "4/4"
+  },
+  {
+   "t": 171.06,
+   "e": 172.78,
+   "text": "Dove sei?",
+   "hort": "2/2"
+  }
+ ]
+}

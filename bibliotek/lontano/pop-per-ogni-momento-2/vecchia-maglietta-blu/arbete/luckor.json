@@ -1,0 +1,389 @@
+{
+ "titel": "Vecchia maglietta blu",
+ "id": "vecchia-maglietta-blu",
+ "langd": 213.28,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Vecchia maglietta blu.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/vecchia-maglietta-blu/text.txt",
+ "luckor": [
+  {
+   "start": 0.0,
+   "slut": 3.26,
+   "tid": "00:00.00",
+   "med_ledtrad": "Oh -oh -oh,",
+   "med_ledtrad_sakerhet": 0.51,
+   "utan_ledtrad": "Oh oh oh oh oh",
+   "utan_ledtrad_sakerhet": 0.78,
+   "rad_fore": null,
+   "rad_efter": "Questa notte resta qui",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  },
+  {
+   "start": 6.92,
+   "slut": 22.92,
+   "tid": "00:06.92",
+   "med_ledtrad": "Oh -oh -oh Oh -oh -oh Oh -oh -oh",
+   "med_ledtrad_sakerhet": 0.86,
+   "utan_ledtrad": "Questa notte resta qui",
+   "utan_ledtrad_sakerhet": 0.81,
+   "rad_fore": "Questa notte resta qui",
+   "rad_efter": "Siamo fuori nella piazza",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 0.0,
+   "e": 3.26,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 6.92,
+   "e": 22.92,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 192.44,
+   "e": 199.84,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 204.46,
+   "e": 205.08,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 0.0,
+   "e": 3.26,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 3.46,
+   "e": 6.92,
+   "text": "Questa notte resta qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 6.92,
+   "e": 22.92,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 25.06,
+   "e": 28.4,
+   "text": "Siamo fuori nella piazza",
+   "hort": "4/4"
+  },
+  {
+   "t": 28.4,
+   "e": 31.0,
+   "text": "Con le luci sopra noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 31.0,
+   "e": 34.36,
+   "text": "Tu hai una vecchia maglietta blu",
+   "hort": "6/6"
+  },
+  {
+   "t": 34.36,
+   "e": 37.96,
+   "text": "Io la mia giacca nera",
+   "hort": "5/5"
+  },
+  {
+   "t": 38.36,
+   "e": 40.44,
+   "text": "C'è una musica nel bar",
+   "hort": "5/5"
+  },
+  {
+   "t": 40.44,
+   "e": 43.82,
+   "text": "E tanta gente nella strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 43.82,
+   "e": 46.4,
+   "text": "Tu mi guardi e poi sorridi",
+   "hort": "6/6"
+  },
+  {
+   "t": 46.96,
+   "e": 49.62,
+   "text": "Come sempre, come allora",
+   "hort": "4/4"
+  },
+  {
+   "t": 49.62,
+   "e": 52.64,
+   "text": "E la notte va piano",
+   "hort": "5/5"
+  },
+  {
+   "t": 52.64,
+   "e": 55.68,
+   "text": "Io non voglio andare via",
+   "hort": "5/5"
+  },
+  {
+   "t": 58.4,
+   "e": 60.4,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 60.4,
+   "e": 63.36,
+   "text": "Ancora un momento così",
+   "hort": "4/4"
+  },
+  {
+   "t": 63.36,
+   "e": 66.9,
+   "text": "Con la musica e le luci",
+   "hort": "6/6"
+  },
+  {
+   "t": 66.9,
+   "e": 69.7,
+   "text": "E i nostri amici insieme a noi",
+   "hort": "7/7"
+  },
+  {
+   "t": 69.7,
+   "e": 72.82,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 72.82,
+   "e": 75.72,
+   "text": "Tutta la notte insieme a me",
+   "hort": "6/6"
+  },
+  {
+   "t": 75.72,
+   "e": 79.04,
+   "text": "Io non voglio che finisca",
+   "hort": "5/5"
+  },
+  {
+   "t": 79.04,
+   "e": 83.2,
+   "text": "Questa sera qui con te",
+   "hort": "5/5"
+  },
+  {
+   "t": 86.14,
+   "e": 89.9,
+   "text": "La mattina arriva presto",
+   "hort": "4/4"
+  },
+  {
+   "t": 89.9,
+   "e": 92.56,
+   "text": "Ma nessuno guarda l'ora",
+   "hort": "4/4"
+  },
+  {
+   "t": 93.02,
+   "e": 95.88,
+   "text": "C'è un autobus vicino al ponte",
+   "hort": "6/6"
+  },
+  {
+   "t": 95.88,
+   "e": 98.48,
+   "text": "Ma noi restiamo ancora qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 98.48,
+   "e": 101.7,
+   "text": "Prendo un bicchiere dal tavolo",
+   "hort": "5/5"
+  },
+  {
+   "t": 101.82,
+   "e": 104.28,
+   "text": "Tu mi parli piano piano",
+   "hort": "5/5"
+  },
+  {
+   "t": 104.28,
+   "e": 108.26,
+   "text": "Questa città sembra diversa",
+   "hort": "4/4"
+  },
+  {
+   "t": 108.26,
+   "e": 110.88,
+   "text": "Quando cammino con te",
+   "hort": "4/4"
+  },
+  {
+   "t": 110.88,
+   "e": 113.88,
+   "text": "E il vento della sera",
+   "hort": "5/5"
+  },
+  {
+   "t": 113.88,
+   "e": 116.78,
+   "text": "Porta musica da qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 119.32,
+   "e": 121.52,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 121.74,
+   "e": 124.36,
+   "text": "Ancora un momento così",
+   "hort": "4/4"
+  },
+  {
+   "t": 124.36,
+   "e": 127.86,
+   "text": "Con la musica e le luci",
+   "hort": "6/6"
+  },
+  {
+   "t": 127.86,
+   "e": 130.74,
+   "text": "E i nostri amici insieme a noi",
+   "hort": "7/7"
+  },
+  {
+   "t": 130.74,
+   "e": 133.82,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 133.82,
+   "e": 136.72,
+   "text": "Tutta la notte insieme a me",
+   "hort": "6/6"
+  },
+  {
+   "t": 136.72,
+   "e": 140.02,
+   "text": "Io non voglio che finisca",
+   "hort": "5/5"
+  },
+  {
+   "t": 140.02,
+   "e": 144.12,
+   "text": "Questa sera qui con te",
+   "hort": "5/5"
+  },
+  {
+   "t": 144.12,
+   "e": 147.92,
+   "text": "Forse domani tutto cambia",
+   "hort": "4/4"
+  },
+  {
+   "t": 147.92,
+   "e": 150.16,
+   "text": "La tua strada e anche me",
+   "hort": "6/6"
+  },
+  {
+   "t": 150.16,
+   "e": 153.74,
+   "text": "Ma stanotte nella piazza",
+   "hort": "4/4"
+  },
+  {
+   "t": 153.74,
+   "e": 156.34,
+   "text": "Siamo ancora io e te",
+   "hort": "5/5"
+  },
+  {
+   "t": 156.34,
+   "e": 169.96,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 169.96,
+   "e": 173.16,
+   "text": "Sotto il cielo della città",
+   "hort": "4/5"
+  },
+  {
+   "t": 173.16,
+   "e": 176.54,
+   "text": "Con le luci della notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 176.54,
+   "e": 178.78,
+   "text": "E la musica così",
+   "hort": "4/4"
+  },
+  {
+   "t": 178.78,
+   "e": 182.16,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 182.16,
+   "e": 185.08,
+   "text": "Tutti insieme insieme a me",
+   "hort": "5/5"
+  },
+  {
+   "t": 185.08,
+   "e": 188.32,
+   "text": "Anche quando arriva il giorno",
+   "hort": "5/5"
+  },
+  {
+   "t": 188.32,
+   "e": 192.44,
+   "text": "Io ricordo io e te",
+   "hort": "5/5"
+  },
+  {
+   "t": 192.44,
+   "e": 199.84,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 199.84,
+   "e": 204.46,
+   "text": "Questa notte resta qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 204.46,
+   "e": 205.08,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ]
+}

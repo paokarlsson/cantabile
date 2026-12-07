@@ -1,0 +1,375 @@
+{
+ "titel": "Luci sopra me",
+ "id": "luci-sopra-me",
+ "langd": 192.96,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Luci sopra me.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/luci-sopra-me/text.txt",
+ "luckor": [
+  {
+   "start": 6.5,
+   "slut": 10.0,
+   "tid": "00:06.50",
+   "med_ledtrad": "Oh -oh -oh",
+   "med_ledtrad_sakerhet": 0.46,
+   "utan_ledtrad": "luci sopra me",
+   "utan_ledtrad_sakerhet": 0.86,
+   "rad_fore": "Solo luci sopra me",
+   "rad_efter": "La tua voce non ritorna",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 6.5,
+   "e": 10.0,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 177.1,
+   "e": 181.9,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 183.62,
+   "e": 186.92,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 1.5,
+   "e": 3.92,
+   "text": "Nella notte",
+   "hort": "2/2"
+  },
+  {
+   "t": 3.92,
+   "e": 6.5,
+   "text": "Solo luci sopra me",
+   "hort": "4/4"
+  },
+  {
+   "t": 6.5,
+   "e": 10.0,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 15.62,
+   "e": 20.56,
+   "text": "La tua voce non ritorna",
+   "hort": "5/5"
+  },
+  {
+   "t": 20.56,
+   "e": 23.6,
+   "text": "Nella camera con me",
+   "hort": "4/4"
+  },
+  {
+   "t": 24.58,
+   "e": 26.88,
+   "text": "C'è silenzio sulle scale",
+   "hort": "4/4"
+  },
+  {
+   "t": 26.88,
+   "e": 30.8,
+   "text": "E la pioggia sopra i vetri",
+   "hort": "6/6"
+  },
+  {
+   "t": 30.8,
+   "e": 33.96,
+   "text": "Ogni giorno passa lento",
+   "hort": "4/4"
+  },
+  {
+   "t": 33.96,
+   "e": 36.96,
+   "text": "Come un treno senza fine",
+   "hort": "5/5"
+  },
+  {
+   "t": 36.96,
+   "e": 40.84,
+   "text": "Cerco ancora nelle strade",
+   "hort": "4/4"
+  },
+  {
+   "t": 40.84,
+   "e": 43.7,
+   "text": "Una parte di noi due",
+   "hort": "5/5"
+  },
+  {
+   "t": 43.7,
+   "e": 47.38,
+   "text": "Ma io cammino ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 48.16,
+   "e": 50.4,
+   "text": "Anche senza te",
+   "hort": "3/3"
+  },
+  {
+   "t": 50.4,
+   "e": 54.08,
+   "text": "Oh-oh-oh, dimmi perché",
+   "hort": "2/3"
+  },
+  {
+   "t": 54.08,
+   "e": 57.36,
+   "text": "Il cuore resta qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 57.36,
+   "e": 61.44,
+   "text": "Tra le luci della notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 61.44,
+   "e": 63.9,
+   "text": "E i ricordi dentro me",
+   "hort": "5/5"
+  },
+  {
+   "t": 63.9,
+   "e": 67.42,
+   "text": "Oh-oh-oh, resto così",
+   "hort": "2/3"
+  },
+  {
+   "t": 67.42,
+   "e": 70.98,
+   "text": "Con il vento e la città",
+   "hort": "6/6"
+  },
+  {
+   "t": 70.98,
+   "e": 74.22,
+   "text": "Cerco un senso nelle cose",
+   "hort": "5/5"
+  },
+  {
+   "t": 74.22,
+   "e": 77.48,
+   "text": "Dopo te, dopo noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 77.48,
+   "e": 81.2,
+   "text": "Ho una foto nella borsa",
+   "hort": "5/5"
+  },
+  {
+   "t": 81.2,
+   "e": 84.36,
+   "text": "Con il sole sopra noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 84.36,
+   "e": 87.86,
+   "text": "Tu ridevi senza paura",
+   "hort": "4/4"
+  },
+  {
+   "t": 87.86,
+   "e": 91.58,
+   "text": "Come tutto fosse eterno",
+   "hort": "4/4"
+  },
+  {
+   "t": 91.58,
+   "e": 94.88,
+   "text": "Ora il tempo cambia faccia",
+   "hort": "5/5"
+  },
+  {
+   "t": 94.88,
+   "e": 97.82,
+   "text": "Le persone e anche me",
+   "hort": "5/5"
+  },
+  {
+   "t": 97.82,
+   "e": 101.2,
+   "text": "Ma una parte della vita",
+   "hort": "5/5"
+  },
+  {
+   "t": 101.2,
+   "e": 104.36,
+   "text": "Parla ancora di te",
+   "hort": "4/4"
+  },
+  {
+   "t": 104.36,
+   "e": 107.92,
+   "text": "E io guardo questo cielo",
+   "hort": "5/5"
+  },
+  {
+   "t": 107.92,
+   "e": 111.54,
+   "text": "Per sentirti un po' vicino",
+   "hort": "5/5"
+  },
+  {
+   "t": 111.54,
+   "e": 114.68,
+   "text": "Oh-oh-oh, dimmi perché",
+   "hort": "2/3"
+  },
+  {
+   "t": 114.68,
+   "e": 117.96,
+   "text": "Il cuore resta qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 117.96,
+   "e": 121.84,
+   "text": "Tra le luci della notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 121.84,
+   "e": 124.42,
+   "text": "E i ricordi dentro me",
+   "hort": "3/5"
+  },
+  {
+   "t": 124.42,
+   "e": 127.88,
+   "text": "Oh-oh-oh, resto così",
+   "hort": "2/3"
+  },
+  {
+   "t": 127.88,
+   "e": 131.46,
+   "text": "Con il vento e la città",
+   "hort": "6/6"
+  },
+  {
+   "t": 131.46,
+   "e": 134.6,
+   "text": "Cerco un senso nelle cose",
+   "hort": "5/5"
+  },
+  {
+   "t": 135.02,
+   "e": 137.82,
+   "text": "Dopo te, dopo noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 137.82,
+   "e": 141.56,
+   "text": "Forse un giorno questa strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 141.74,
+   "e": 144.54,
+   "text": "Mi porta via da qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 144.54,
+   "e": 147.92,
+   "text": "Ma stanotte sento ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 148.36,
+   "e": 150.92,
+   "text": "La tua mano sopra me",
+   "hort": "5/5"
+  },
+  {
+   "t": 150.92,
+   "e": 154.5,
+   "text": "Oh-oh-oh, dimmi perché",
+   "hort": "2/3"
+  },
+  {
+   "t": 154.5,
+   "e": 157.6,
+   "text": "La tua luce vive qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 157.6,
+   "e": 161.58,
+   "text": "Dentro tutte queste notti",
+   "hort": "4/4"
+  },
+  {
+   "t": 161.58,
+   "e": 164.06,
+   "text": "Che non passano mai",
+   "hort": "4/4"
+  },
+  {
+   "t": 164.06,
+   "e": 167.64,
+   "text": "Oh-oh-oh, canto così",
+   "hort": "2/3"
+  },
+  {
+   "t": 167.64,
+   "e": 170.92,
+   "text": "Per non perderti davvero",
+   "hort": "4/4"
+  },
+  {
+   "t": 170.92,
+   "e": 174.06,
+   "text": "Anche se non sei con me",
+   "hort": "6/6"
+  },
+  {
+   "t": 174.28,
+   "e": 177.1,
+   "text": "Io ti porto dentro me",
+   "hort": "5/5"
+  },
+  {
+   "t": 177.1,
+   "e": 181.9,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 181.9,
+   "e": 183.62,
+   "text": "Dentro me",
+   "hort": "2/2"
+  },
+  {
+   "t": 183.62,
+   "e": 186.92,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 186.92,
+   "e": 189.18,
+   "text": "Dopo noi",
+   "hort": "2/2"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "titel": "Pizza e pane",
+ "id": "pizza-e-pane",
+ "langd": 154.84,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Pizza e pane.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/pizza-e-pane/text.txt",
+ "luckor": [
+  {
+   "start": 145.62,
+   "slut": 153.94,
+   "tid": "02:25.62",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.83,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.84,
+   "rad_fore": "Noi due",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 15.12,
+   "e": 16.6,
+   "text": "Io e tu",
+   "hort": "3/3"
+  },
+  {
+   "t": 16.6,
+   "e": 18.72,
+   "text": "Noi due",
+   "hort": "2/2"
+  },
+  {
+   "t": 18.72,
+   "e": 22.46,
+   "text": "Un caffè e un tè",
+   "hort": "5/5"
+  },
+  {
+   "t": 22.46,
+   "e": 25.28,
+   "text": "Tu parli, io capisco",
+   "hort": "4/4"
+  },
+  {
+   "t": 25.28,
+   "e": 28.08,
+   "text": "Noi due, stiamo bene",
+   "hort": "4/4"
+  },
+  {
+   "t": 30.06,
+   "e": 31.82,
+   "text": "Tu fai la pizza",
+   "hort": "4/4"
+  },
+  {
+   "t": 32.02,
+   "e": 33.52,
+   "text": "Io faccio il pane",
+   "hort": "4/4"
+  },
+  {
+   "t": 33.52,
+   "e": 35.64,
+   "text": "La casa è calda",
+   "hort": "4/4"
+  },
+  {
+   "t": 35.66,
+   "e": 37.4,
+   "text": "Fa caldo",
+   "hort": "2/2"
+  },
+  {
+   "t": 37.4,
+   "e": 39.28,
+   "text": "Con te, è facile",
+   "hort": "4/4"
+  },
+  {
+   "t": 39.52,
+   "e": 43.66,
+   "text": "Ma quando non sei qui,",
+   "hort": "5/5"
+  },
+  {
+   "t": 43.66,
+   "e": 45.64,
+   "text": "Non è facile",
+   "hort": "3/3"
+  },
+  {
+   "t": 46.02,
+   "e": 49.18,
+   "text": "Non è buono",
+   "hort": "3/3"
+  },
+  {
+   "t": 49.18,
+   "e": 51.76,
+   "text": "Noi due, noi due,",
+   "hort": "4/4"
+  },
+  {
+   "t": 51.76,
+   "e": 55.5,
+   "text": "Io e tu, tu e io",
+   "hort": "6/6"
+  },
+  {
+   "t": 55.5,
+   "e": 59.16,
+   "text": "Noi due, noi due",
+   "hort": "4/4"
+  },
+  {
+   "t": 59.26,
+   "e": 64.06,
+   "text": "È poco, ma è molto",
+   "hort": "5/5"
+  },
+  {
+   "t": 66.5,
+   "e": 68.5,
+   "text": "Io studio",
+   "hort": "2/2"
+  },
+  {
+   "t": 68.7,
+   "e": 70.48,
+   "text": "Tu studi",
+   "hort": "2/2"
+  },
+  {
+   "t": 70.48,
+   "e": 74.34,
+   "text": "La classe è grande, noi siamo piccoli",
+   "hort": "7/7"
+  },
+  {
+   "t": 74.34,
+   "e": 79.52,
+   "text": "Ma noi due, è bello",
+   "hort": "5/5"
+  },
+  {
+   "t": 81.24,
+   "e": 83.88,
+   "text": "Ma quando non sei qui,",
+   "hort": "5/5"
+  },
+  {
+   "t": 83.88,
+   "e": 85.86,
+   "text": "Non è facile",
+   "hort": "3/3"
+  },
+  {
+   "t": 87.38,
+   "e": 89.5,
+   "text": "Non è buono",
+   "hort": "3/3"
+  },
+  {
+   "t": 89.5,
+   "e": 91.96,
+   "text": "Noi due, noi due,",
+   "hort": "4/4"
+  },
+  {
+   "t": 91.96,
+   "e": 95.7,
+   "text": "Io e tu, tu e io",
+   "hort": "6/6"
+  },
+  {
+   "t": 95.7,
+   "e": 99.3,
+   "text": "Noi due, noi due",
+   "hort": "4/4"
+  },
+  {
+   "t": 99.3,
+   "e": 104.28,
+   "text": "È poco, ma è molto",
+   "hort": "5/5"
+  },
+  {
+   "t": 104.28,
+   "e": 106.06,
+   "text": "Un gelato?",
+   "hort": "2/2"
+  },
+  {
+   "t": 106.12,
+   "e": 108.0,
+   "text": "Due gelati",
+   "hort": "2/2"
+  },
+  {
+   "t": 108.22,
+   "e": 111.24,
+   "text": "Uno per te, uno per me",
+   "hort": "6/6"
+  },
+  {
+   "t": 111.26,
+   "e": 111.98,
+   "text": "Noi due",
+   "hort": "2/2"
+  },
+  {
+   "t": 112.22,
+   "e": 115.62,
+   "text": "Solo noi due",
+   "hort": "3/3"
+  },
+  {
+   "t": 132.86,
+   "e": 135.58,
+   "text": "Noi due, noi due,",
+   "hort": "4/4"
+  },
+  {
+   "t": 135.58,
+   "e": 139.34,
+   "text": "Io e tu, tu e io",
+   "hort": "6/6"
+  },
+  {
+   "t": 139.34,
+   "e": 141.26,
+   "text": "Noi due",
+   "hort": "2/2"
+  }
+ ]
+}

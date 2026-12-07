@@ -1,0 +1,15 @@
+The attached images are reference sheets: image 1 is Marco, image 2 is Dario, image 3 is Giulia, image 4 is Sofia, image 5 is Luca, image 6 is the car. Keep each person's face, hair, build and clothes exactly as in their sheet. The car is always this exact car: same body shape, dark blue colour, antenna and tail lights as in its sheet. 
+
+A group photo of the five friends at a motorway rest stop in southern Italy, late afternoon, standing in a loose row in front of the car, all facing the camera at medium distance so every face is clearly visible. Marco has his arms crossed, Dario is mid-laugh with an arm round someone, Giulia holds her phone up, Sofia stands a little apart, Luca looks slightly away. Warm, a bit tired, the end of something.
+
+This is a casting group shot: everyone must be clearly recognisable from their sheet. Exactly five people, each appears once. Exactly one car: the dark blue car from its sheet, and no other cars anywhere in the picture. No text, no logos.
+
+The friends' car is the one on the album cover: a small, dark midnight-blue Italian three-door hatchback from the early 1990s, rounded-boxy shape, worn paint with a dull sheen, a thin black roof antenna, a rear wiper, slim horizontal red tail lights on either side of the hatch, a black plastic rear bumper, a blank white number plate. Dusty and a little dented, far too small for five people and their bags. No badges, no logos, no brand names.
+
+The album's look, taken from its cover: where the scene allows, the hour around dusk or dawn, a soft pastel sky of peach, lilac and dusty blue-grey with long thin clouds. The landscape of central and southern Italy: long straight country roads running to a central vanishing point, rows of dark cypresses, olive trees, hilltop villages with a church tower, a line of soft blue mountains on the horizon. The small warm lights are the car's red tail lights and the yellow windows of distant villages. Even in daylight or at night the colours stay muted and slightly desaturated, with deep blue-black shadows. Calm, still, a little melancholic.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: marco.jpg, dario.jpg, giulia.jpg, sofia.jpg, luca.jpg, bil.jpg

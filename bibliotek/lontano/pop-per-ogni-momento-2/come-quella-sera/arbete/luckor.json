@@ -1,0 +1,401 @@
+{
+ "titel": "Come quella sera",
+ "id": "come-quella-sera",
+ "langd": 204.84,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Come quella sera.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/come-quella-sera/text.txt",
+ "luckor": [
+  {
+   "start": 3.86,
+   "slut": 6.04,
+   "tid": "00:03.86",
+   "med_ledtrad": "Oh -oh -oh,",
+   "med_ledtrad_sakerhet": 0.47,
+   "utan_ledtrad": "Ciao",
+   "utan_ledtrad_sakerhet": 0.34,
+   "rad_fore": null,
+   "rad_efter": "Ancora una volta",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  },
+  {
+   "start": 7.7,
+   "slut": 12.8,
+   "tid": "00:07.70",
+   "med_ledtrad": "Oh -oh -oh,",
+   "med_ledtrad_sakerhet": 1.0,
+   "utan_ledtrad": "Ancora una volta Come un cuore",
+   "utan_ledtrad_sakerhet": 0.71,
+   "rad_fore": "Ancora una volta",
+   "rad_efter": "Come quella sera",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 3.86,
+   "e": 6.04,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 7.7,
+   "e": 12.8,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 188.08,
+   "e": 191.18,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 194.16,
+   "e": 198.94,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 3.86,
+   "e": 6.04,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 6.1,
+   "e": 7.7,
+   "text": "Ancora una volta",
+   "hort": "3/3"
+  },
+  {
+   "t": 7.7,
+   "e": 12.8,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 13.2,
+   "e": 15.56,
+   "text": "Come quella sera",
+   "hort": "3/3"
+  },
+  {
+   "t": 24.62,
+   "e": 27.94,
+   "text": "Corriamo sotto le luci",
+   "hort": "4/4"
+  },
+  {
+   "t": 27.94,
+   "e": 31.62,
+   "text": "Con la musica nei bar",
+   "hort": "5/5"
+  },
+  {
+   "t": 31.62,
+   "e": 35.5,
+   "text": "Tu mi guardi e poi sorridi",
+   "hort": "6/6"
+  },
+  {
+   "t": 35.5,
+   "e": 38.24,
+   "text": "Come un anno fa",
+   "hort": "4/4"
+  },
+  {
+   "t": 38.24,
+   "e": 42.34,
+   "text": "Le strade sono sempre uguali",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.34,
+   "e": 45.34,
+   "text": "Ma noi no, forse no",
+   "hort": "5/5"
+  },
+  {
+   "t": 45.94,
+   "e": 49.22,
+   "text": "C'è qualcosa nel silenzio",
+   "hort": "4/4"
+  },
+  {
+   "t": 49.22,
+   "e": 52.02,
+   "text": "Che non conosco più",
+   "hort": "4/4"
+  },
+  {
+   "t": 52.02,
+   "e": 55.96,
+   "text": "E io voglio ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 55.96,
+   "e": 58.88,
+   "text": "Quella notte insieme a te",
+   "hort": "5/5"
+  },
+  {
+   "t": 58.88,
+   "e": 62.5,
+   "text": "Oh-oh-oh, ancora noi",
+   "hort": "2/3"
+  },
+  {
+   "t": 62.5,
+   "e": 65.82,
+   "text": "Oh-oh-oh, come se",
+   "hort": "2/3"
+  },
+  {
+   "t": 65.82,
+   "e": 69.56,
+   "text": "Il tempo non va via",
+   "hort": "5/5"
+  },
+  {
+   "t": 69.56,
+   "e": 72.84,
+   "text": "E resta qui con me",
+   "hort": "5/5"
+  },
+  {
+   "t": 72.84,
+   "e": 76.24,
+   "text": "Oh-oh-oh, ancora noi",
+   "hort": "2/3"
+  },
+  {
+   "t": 76.6,
+   "e": 79.68,
+   "text": "Corri forte insieme a me",
+   "hort": "5/5"
+  },
+  {
+   "t": 80.2,
+   "e": 83.12,
+   "text": "Anche solo per un momento",
+   "hort": "5/5"
+  },
+  {
+   "t": 83.12,
+   "e": 86.42,
+   "text": "Come quella sera lì",
+   "hort": "4/4"
+  },
+  {
+   "t": 86.42,
+   "e": 90.48,
+   "text": "La tua giacca sopra il tavolo",
+   "hort": "6/6"
+  },
+  {
+   "t": 90.48,
+   "e": 93.34,
+   "text": "Due bicchieri nel café",
+   "hort": "4/4"
+  },
+  {
+   "t": 93.34,
+   "e": 97.1,
+   "text": "Le parole sono poche",
+   "hort": "4/4"
+  },
+  {
+   "t": 97.1,
+   "e": 99.94,
+   "text": "Ma io penso ancora a te",
+   "hort": "6/6"
+  },
+  {
+   "t": 99.94,
+   "e": 103.94,
+   "text": "Prendo il treno della notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 103.94,
+   "e": 107.4,
+   "text": "Guardo fuori senza sonno",
+   "hort": "4/4"
+  },
+  {
+   "t": 107.4,
+   "e": 110.66,
+   "text": "Tutte queste vecchie strade",
+   "hort": "4/4"
+  },
+  {
+   "t": 110.66,
+   "e": 113.58,
+   "text": "Parlano di noi",
+   "hort": "3/3"
+  },
+  {
+   "t": 113.58,
+   "e": 117.38,
+   "text": "E io sento ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 117.38,
+   "e": 120.34,
+   "text": "La tua voce dentro me",
+   "hort": "5/5"
+  },
+  {
+   "t": 120.34,
+   "e": 124.06,
+   "text": "Oh-oh-oh, ancora noi",
+   "hort": "2/3"
+  },
+  {
+   "t": 124.06,
+   "e": 127.34,
+   "text": "Oh-oh-oh, come se",
+   "hort": "2/3"
+  },
+  {
+   "t": 127.34,
+   "e": 130.84,
+   "text": "Il tempo non va via",
+   "hort": "5/5"
+  },
+  {
+   "t": 130.84,
+   "e": 134.22,
+   "text": "E resta qui con me",
+   "hort": "5/5"
+  },
+  {
+   "t": 134.22,
+   "e": 137.6,
+   "text": "Oh-oh-oh, ancora noi",
+   "hort": "2/3"
+  },
+  {
+   "t": 137.6,
+   "e": 140.98,
+   "text": "Corri forte insieme a me",
+   "hort": "5/5"
+  },
+  {
+   "t": 140.98,
+   "e": 144.4,
+   "text": "Anche solo per un momento",
+   "hort": "5/5"
+  },
+  {
+   "t": 144.4,
+   "e": 147.62,
+   "text": "Come quella sera lì",
+   "hort": "4/4"
+  },
+  {
+   "t": 147.62,
+   "e": 150.34,
+   "text": "Forse cambia tutto",
+   "hort": "3/3"
+  },
+  {
+   "t": 150.34,
+   "e": 154.36,
+   "text": "Forse cambi anche tu",
+   "hort": "4/4"
+  },
+  {
+   "t": 154.36,
+   "e": 157.86,
+   "text": "Ma questa notte dentro me",
+   "hort": "5/5"
+  },
+  {
+   "t": 157.86,
+   "e": 160.84,
+   "text": "Non passa mai",
+   "hort": "3/3"
+  },
+  {
+   "t": 160.84,
+   "e": 164.62,
+   "text": "Oh-oh-oh, ancora noi",
+   "hort": "2/3"
+  },
+  {
+   "t": 164.62,
+   "e": 168.02,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 168.4,
+   "e": 171.56,
+   "text": "Anche se domani parte",
+   "hort": "4/4"
+  },
+  {
+   "t": 171.56,
+   "e": 174.64,
+   "text": "Questo treno senza noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 174.64,
+   "e": 178.2,
+   "text": "Oh-oh-oh, ancora noi",
+   "hort": "2/3"
+  },
+  {
+   "t": 178.54,
+   "e": 181.04,
+   "text": "Cantiamo forte così",
+   "hort": "3/3"
+  },
+  {
+   "t": 181.96,
+   "e": 184.9,
+   "text": "Per sentire ancora vivo",
+   "hort": "4/4"
+  },
+  {
+   "t": 184.9,
+   "e": 188.08,
+   "text": "Quel momento lì",
+   "hort": "3/3"
+  },
+  {
+   "t": 188.08,
+   "e": 191.18,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 191.18,
+   "e": 194.16,
+   "text": "Come quella sera",
+   "hort": "3/3"
+  },
+  {
+   "t": 194.16,
+   "e": 198.94,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 198.94,
+   "e": 200.82,
+   "text": "Ancora noi",
+   "hort": "2/2"
+  }
+ ]
+}

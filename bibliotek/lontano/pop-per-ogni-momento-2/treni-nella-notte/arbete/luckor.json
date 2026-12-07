@@ -1,0 +1,367 @@
+{
+ "titel": "Treni nella notte",
+ "id": "treni-nella-notte",
+ "langd": 229.92,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Treni nella notte.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/treni-nella-notte/text.txt",
+ "luckor": [
+  {
+   "start": 226.46,
+   "slut": 229.0,
+   "tid": "03:46.46",
+   "med_ledtrad": "Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.8,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.77,
+   "rad_fore": "Come tanti anni fa",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 12.28,
+   "e": 12.92,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 12.92,
+   "e": 13.56,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 201.5,
+   "e": 210.66,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 12.28,
+   "e": 12.92,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 12.92,
+   "e": 13.56,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 13.56,
+   "e": 17.64,
+   "text": "Le stesse strade",
+   "hort": "3/3"
+  },
+  {
+   "t": 17.64,
+   "e": 23.9,
+   "text": "La stessa città",
+   "hort": "3/3"
+  },
+  {
+   "t": 23.9,
+   "e": 28.92,
+   "text": "Tu avevi una vecchia chitarra",
+   "hort": "5/5"
+  },
+  {
+   "t": 29.98,
+   "e": 32.06,
+   "text": "Io una giacca blu",
+   "hort": "4/4"
+  },
+  {
+   "t": 32.06,
+   "e": 35.72,
+   "text": "Camminavamo fino a notte",
+   "hort": "4/4"
+  },
+  {
+   "t": 35.72,
+   "e": 38.52,
+   "text": "Sempre io e tu",
+   "hort": "4/4"
+  },
+  {
+   "t": 38.86,
+   "e": 41.76,
+   "text": "La piazza piena di rumore",
+   "hort": "5/5"
+  },
+  {
+   "t": 42.4,
+   "e": 44.78,
+   "text": "Le luci sopra noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 45.1,
+   "e": 48.26,
+   "text": "Parlavamo del futuro",
+   "hort": "3/3"
+  },
+  {
+   "t": 48.26,
+   "e": 51.7,
+   "text": "Come ragazzi eroi",
+   "hort": "3/3"
+  },
+  {
+   "t": 53.74,
+   "e": 56.76,
+   "text": "E il tempo passa piano",
+   "hort": "5/5"
+  },
+  {
+   "t": 56.92,
+   "e": 59.66,
+   "text": "Ma io ricordo ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 59.66,
+   "e": 66.28,
+   "text": "Oh-oh-oh, dove sei?",
+   "hort": "2/3"
+  },
+  {
+   "t": 66.62,
+   "e": 69.36,
+   "text": "Amico mio, perché",
+   "hort": "3/3"
+  },
+  {
+   "t": 69.36,
+   "e": 72.64,
+   "text": "Gli anni vanno via così",
+   "hort": "5/5"
+  },
+  {
+   "t": 72.64,
+   "e": 75.8,
+   "text": "Come treni nella notte",
+   "hort": "4/4"
+  },
+  {
+   "t": 75.8,
+   "e": 79.34,
+   "text": "Oh-oh-oh, canta con me",
+   "hort": "3/4"
+  },
+  {
+   "t": 79.34,
+   "e": 82.6,
+   "text": "Come facevamo noi",
+   "hort": "3/3"
+  },
+  {
+   "t": 82.6,
+   "e": 85.34,
+   "text": "Sotto questo cielo grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.34,
+   "e": 88.92,
+   "text": "Che conosce ancora i nostri nomi",
+   "hort": "6/6"
+  },
+  {
+   "t": 91.0,
+   "e": 93.78,
+   "text": "Ora lavori ogni giorno",
+   "hort": "4/4"
+  },
+  {
+   "t": 93.78,
+   "e": 97.26,
+   "text": "In una città lontana",
+   "hort": "4/4"
+  },
+  {
+   "t": 97.26,
+   "e": 100.98,
+   "text": "Io ritorno qualche volta",
+   "hort": "4/4"
+  },
+  {
+   "t": 100.98,
+   "e": 103.32,
+   "text": "Ma non cambia questa strada",
+   "hort": "5/5"
+  },
+  {
+   "t": 104.18,
+   "e": 107.28,
+   "text": "C'è un vecchio bar vicino al ponte",
+   "hort": "7/7"
+  },
+  {
+   "t": 107.34,
+   "e": 110.5,
+   "text": "Con le sedie tutte fuori",
+   "hort": "5/5"
+  },
+  {
+   "t": 110.5,
+   "e": 113.6,
+   "text": "E la musica di allora",
+   "hort": "5/5"
+  },
+  {
+   "t": 114.06,
+   "e": 116.66,
+   "text": "Dentro gli stessi muri",
+   "hort": "4/4"
+  },
+  {
+   "t": 118.8,
+   "e": 121.94,
+   "text": "E la notte porta ancora",
+   "hort": "5/5"
+  },
+  {
+   "t": 122.46,
+   "e": 125.12,
+   "text": "Quelle voci fino a me",
+   "hort": "5/5"
+  },
+  {
+   "t": 125.12,
+   "e": 133.18,
+   "text": "Oh-oh-oh, dove sei?",
+   "hort": "2/3"
+  },
+  {
+   "t": 133.6,
+   "e": 136.22,
+   "text": "Amico mio, perché",
+   "hort": "3/3"
+  },
+  {
+   "t": 136.22,
+   "e": 139.58,
+   "text": "Gli anni vanno via così",
+   "hort": "5/5"
+  },
+  {
+   "t": 139.74,
+   "e": 142.74,
+   "text": "Come treni nella notte",
+   "hort": "4/4"
+  },
+  {
+   "t": 142.74,
+   "e": 146.24,
+   "text": "Oh-oh-oh, canta con me",
+   "hort": "3/4"
+  },
+  {
+   "t": 146.44,
+   "e": 149.56,
+   "text": "Come facevamo noi",
+   "hort": "3/3"
+  },
+  {
+   "t": 149.56,
+   "e": 152.28,
+   "text": "Sotto questo cielo grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 152.28,
+   "e": 155.84,
+   "text": "Che conosce ancora i nostri nomi",
+   "hort": "6/6"
+  },
+  {
+   "t": 155.84,
+   "e": 159.58,
+   "text": "Forse il tempo cambia tutto",
+   "hort": "5/5"
+  },
+  {
+   "t": 159.94,
+   "e": 162.68,
+   "text": "Le persone e le città",
+   "hort": "5/5"
+  },
+  {
+   "t": 162.68,
+   "e": 166.54,
+   "text": "Ma alcune sere dentro il cuore",
+   "hort": "6/6"
+  },
+  {
+   "t": 166.54,
+   "e": 169.14,
+   "text": "Non finiscono mai",
+   "hort": "3/3"
+  },
+  {
+   "t": 176.04,
+   "e": 178.88,
+   "text": "Oh-oh-oh, resta qui",
+   "hort": "2/3"
+  },
+  {
+   "t": 179.08,
+   "e": 181.86,
+   "text": "Ancora un momento",
+   "hort": "3/3"
+  },
+  {
+   "t": 181.86,
+   "e": 185.24,
+   "text": "Cantiamo forte nella notte",
+   "hort": "4/4"
+  },
+  {
+   "t": 185.24,
+   "e": 188.26,
+   "text": "Come tanti anni fa",
+   "hort": "4/4"
+  },
+  {
+   "t": 189.02,
+   "e": 191.94,
+   "text": "Oh-oh-oh, io e te",
+   "hort": "3/4"
+  },
+  {
+   "t": 192.18,
+   "e": 195.26,
+   "text": "Con la luna sopra noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 195.26,
+   "e": 198.04,
+   "text": "E le strade della vita",
+   "hort": "5/5"
+  },
+  {
+   "t": 198.04,
+   "e": 201.5,
+   "text": "Che ritornano da noi",
+   "hort": "4/4"
+  },
+  {
+   "t": 201.5,
+   "e": 210.66,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 210.66,
+   "e": 214.16,
+   "text": "Come tanti anni fa",
+   "hort": "4/4"
+  }
+ ]
+}

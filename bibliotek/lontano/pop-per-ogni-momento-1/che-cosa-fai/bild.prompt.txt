@@ -1,0 +1,11 @@
+A warm June evening outside the closed iron gate of an old liceo in a Roman neighbourhood, ten years after. Seen from across the street: three former classmates meeting again, about thirty now – a man with a small child asleep on his shoulders, a woman holding a pushchair, and a third man shaking her hand too politely, as if they had never met. Swifts in a golden sky, a scooter parked by the school wall.
+
+The way of seeing: everything is seen from a little too far away. People are small in the frame, often from behind or in profile, with a lot of space around them – sky, road, sea, empty pavement. Ordinary, unglamorous Italian places, nothing staged or touristy. Somewhere in the image there is one small warm light. Wistful, quiet, tender, a little funny. Cinematic 16:9 framing: the main subject and the horizon sit in the upper two thirds, and the bottom of the image is a simple, uncluttered surface (road, water, floor, tabletop, pavement) where song lyrics will later be placed. No readable text anywhere: signs, labels and screens are blank or blurred. No logos.
+
+The album's look, taken from its cover: where the scene allows, the hour just after sunset or late evening after rain, under heavy charcoal clouds torn open by a last ember-orange glow on the horizon. Rome: long straight streets of tall ochre and faded oxblood palazzi with peeling plaster, wet cobblestones mirroring every lamp, small cars along the kerb, an old black scooter against a wall, a great dome far off. The small warm lights are amber street lamps and their long reflections. Palette of near-black, burnt orange, deep red and warm gold; even in daylight the colours stay warm, dark and grainy. Romantic, a little lonely.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: -

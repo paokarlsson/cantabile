@@ -1,0 +1,324 @@
+{
+ "titel": "Siamo tornati",
+ "id": "siamo-tornati",
+ "langd": 216.44,
+ "ljud": "drive/Lontano - Andata/Siamo tornati.wav",
+ "text": "bibliotek/lontano/andata/siamo-tornati/text.txt",
+ "luckor": [
+  {
+   "start": 196.9,
+   "slut": 205.68,
+   "tid": "03:16.90",
+   "med_ledtrad": "Cinque Cinque Cinque",
+   "med_ledtrad_sakerhet": 0.82,
+   "utan_ledtrad": "Cinque Cinque Cinque",
+   "utan_ledtrad_sakerhet": 0.84,
+   "rad_fore": "Siamo tornati...",
+   "rad_efter": "Cinque...",
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 5.52,
+   "e": 8.74,
+   "text": "Cinque zaini sul cemento",
+   "hort": "3/4"
+  },
+  {
+   "t": 8.74,
+   "e": 12.14,
+   "text": "Cinque persone stanche",
+   "hort": "3/3"
+  },
+  {
+   "t": 12.14,
+   "e": 15.22,
+   "text": "Lo stesso parcheggio di prima",
+   "hort": "5/5"
+  },
+  {
+   "t": 15.22,
+   "e": 18.94,
+   "text": "Ma non è la stessa mattina",
+   "hort": "6/6"
+  },
+  {
+   "t": 18.94,
+   "e": 22.38,
+   "text": "Allora non sapevamo ancora",
+   "hort": "4/4"
+  },
+  {
+   "t": 22.38,
+   "e": 26.34,
+   "text": "Adesso sappiamo troppo",
+   "hort": "3/3"
+  },
+  {
+   "t": 26.34,
+   "e": 29.9,
+   "text": "O forse la quantità è uguale",
+   "hort": "6/6"
+  },
+  {
+   "t": 29.9,
+   "e": 33.28,
+   "text": "Solo il tipo è diverso",
+   "hort": "5/5"
+  },
+  {
+   "t": 35.06,
+   "e": 36.8,
+   "text": "C'è qualcosa che è cambiato",
+   "hort": "5/5"
+  },
+  {
+   "t": 36.8,
+   "e": 40.84,
+   "text": "Non so dire cosa esattamente",
+   "hort": "5/5"
+  },
+  {
+   "t": 41.32,
+   "e": 43.94,
+   "text": "Forse è solo stanchezza",
+   "hort": "4/4"
+  },
+  {
+   "t": 43.94,
+   "e": 47.52,
+   "text": "Forse è qualcosa di più",
+   "hort": "5/5"
+  },
+  {
+   "t": 47.52,
+   "e": 51.82,
+   "text": "Siamo in cinque in questa macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 51.82,
+   "e": 55.3,
+   "text": "Siamo in cinque e non si parla",
+   "hort": "7/7"
+  },
+  {
+   "t": 56.06,
+   "e": 58.76,
+   "text": "L'Italia è lunga, il cielo è grigio",
+   "hort": "7/7"
+  },
+  {
+   "t": 58.76,
+   "e": 64.36,
+   "text": "Siamo tornati, siamo tornati",
+   "hort": "4/4"
+  },
+  {
+   "t": 66.42,
+   "e": 70.22,
+   "text": "Marco scarica le cose in silenzio",
+   "hort": "6/6"
+  },
+  {
+   "t": 70.22,
+   "e": 73.64,
+   "text": "Come le aveva caricate all'inizio",
+   "hort": "5/5"
+  },
+  {
+   "t": 73.64,
+   "e": 77.28,
+   "text": "Luca lo aiuta senza che glielo chieda",
+   "hort": "7/7"
+  },
+  {
+   "t": 77.28,
+   "e": 80.7,
+   "text": "È una cosa piccola, ma la vedo",
+   "hort": "6/7"
+  },
+  {
+   "t": 80.7,
+   "e": 83.26,
+   "text": "Giulia ha già il telefono in mano",
+   "hort": "7/7"
+  },
+  {
+   "t": 83.26,
+   "e": 87.0,
+   "text": "Dario abbraccia tutti e due volte",
+   "hort": "6/6"
+  },
+  {
+   "t": 87.0,
+   "e": 90.08,
+   "text": "Sofia aspetta per ultima",
+   "hort": "4/4"
+  },
+  {
+   "t": 90.12,
+   "e": 94.12,
+   "text": "Mi guarda e non dice niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 94.8,
+   "e": 96.84,
+   "text": "C'è qualcosa che è cambiato",
+   "hort": "5/5"
+  },
+  {
+   "t": 97.14,
+   "e": 100.82,
+   "text": "Non so dire cosa esattamente",
+   "hort": "5/5"
+  },
+  {
+   "t": 100.82,
+   "e": 103.96,
+   "text": "Forse è solo stanchezza",
+   "hort": "4/4"
+  },
+  {
+   "t": 104.1,
+   "e": 107.56,
+   "text": "Forse è qualcosa di più",
+   "hort": "5/5"
+  },
+  {
+   "t": 107.56,
+   "e": 111.96,
+   "text": "Siamo in cinque in questa macchina",
+   "hort": "5/6"
+  },
+  {
+   "t": 112.04,
+   "e": 115.32,
+   "text": "Siamo in cinque e non si parla",
+   "hort": "7/7"
+  },
+  {
+   "t": 116.06,
+   "e": 118.82,
+   "text": "L'Italia è lunga, il cielo è grigio",
+   "hort": "7/7"
+  },
+  {
+   "t": 118.84,
+   "e": 124.44,
+   "text": "Siamo tornati, siamo tornati",
+   "hort": "4/4"
+  },
+  {
+   "t": 126.66,
+   "e": 130.36,
+   "text": "Non siamo arrivati in Sicilia",
+   "hort": "5/5"
+  },
+  {
+   "t": 130.62,
+   "e": 133.74,
+   "text": "Non è andata come pensavamo",
+   "hort": "5/5"
+  },
+  {
+   "t": 133.74,
+   "e": 136.96,
+   "text": "Non è andata male",
+   "hort": "4/4"
+  },
+  {
+   "t": 137.92,
+   "e": 140.26,
+   "text": "È andata",
+   "hort": "2/2"
+  },
+  {
+   "t": 140.26,
+   "e": 143.68,
+   "text": "Abbiamo litigato e ci siamo cercati",
+   "hort": "6/6"
+  },
+  {
+   "t": 143.8,
+   "e": 147.06,
+   "text": "Abbiamo riso in posti brutti",
+   "hort": "5/5"
+  },
+  {
+   "t": 147.06,
+   "e": 151.32,
+   "text": "Abbiamo detto cose vere alle tre di notte",
+   "hort": "8/8"
+  },
+  {
+   "t": 151.38,
+   "e": 154.9,
+   "text": "Abbiamo guardato foto sbagliate",
+   "hort": "4/4"
+  },
+  {
+   "t": 154.9,
+   "e": 157.88,
+   "text": "E adesso siamo di nuovo qui",
+   "hort": "6/6"
+  },
+  {
+   "t": 158.14,
+   "e": 161.72,
+   "text": "Sullo stesso asfalto di prima",
+   "hort": "5/5"
+  },
+  {
+   "t": 161.72,
+   "e": 165.28,
+   "text": "Con qualcosa dentro che non c'era",
+   "hort": "6/6"
+  },
+  {
+   "t": 165.28,
+   "e": 168.08,
+   "text": "E non so ancora come si chiama",
+   "hort": "7/7"
+  },
+  {
+   "t": 168.08,
+   "e": 171.88,
+   "text": "Siamo in cinque in questa macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 171.88,
+   "e": 175.28,
+   "text": "Siamo in cinque e non si parla",
+   "hort": "7/7"
+  },
+  {
+   "t": 176.1,
+   "e": 178.76,
+   "text": "L'Italia è lunga, il cielo è grigio",
+   "hort": "7/7"
+  },
+  {
+   "t": 178.76,
+   "e": 184.5,
+   "text": "Siamo tornati, siamo tornati",
+   "hort": "4/4"
+  },
+  {
+   "t": 192.24,
+   "e": 195.02,
+   "text": "Siamo tornati...",
+   "hort": "2/2"
+  },
+  {
+   "t": 207.88,
+   "e": 209.28,
+   "text": "Cinque...",
+   "hort": "1/1"
+  }
+ ]
+}

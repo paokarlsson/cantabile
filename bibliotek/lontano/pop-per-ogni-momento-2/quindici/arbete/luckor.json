@@ -1,0 +1,304 @@
+{
+ "titel": "Quindici",
+ "id": "quindici",
+ "langd": 168.24,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Quindici.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/quindici/text.txt",
+ "luckor": [
+  {
+   "start": 141.74,
+   "slut": 167.16,
+   "tid": "02:21.74",
+   "med_ledtrad": "15 15 Grazie a tutti.",
+   "med_ledtrad_sakerhet": 0.81,
+   "utan_ledtrad": "Quindi c 'è Quindi c 'è",
+   "utan_ledtrad_sakerhet": 0.77,
+   "rad_fore": "E poi?",
+   "rad_efter": null,
+   "textord_gissade_har": [
+    "Quindici",
+    "Quindici"
+   ]
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 141.74,
+   "e": 145.62,
+   "text": "Quindici",
+   "hort": "0/1"
+  },
+  {
+   "t": 145.62,
+   "e": 167.16,
+   "text": "Quindici",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 18.72,
+   "e": 19.46,
+   "text": "Zero",
+   "hort": "1/1"
+  },
+  {
+   "t": 19.48,
+   "e": 20.7,
+   "text": "Io non sono qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 20.7,
+   "e": 24.68,
+   "text": "Undici, dodici, tredici",
+   "hort": "3/3"
+  },
+  {
+   "t": 24.68,
+   "e": 27.22,
+   "text": "Quanti anni?",
+   "hort": "2/2"
+  },
+  {
+   "t": 27.3,
+   "e": 28.34,
+   "text": "Non capisco",
+   "hort": "2/2"
+  },
+  {
+   "t": 30.0,
+   "e": 30.74,
+   "text": "Quante persone?",
+   "hort": "2/2"
+  },
+  {
+   "t": 30.74,
+   "e": 32.02,
+   "text": "Non capisco",
+   "hort": "2/2"
+  },
+  {
+   "t": 32.24,
+   "e": 35.2,
+   "text": "Quattordici, quindici, sedici",
+   "hort": "3/3"
+  },
+  {
+   "t": 35.2,
+   "e": 37.4,
+   "text": "La scuola è grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 37.64,
+   "e": 39.32,
+   "text": "La classe è fredda",
+   "hort": "4/4"
+  },
+  {
+   "t": 39.36,
+   "e": 40.12,
+   "text": "Io studio",
+   "hort": "2/2"
+  },
+  {
+   "t": 40.2,
+   "e": 41.14,
+   "text": "Tu studi",
+   "hort": "2/2"
+  },
+  {
+   "t": 41.14,
+   "e": 41.98,
+   "text": "Non è facile",
+   "hort": "3/3"
+  },
+  {
+   "t": 41.98,
+   "e": 45.38,
+   "text": "La vita costa molto",
+   "hort": "4/4"
+  },
+  {
+   "t": 45.92,
+   "e": 50.18,
+   "text": "Diciassette, diciotto, diciannove",
+   "hort": "3/3"
+  },
+  {
+   "t": 50.18,
+   "e": 51.88,
+   "text": "E poi?",
+   "hort": "2/2"
+  },
+  {
+   "t": 52.18,
+   "e": 53.76,
+   "text": "E poi?",
+   "hort": "2/2"
+  },
+  {
+   "t": 55.04,
+   "e": 56.5,
+   "text": "Quindici anni",
+   "hort": "2/2"
+  },
+  {
+   "t": 56.72,
+   "e": 58.9,
+   "text": "Io ho quindici anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 58.9,
+   "e": 60.12,
+   "text": "Quindici anni",
+   "hort": "2/2"
+  },
+  {
+   "t": 60.46,
+   "e": 62.52,
+   "text": "Tu hai quindici anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 62.52,
+   "e": 65.5,
+   "text": "Non ho venti anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 65.92,
+   "e": 69.62,
+   "text": "Solo quindici",
+   "hort": "2/2"
+  },
+  {
+   "t": 76.92,
+   "e": 78.48,
+   "text": "Quante amiche?",
+   "hort": "2/2"
+  },
+  {
+   "t": 78.62,
+   "e": 79.7,
+   "text": "Due, tre",
+   "hort": "2/2"
+  },
+  {
+   "t": 79.7,
+   "e": 81.92,
+   "text": "Quante persone?",
+   "hort": "2/2"
+  },
+  {
+   "t": 82.24,
+   "e": 82.9,
+   "text": "Poche",
+   "hort": "1/1"
+  },
+  {
+   "t": 83.76,
+   "e": 85.22,
+   "text": "La città è grande",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.42,
+   "e": 87.0,
+   "text": "Noi siamo piccoli",
+   "hort": "3/3"
+  },
+  {
+   "t": 87.0,
+   "e": 91.6,
+   "text": "Undici, dodici, tredici, e poi venti",
+   "hort": "6/6"
+  },
+  {
+   "t": 91.6,
+   "e": 92.96,
+   "text": "Quindici anni",
+   "hort": "2/2"
+  },
+  {
+   "t": 92.96,
+   "e": 95.38,
+   "text": "Io ho quindici anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 95.38,
+   "e": 96.66,
+   "text": "Quindici anni",
+   "hort": "2/2"
+  },
+  {
+   "t": 96.66,
+   "e": 98.96,
+   "text": "Tu hai quindici anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 98.96,
+   "e": 101.9,
+   "text": "Non ho venti anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 101.9,
+   "e": 105.98,
+   "text": "Solo quindici",
+   "hort": "2/2"
+  },
+  {
+   "t": 116.94,
+   "e": 119.52,
+   "text": "Zero, uno, due, tre, quattro",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.52,
+   "e": 122.14,
+   "text": "Cinque, sei, sette, otto, nove, dieci",
+   "hort": "6/6"
+  },
+  {
+   "t": 122.14,
+   "e": 126.02,
+   "text": "Undici, dodici, tredici, quattordici",
+   "hort": "4/4"
+  },
+  {
+   "t": 126.02,
+   "e": 128.6,
+   "text": "Quindici, sedici, diciassette",
+   "hort": "3/3"
+  },
+  {
+   "t": 128.7,
+   "e": 131.34,
+   "text": "Diciotto, diciannove, venti",
+   "hort": "3/3"
+  },
+  {
+   "t": 134.2,
+   "e": 135.1,
+   "text": "E poi?",
+   "hort": "2/2"
+  },
+  {
+   "t": 141.74,
+   "e": 145.62,
+   "text": "Quindici",
+   "hort": "0/1"
+  },
+  {
+   "t": 145.62,
+   "e": 167.16,
+   "text": "Quindici",
+   "hort": "0/1"
+  }
+ ]
+}

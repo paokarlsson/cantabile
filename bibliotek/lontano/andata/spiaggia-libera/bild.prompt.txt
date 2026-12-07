@@ -1,0 +1,13 @@
+The attached images are reference sheets: image 1 is Marco, image 2 is Dario, image 3 is Giulia, image 4 is Sofia, image 5 is Luca. Keep each person's face, hair, build and clothes exactly as in their sheet. 
+
+An ordinary crowded free beach in the south, seen from the promenade high above: umbrellas much too close together, a granita kiosk, a family eating, normal grey-yellow sand. Among them, the five friends: Dario asleep on the sand with a T-shirt over his face, Giulia and Sofia in the water laughing, Marco pretending to read, Luca sitting quietly next to an empty towel.
+
+The way of seeing: everything is seen from a little too far away. People are small in the frame, often from behind or in profile, with a lot of space around them – sky, road, sea, empty pavement. Ordinary, unglamorous Italian places, nothing staged or touristy. Somewhere in the image there is one small warm light. Wistful, quiet, tender, a little funny. Cinematic 16:9 framing: the main subject and the horizon sit in the upper two thirds, and the bottom of the image is a simple, uncluttered surface (road, water, floor, tabletop, pavement) where song lyrics will later be placed. No readable text anywhere: signs, labels and screens are blank or blurred. No logos.
+
+The album's look, taken from its cover: where the scene allows, the hour around dusk or dawn, a soft pastel sky of peach, lilac and dusty blue-grey with long thin clouds. The landscape of central and southern Italy: long straight country roads running to a central vanishing point, rows of dark cypresses, olive trees, hilltop villages with a church tower, a line of soft blue mountains on the horizon. The small warm lights are the car's red tail lights and the yellow windows of distant villages. Even in daylight or at night the colours stay muted and slightly desaturated, with deep blue-black shadows. Calm, still, a little melancholic.
+
+Medium: a photograph shot on 35mm colour negative film in the late 1980s. Soft natural or practical light, slightly faded pastel colours, fine grain, gentle vignetting, a touch of halation around lights. It looks like a found holiday snapshot that happens to be beautifully composed.
+
+---
+modell: gemini-3.1-flash-image
+referenser: marco.jpg, dario.jpg, giulia.jpg, sofia.jpg, luca.jpg

@@ -1,0 +1,167 @@
+{
+ "titel": "Questo giorno",
+ "id": "questo-giorno",
+ "langd": 122.88,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Questo giorno.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/questo-giorno/text.txt",
+ "luckor": [],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 9.1,
+   "e": 11.28,
+   "text": "Questo giorno è bello",
+   "hort": "4/4"
+  },
+  {
+   "t": 11.28,
+   "e": 15.04,
+   "text": "Il caffè è caldo",
+   "hort": "4/4"
+  },
+  {
+   "t": 15.04,
+   "e": 19.32,
+   "text": "Tu sei qui, e io sono felice",
+   "hort": "7/7"
+  },
+  {
+   "t": 19.32,
+   "e": 22.5,
+   "text": "Ma il giorno non è grande, è piccolo",
+   "hort": "8/8"
+  },
+  {
+   "t": 22.5,
+   "e": 26.8,
+   "text": "Un giorno, solo un giorno",
+   "hort": "5/5"
+  },
+  {
+   "t": 26.8,
+   "e": 31.08,
+   "text": "Come stai? Io sto bene, adesso",
+   "hort": "5/6"
+  },
+  {
+   "t": 31.08,
+   "e": 35.48,
+   "text": "Questo giorno, questo giorno",
+   "hort": "4/4"
+  },
+  {
+   "t": 35.58,
+   "e": 37.66,
+   "text": "Tu e io, qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 37.66,
+   "e": 42.84,
+   "text": "Questo giorno, questo giorno",
+   "hort": "4/4"
+  },
+  {
+   "t": 43.06,
+   "e": 45.52,
+   "text": "Non è molto, ma è bello",
+   "hort": "6/6"
+  },
+  {
+   "t": 45.52,
+   "e": 48.64,
+   "text": "La casa è calda",
+   "hort": "4/4"
+  },
+  {
+   "t": 48.66,
+   "e": 52.62,
+   "text": "Tu parli, io capisco",
+   "hort": "4/4"
+  },
+  {
+   "t": 52.62,
+   "e": 56.38,
+   "text": "Un caffè, un pane, e noi",
+   "hort": "5/6"
+  },
+  {
+   "t": 57.76,
+   "e": 60.04,
+   "text": "Ma il giorno è poco",
+   "hort": "4/5"
+  },
+  {
+   "t": 60.2,
+   "e": 64.02,
+   "text": "Un giorno, solo un giorno",
+   "hort": "5/5"
+  },
+  {
+   "t": 64.02,
+   "e": 67.62,
+   "text": "Come stai? Io sto bene, adesso",
+   "hort": "6/6"
+  },
+  {
+   "t": 68.8,
+   "e": 72.72,
+   "text": "Questo giorno, questo giorno",
+   "hort": "4/4"
+  },
+  {
+   "t": 72.86,
+   "e": 74.82,
+   "text": "Tu e io, qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 76.08,
+   "e": 80.06,
+   "text": "Questo giorno, questo giorno",
+   "hort": "4/4"
+  },
+  {
+   "t": 80.32,
+   "e": 82.7,
+   "text": "Non è molto, ma è bello",
+   "hort": "6/6"
+  },
+  {
+   "t": 82.7,
+   "e": 86.24,
+   "text": "Uno, due, tre",
+   "hort": "3/3"
+  },
+  {
+   "t": 86.24,
+   "e": 89.16,
+   "text": "I giorni sono piccoli",
+   "hort": "4/4"
+  },
+  {
+   "t": 89.16,
+   "e": 95.14,
+   "text": "Ma questo, questo è mio",
+   "hort": "5/5"
+  },
+  {
+   "t": 109.0,
+   "e": 113.58,
+   "text": "Questo giorno, questo giorno",
+   "hort": "4/4"
+  },
+  {
+   "t": 113.58,
+   "e": 115.76,
+   "text": "Tu e io, qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 115.76,
+   "e": 119.68,
+   "text": "Tu e io, qui",
+   "hort": "4/4"
+  }
+ ]
+}

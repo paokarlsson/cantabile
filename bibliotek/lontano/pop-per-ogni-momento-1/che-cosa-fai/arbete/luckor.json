@@ -1,0 +1,211 @@
+{
+ "titel": "Che cosa fai",
+ "id": "che-cosa-fai",
+ "langd": 151.88,
+ "ljud": "drive/Lontano - Pop per ogni momento 1/Che cosa fai.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-1/che-cosa-fai/text.txt",
+ "luckor": [
+  {
+   "start": 143.32,
+   "slut": 148.6,
+   "tid": "02:23.32",
+   "med_ledtrad": "Oh oh oh oh oh oh oh oh Because I'm fine",
+   "med_ledtrad_sakerhet": 0.67,
+   "utan_ledtrad": "Oh, oh, oh, oh, oh, oh, oh, oh, oh Because I'm fine",
+   "utan_ledtrad_sakerhet": 0.82,
+   "rad_fore": "Che cosa fai?",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 28.84,
+   "e": 31.72,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 128.48,
+   "e": 130.3,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  }
+ ],
+ "rader": [
+  {
+   "t": 1.94,
+   "e": 6.02,
+   "text": "Che cosa fai? Dove abiti?",
+   "hort": "5/5"
+  },
+  {
+   "t": 6.08,
+   "e": 9.38,
+   "text": "Come stai?, Nessuno parla",
+   "hort": "4/4"
+  },
+  {
+   "t": 9.38,
+   "e": 11.52,
+   "text": "Io vado, tu vai, lui va",
+   "hort": "6/6"
+  },
+  {
+   "t": 11.52,
+   "e": 15.24,
+   "text": "Noi andiamo, ma dove?",
+   "hort": "4/4"
+  },
+  {
+   "t": 15.74,
+   "e": 18.3,
+   "text": "Sei felice o sei stanco?",
+   "hort": "5/5"
+  },
+  {
+   "t": 19.14,
+   "e": 22.0,
+   "text": "Sei a casa o sei in città?",
+   "hort": "7/7"
+  },
+  {
+   "t": 22.9,
+   "e": 25.12,
+   "text": "Io non capisco, e tu?",
+   "hort": "5/5"
+  },
+  {
+   "t": 26.3,
+   "e": 28.84,
+   "text": "Anche tu non capisci",
+   "hort": "4/4"
+  },
+  {
+   "t": 28.84,
+   "e": 31.72,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 31.72,
+   "e": 34.84,
+   "text": "Chi sei? Chi sono io?",
+   "hort": "5/5"
+  },
+  {
+   "t": 36.74,
+   "e": 40.66,
+   "text": "Che cosa fai, che cosa fai?",
+   "hort": "6/6"
+  },
+  {
+   "t": 40.72,
+   "e": 43.8,
+   "text": "Dove sei, come stai?",
+   "hort": "4/4"
+  },
+  {
+   "t": 44.3,
+   "e": 47.48,
+   "text": "Che cosa fai, che cosa fai?",
+   "hort": "6/6"
+  },
+  {
+   "t": 47.48,
+   "e": 52.12,
+   "text": "Oh-oh, oh-oh, non è come prima",
+   "hort": "4/6"
+  },
+  {
+   "t": 64.72,
+   "e": 67.08,
+   "text": "Io ho venti anni. E tu?",
+   "hort": "6/6"
+  },
+  {
+   "t": 67.22,
+   "e": 71.28,
+   "text": "Io vivo qui. E tu, dove vivi?",
+   "hort": "7/7"
+  },
+  {
+   "t": 72.02,
+   "e": 75.06,
+   "text": "Lei ha una figlia. Lui ha un figlio",
+   "hort": "8/8"
+  },
+  {
+   "t": 75.06,
+   "e": 78.64,
+   "text": "Noi siamo grandi. Non siamo bambini",
+   "hort": "6/6"
+  },
+  {
+   "t": 78.64,
+   "e": 81.98,
+   "text": "Che cosa fai, che cosa fai?",
+   "hort": "6/6"
+  },
+  {
+   "t": 82.08,
+   "e": 85.16,
+   "text": "Dove sei, come stai?",
+   "hort": "4/4"
+  },
+  {
+   "t": 85.16,
+   "e": 88.8,
+   "text": "Che cosa fai, che cosa fai?",
+   "hort": "6/6"
+  },
+  {
+   "t": 88.8,
+   "e": 93.42,
+   "text": "Oh-oh, oh-oh, non è come prima",
+   "hort": "4/6"
+  },
+  {
+   "t": 106.74,
+   "e": 108.88,
+   "text": "Sette, otto, nove, dieci",
+   "hort": "4/4"
+  },
+  {
+   "t": 108.94,
+   "e": 110.52,
+   "text": "Dieci anni. Venti anni",
+   "hort": "4/4"
+  },
+  {
+   "t": 110.52,
+   "e": 113.32,
+   "text": "Dove sei? Che cosa fai?",
+   "hort": "5/5"
+  },
+  {
+   "t": 113.32,
+   "e": 117.46,
+   "text": "Piacere, mi chiamo ancora io",
+   "hort": "5/5"
+  },
+  {
+   "t": 119.04,
+   "e": 128.48,
+   "text": "Che cosa fai? Che cosa fai?",
+   "hort": "6/6"
+  },
+  {
+   "t": 128.48,
+   "e": 130.3,
+   "text": "Oh-oh, oh-oh",
+   "hort": "0/2"
+  },
+  {
+   "t": 130.3,
+   "e": 134.9,
+   "text": "Che cosa fai?",
+   "hort": "3/3"
+  }
+ ]
+}

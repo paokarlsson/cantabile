@@ -1,0 +1,258 @@
+{
+ "titel": "Tutto quello che non ho detto",
+ "id": "tutto-quello-che-non-ho-detto",
+ "langd": 246.28,
+ "ljud": "drive/Lontano - Alba & Luca/Tutto quello che non ho detto.wav",
+ "text": "bibliotek/lontano/alba-e-luca/tutto-quello-che-non-ho-detto/text.txt",
+ "luckor": [
+  {
+   "start": 216.78,
+   "slut": 221.78,
+   "tid": "03:36.78",
+   "med_ledtrad": "Oh, oh, oh, oh, oh, oh, oh, oh",
+   "med_ledtrad_sakerhet": 0.9,
+   "utan_ledtrad": "Oh, oh, oh, oh, oh",
+   "utan_ledtrad_sakerhet": 0.87,
+   "rad_fore": "E quando è finita dico, lo sapevo",
+   "rad_efter": null,
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 15.26,
+   "e": 18.22,
+   "text": "Lo vado a prendere dopo il lavoro",
+   "hort": "7/7"
+  },
+  {
+   "t": 18.22,
+   "e": 23.26,
+   "text": "Lui è fuori con lei, ridono",
+   "hort": "6/6"
+  },
+  {
+   "t": 23.26,
+   "e": 27.66,
+   "text": "Lei gli tocca il braccio come niente",
+   "hort": "6/7"
+  },
+  {
+   "t": 27.66,
+   "e": 31.22,
+   "text": "E io lo vedo dalla strada",
+   "hort": "6/6"
+  },
+  {
+   "t": 32.3,
+   "e": 35.88,
+   "text": "Non cerco niente sul suo telefono",
+   "hort": "6/6"
+  },
+  {
+   "t": 35.88,
+   "e": 40.92,
+   "text": "Mi chiede di controllare una prenotazione",
+   "hort": "6/6"
+  },
+  {
+   "t": 40.92,
+   "e": 45.1,
+   "text": "E trovo i messaggi di lei, dieci quella sera",
+   "hort": "9/9"
+  },
+  {
+   "t": 45.1,
+   "e": 49.72,
+   "text": "Cuori e risate e \"ci vediamo domani\"",
+   "hort": "6/7"
+  },
+  {
+   "t": 49.72,
+   "e": 52.6,
+   "text": "So che non è niente",
+   "hort": "5/5"
+  },
+  {
+   "t": 52.68,
+   "e": 56.4,
+   "text": "So che dovrei chiedere",
+   "hort": "4/4"
+  },
+  {
+   "t": 57.6,
+   "e": 62.42,
+   "text": "Ma invece faccio come faccio sempre",
+   "hort": "6/6"
+  },
+  {
+   "t": 69.14,
+   "e": 72.06,
+   "text": "Tutto quello che non ho detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 73.32,
+   "e": 76.32,
+   "text": "Pesa più di quello che ho detto",
+   "hort": "7/7"
+  },
+  {
+   "t": 77.46,
+   "e": 80.66,
+   "text": "Tutto quello che non ho detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 80.66,
+   "e": 84.62,
+   "text": "Cresce nel silenzio, diventa qualcos'altro",
+   "hort": "5/5"
+  },
+  {
+   "t": 85.1,
+   "e": 88.08,
+   "text": "Una domanda semplice, chi è lei?",
+   "hort": "6/6"
+  },
+  {
+   "t": 88.84,
+   "e": 93.24,
+   "text": "Tre parole, e non riesco a dirle",
+   "hort": "6/7"
+  },
+  {
+   "t": 94.6,
+   "e": 97.76,
+   "text": "Tutto quello che non ho detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 98.94,
+   "e": 102.94,
+   "text": "Mi sta chiudendo la porta da dentro",
+   "hort": "7/7"
+  },
+  {
+   "t": 106.82,
+   "e": 110.68,
+   "text": "Divento un po' più fredda, un po' più occupata",
+   "hort": "9/9"
+  },
+  {
+   "t": 110.68,
+   "e": 115.16,
+   "text": "\"Sono solo stanca\", la bugia più vecchia",
+   "hort": "7/7"
+  },
+  {
+   "t": 115.16,
+   "e": 118.7,
+   "text": "Lui chiede cosa c'è, dico niente",
+   "hort": "6/6"
+  },
+  {
+   "t": 118.7,
+   "e": 122.36,
+   "text": "E niente diventa un muro fra di noi",
+   "hort": "8/8"
+  },
+  {
+   "t": 122.36,
+   "e": 125.32,
+   "text": "So che non è giusto",
+   "hort": "5/5"
+  },
+  {
+   "t": 126.82,
+   "e": 129.04,
+   "text": "So che lui non sa",
+   "hort": "5/5"
+  },
+  {
+   "t": 131.54,
+   "e": 136.66,
+   "text": "Ma è più facile sparire che restare e chiedere",
+   "hort": "9/9"
+  },
+  {
+   "t": 141.86,
+   "e": 144.86,
+   "text": "Tutto quello che non ho detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 146.02,
+   "e": 149.16,
+   "text": "Pesa più di quello che ho detto",
+   "hort": "7/7"
+  },
+  {
+   "t": 150.42,
+   "e": 153.42,
+   "text": "Tutto quello che non ho detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 153.42,
+   "e": 157.42,
+   "text": "Cresce nel silenzio, diventa qualcos'altro",
+   "hort": "5/5"
+  },
+  {
+   "t": 157.9,
+   "e": 160.86,
+   "text": "Una domanda semplice, chi è lei?",
+   "hort": "6/6"
+  },
+  {
+   "t": 160.86,
+   "e": 166.08,
+   "text": "Tre parole, e non riesco a dirle",
+   "hort": "6/7"
+  },
+  {
+   "t": 167.34,
+   "e": 170.58,
+   "text": "Tutto quello che non ho detto",
+   "hort": "6/6"
+  },
+  {
+   "t": 170.58,
+   "e": 175.7,
+   "text": "Mi sta chiudendo la porta da dentro",
+   "hort": "7/7"
+  },
+  {
+   "t": 177.14,
+   "e": 179.1,
+   "text": "Conosco questo schema",
+   "hort": "3/3"
+  },
+  {
+   "t": 181.06,
+   "e": 183.68,
+   "text": "L'ho fatto mille volte",
+   "hort": "4/4"
+  },
+  {
+   "t": 183.78,
+   "e": 186.78,
+   "text": "Mi chiudo, aspetto, sparisco",
+   "hort": "4/4"
+  },
+  {
+   "t": 186.78,
+   "e": 192.36,
+   "text": "E quando è finita dico, lo sapevo",
+   "hort": "7/7"
+  },
+  {
+   "t": 198.24,
+   "e": 221.78,
+   "text": "Ma stavolta non voglio avere r",
+   "hort": "5/6"
+  }
+ ]
+}

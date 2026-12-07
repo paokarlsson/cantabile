@@ -1,0 +1,372 @@
+{
+ "titel": "Giulia non risponde",
+ "id": "giulia-non-risponde",
+ "langd": 219.84,
+ "ljud": "drive/Lontano - Andata/Giulia non risponde.wav",
+ "text": "bibliotek/lontano/andata/giulia-non-risponde/text.txt",
+ "luckor": [
+  {
+   "start": 199.76,
+   "slut": 203.18,
+   "tid": "03:19.76",
+   "med_ledtrad": "Senza dire niente",
+   "med_ledtrad_sakerhet": 0.98,
+   "utan_ledtrad": "Senza dire niente Senza dire niente",
+   "utan_ledtrad_sakerhet": 0.92,
+   "rad_fore": "Senza dire niente",
+   "rad_efter": "Senza dire niente...",
+   "textord_gissade_har": []
+  }
+ ],
+ "svaga_rader": [],
+ "rader": [
+  {
+   "t": 12.56,
+   "e": 15.16,
+   "text": "Stanotte Giulia non ha dormito",
+   "hort": "5/5"
+  },
+  {
+   "t": 15.16,
+   "e": 18.78,
+   "text": "La sentivo muoversi nell'altra stanza",
+   "hort": "5/5"
+  },
+  {
+   "t": 18.78,
+   "e": 22.32,
+   "text": "Al mattino aveva gli occhi rossi",
+   "hort": "6/6"
+  },
+  {
+   "t": 22.32,
+   "e": 25.62,
+   "text": "Ha detto \"sto bene\" e ha preso il caffè",
+   "hort": "9/9"
+  },
+  {
+   "t": 25.62,
+   "e": 29.46,
+   "text": "Il telefono era in mano tutto il giorno",
+   "hort": "8/8"
+  },
+  {
+   "t": 29.46,
+   "e": 32.14,
+   "text": "Lo guardava, lo metteva via",
+   "hort": "5/5"
+  },
+  {
+   "t": 32.14,
+   "e": 35.64,
+   "text": "Lo riprendeva dopo due minuti",
+   "hort": "5/5"
+  },
+  {
+   "t": 36.1,
+   "e": 39.08,
+   "text": "Aspettava qualcosa che non arrivava",
+   "hort": "5/5"
+  },
+  {
+   "t": 39.08,
+   "e": 41.38,
+   "text": "Nessuno ha chiesto niente",
+   "hort": "4/4"
+  },
+  {
+   "t": 41.38,
+   "e": 44.7,
+   "text": "Nessuno ha detto niente",
+   "hort": "4/4"
+  },
+  {
+   "t": 44.7,
+   "e": 48.06,
+   "text": "Abbiamo fatto finta",
+   "hort": "3/3"
+  },
+  {
+   "t": 48.06,
+   "e": 50.86,
+   "text": "Di non vedere",
+   "hort": "3/3"
+  },
+  {
+   "t": 50.86,
+   "e": 54.5,
+   "text": "Giulia non risponde",
+   "hort": "3/3"
+  },
+  {
+   "t": 54.5,
+   "e": 58.04,
+   "text": "Ma non è lei che aspetta una risposta",
+   "hort": "8/8"
+  },
+  {
+   "t": 58.04,
+   "e": 61.4,
+   "text": "Giulia non risponde",
+   "hort": "3/3"
+  },
+  {
+   "t": 61.4,
+   "e": 64.28,
+   "text": "Perché lui ha smesso di scrivere prima",
+   "hort": "6/7"
+  },
+  {
+   "t": 64.28,
+   "e": 67.62,
+   "text": "E noi siamo qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 67.62,
+   "e": 71.0,
+   "text": "E non sappiamo cosa dire",
+   "hort": "5/5"
+  },
+  {
+   "t": 71.0,
+   "e": 74.92,
+   "text": "E lei non vuole",
+   "hort": "4/4"
+  },
+  {
+   "t": 74.92,
+   "e": 78.16,
+   "text": "Che sappiamo niente",
+   "hort": "3/3"
+  },
+  {
+   "t": 78.16,
+   "e": 82.82,
+   "text": "A pranzo ha fatto una battuta",
+   "hort": "6/6"
+  },
+  {
+   "t": 82.82,
+   "e": 86.54,
+   "text": "Ha riso più forte del solito",
+   "hort": "6/6"
+  },
+  {
+   "t": 86.54,
+   "e": 89.48,
+   "text": "Dario ha riso con lei, non ha capito",
+   "hort": "8/8"
+  },
+  {
+   "t": 89.48,
+   "e": 92.94,
+   "text": "Io e Sofia ci siamo guardate",
+   "hort": "6/6"
+  },
+  {
+   "t": 92.94,
+   "e": 96.26,
+   "text": "Nel pomeriggio è rimasta in macchina",
+   "hort": "6/6"
+  },
+  {
+   "t": 96.26,
+   "e": 99.28,
+   "text": "Mentre gli altri andavano a vedere qualcosa",
+   "hort": "7/7"
+  },
+  {
+   "t": 99.28,
+   "e": 103.02,
+   "text": "Ho bussato al finestrino per chiederle",
+   "hort": "6/6"
+  },
+  {
+   "t": 103.02,
+   "e": 105.84,
+   "text": "Se voleva venire, ha detto di no",
+   "hort": "7/7"
+  },
+  {
+   "t": 105.84,
+   "e": 108.36,
+   "text": "Nessuno ha chiesto niente",
+   "hort": "4/4"
+  },
+  {
+   "t": 109.74,
+   "e": 111.62,
+   "text": "Nessuno ha detto niente",
+   "hort": "4/4"
+  },
+  {
+   "t": 111.62,
+   "e": 114.96,
+   "text": "Abbiamo fatto finta",
+   "hort": "3/3"
+  },
+  {
+   "t": 116.54,
+   "e": 117.8,
+   "text": "Di non vedere",
+   "hort": "3/3"
+  },
+  {
+   "t": 118.3,
+   "e": 121.6,
+   "text": "Giulia non risponde",
+   "hort": "3/3"
+  },
+  {
+   "t": 121.6,
+   "e": 125.02,
+   "text": "Ma non è lei che aspetta una risposta",
+   "hort": "8/8"
+  },
+  {
+   "t": 125.02,
+   "e": 128.4,
+   "text": "Giulia non risponde",
+   "hort": "3/3"
+  },
+  {
+   "t": 128.4,
+   "e": 131.26,
+   "text": "Perché lui ha smesso di scrivere prima",
+   "hort": "5/7"
+  },
+  {
+   "t": 131.26,
+   "e": 134.6,
+   "text": "E noi siamo qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 134.6,
+   "e": 137.96,
+   "text": "E non sappiamo cosa dire",
+   "hort": "5/5"
+  },
+  {
+   "t": 137.96,
+   "e": 141.82,
+   "text": "E lei non vuole",
+   "hort": "4/4"
+  },
+  {
+   "t": 141.82,
+   "e": 145.02,
+   "text": "Che sappiamo niente",
+   "hort": "3/3"
+  },
+  {
+   "t": 145.02,
+   "e": 148.6,
+   "text": "La conosco abbastanza",
+   "hort": "3/3"
+  },
+  {
+   "t": 148.6,
+   "e": 151.32,
+   "text": "Per sapere quando mente",
+   "hort": "4/4"
+  },
+  {
+   "t": 151.84,
+   "e": 155.18,
+   "text": "La conosco abbastanza",
+   "hort": "3/3"
+  },
+  {
+   "t": 155.18,
+   "e": 158.2,
+   "text": "Per lasciarla mentire",
+   "hort": "3/3"
+  },
+  {
+   "t": 158.2,
+   "e": 163.44,
+   "text": "Alcune cose si portano da soli",
+   "hort": "6/6"
+  },
+  {
+   "t": 163.44,
+   "e": 166.76,
+   "text": "Anche in cinque in una macchina piccola",
+   "hort": "7/7"
+  },
+  {
+   "t": 166.76,
+   "e": 169.54,
+   "text": "Anche quando sei così vicini",
+   "hort": "5/5"
+  },
+  {
+   "t": 169.54,
+   "e": 173.0,
+   "text": "Che senti respirare gli altri",
+   "hort": "5/5"
+  },
+  {
+   "t": 173.0,
+   "e": 176.38,
+   "text": "Giulia non risponde",
+   "hort": "2/3"
+  },
+  {
+   "t": 176.38,
+   "e": 179.7,
+   "text": "E noi facciamo finta di non sentire",
+   "hort": "7/7"
+  },
+  {
+   "t": 179.7,
+   "e": 183.24,
+   "text": "Giulia non risponde",
+   "hort": "2/3"
+  },
+  {
+   "t": 183.24,
+   "e": 187.3,
+   "text": "E forse è la cosa più gentile",
+   "hort": "7/7"
+  },
+  {
+   "t": 187.3,
+   "e": 189.34,
+   "text": "Restare qui",
+   "hort": "2/2"
+  },
+  {
+   "t": 189.56,
+   "e": 193.2,
+   "text": "Senza chiedere niente",
+   "hort": "3/3"
+  },
+  {
+   "t": 193.2,
+   "e": 196.7,
+   "text": "Restare vicini",
+   "hort": "2/2"
+  },
+  {
+   "t": 196.88,
+   "e": 199.76,
+   "text": "Senza dire niente",
+   "hort": "3/3"
+  },
+  {
+   "t": 206.66,
+   "e": 210.22,
+   "text": "Senza dire niente...",
+   "hort": "3/3"
+  },
+  {
+   "t": 213.26,
+   "e": 216.84,
+   "text": "Senza dire niente...",
+   "hort": "3/3"
+  }
+ ]
+}

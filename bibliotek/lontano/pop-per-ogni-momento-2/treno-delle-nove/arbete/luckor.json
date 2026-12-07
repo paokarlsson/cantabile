@@ -1,0 +1,389 @@
+{
+ "titel": "Treno delle nove",
+ "id": "treno-delle-nove",
+ "langd": 237.92,
+ "ljud": "drive/Lontano - Pop per ogni momento 2/Treno delle nove.wav",
+ "text": "bibliotek/lontano/pop-per-ogni-momento-2/treno-delle-nove/text.txt",
+ "luckor": [
+  {
+   "start": 5.12,
+   "slut": 8.2,
+   "tid": "00:05.12",
+   "med_ledtrad": "Oh -oh -oh,",
+   "med_ledtrad_sakerhet": 0.51,
+   "utan_ledtrad": "Grazie a tutti.",
+   "utan_ledtrad_sakerhet": 0.76,
+   "rad_fore": null,
+   "rad_efter": "Strade nella notte",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  },
+  {
+   "start": 16.44,
+   "slut": 19.34,
+   "tid": "00:16.44",
+   "med_ledtrad": "Oh -oh -oh",
+   "med_ledtrad_sakerhet": 0.98,
+   "utan_ledtrad": "Grazie a tutti",
+   "utan_ledtrad_sakerhet": 0.71,
+   "rad_fore": "Strade nella notte",
+   "rad_efter": "Parto con il treno delle nove",
+   "textord_gissade_har": [
+    "Oh-oh-oh"
+   ]
+  }
+ ],
+ "svaga_rader": [
+  {
+   "t": 5.12,
+   "e": 8.2,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 16.44,
+   "e": 19.34,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 210.94,
+   "e": 217.22,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 220.26,
+   "e": 220.88,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ],
+ "rader": [
+  {
+   "t": 5.12,
+   "e": 8.2,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 8.46,
+   "e": 12.4,
+   "text": "Strade nella notte",
+   "hort": "3/3"
+  },
+  {
+   "t": 16.44,
+   "e": 19.34,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 31.74,
+   "e": 34.36,
+   "text": "Parto con il treno delle nove",
+   "hort": "6/6"
+  },
+  {
+   "t": 34.64,
+   "e": 37.74,
+   "text": "Una borsa accanto a me",
+   "hort": "5/5"
+  },
+  {
+   "t": 38.94,
+   "e": 41.92,
+   "text": "Fuori passano le luci",
+   "hort": "4/4"
+  },
+  {
+   "t": 41.92,
+   "e": 45.1,
+   "text": "E le case della città",
+   "hort": "5/5"
+  },
+  {
+   "t": 46.22,
+   "e": 49.14,
+   "text": "C'è una radio nella stanza",
+   "hort": "5/5"
+  },
+  {
+   "t": 49.32,
+   "e": 52.18,
+   "text": "Con una musica così",
+   "hort": "4/4"
+  },
+  {
+   "t": 53.42,
+   "e": 56.06,
+   "text": "Io ricordo quella estate",
+   "hort": "4/4"
+  },
+  {
+   "t": 56.62,
+   "e": 59.72,
+   "text": "Quando stavi qui con me",
+   "hort": "5/5"
+  },
+  {
+   "t": 59.72,
+   "e": 63.34,
+   "text": "La notte corre piano",
+   "hort": "4/4"
+  },
+  {
+   "t": 63.34,
+   "e": 66.98,
+   "text": "Come questo treno qui",
+   "hort": "4/4"
+  },
+  {
+   "t": 69.48,
+   "e": 72.58,
+   "text": "Oh-oh-oh, vado via",
+   "hort": "2/3"
+  },
+  {
+   "t": 72.58,
+   "e": 76.12,
+   "text": "Ma ti porto dentro me",
+   "hort": "5/5"
+  },
+  {
+   "t": 76.12,
+   "e": 80.02,
+   "text": "Con le strade e con il mare",
+   "hort": "6/7"
+  },
+  {
+   "t": 80.02,
+   "e": 83.46,
+   "text": "Di quella città laggiù",
+   "hort": "4/4"
+  },
+  {
+   "t": 83.46,
+   "e": 87.02,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 87.02,
+   "e": 90.68,
+   "text": "Anche se non sei con me",
+   "hort": "6/6"
+  },
+  {
+   "t": 90.68,
+   "e": 94.68,
+   "text": "Ogni giorno sulla strada",
+   "hort": "4/4"
+  },
+  {
+   "t": 94.68,
+   "e": 97.92,
+   "text": "Parla ancora un po' di te",
+   "hort": "6/6"
+  },
+  {
+   "t": 100.5,
+   "e": 103.94,
+   "text": "Alla stazione c'è silenzio",
+   "hort": "4/4"
+  },
+  {
+   "t": 103.94,
+   "e": 106.98,
+   "text": "Solo vento e pochi bar",
+   "hort": "5/5"
+  },
+  {
+   "t": 106.98,
+   "e": 111.04,
+   "text": "Una donna chiude il negozio",
+   "hort": "5/5"
+  },
+  {
+   "t": 111.16,
+   "e": 114.24,
+   "text": "È già tardi ormai",
+   "hort": "4/4"
+  },
+  {
+   "t": 115.38,
+   "e": 117.96,
+   "text": "Prendo un taxi verso l'hotel",
+   "hort": "5/5"
+  },
+  {
+   "t": 118.18,
+   "e": 121.42,
+   "text": "Guardo il cielo sopra me",
+   "hort": "5/5"
+  },
+  {
+   "t": 122.58,
+   "e": 125.16,
+   "text": "Questa notte è molto grande",
+   "hort": "5/5"
+  },
+  {
+   "t": 125.66,
+   "e": 128.64,
+   "text": "Ma io penso ancora a te",
+   "hort": "6/6"
+  },
+  {
+   "t": 128.64,
+   "e": 132.68,
+   "text": "E domani nella strada",
+   "hort": "4/4"
+  },
+  {
+   "t": 133.32,
+   "e": 135.84,
+   "text": "C'è un'altra città per me",
+   "hort": "5/5"
+  },
+  {
+   "t": 138.14,
+   "e": 141.3,
+   "text": "Oh-oh-oh, vado via",
+   "hort": "2/3"
+  },
+  {
+   "t": 141.3,
+   "e": 144.82,
+   "text": "Ma ti porto dentro me",
+   "hort": "5/5"
+  },
+  {
+   "t": 144.82,
+   "e": 148.64,
+   "text": "Con le strade e con il mare",
+   "hort": "6/7"
+  },
+  {
+   "t": 148.64,
+   "e": 152.2,
+   "text": "Di quella città laggiù",
+   "hort": "4/4"
+  },
+  {
+   "t": 152.2,
+   "e": 155.66,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 155.66,
+   "e": 159.2,
+   "text": "Anche se non sei con me",
+   "hort": "6/6"
+  },
+  {
+   "t": 159.2,
+   "e": 163.18,
+   "text": "Ogni giorno sulla strada",
+   "hort": "4/4"
+  },
+  {
+   "t": 163.18,
+   "e": 166.38,
+   "text": "Parla ancora un po' di te",
+   "hort": "6/6"
+  },
+  {
+   "t": 167.78,
+   "e": 171.04,
+   "text": "Forse un giorno torno ancora",
+   "hort": "5/5"
+  },
+  {
+   "t": 171.04,
+   "e": 174.5,
+   "text": "Con il sole sopra noi",
+   "hort": "5/5"
+  },
+  {
+   "t": 174.5,
+   "e": 178.46,
+   "text": "E sediamo nella piazza",
+   "hort": "4/4"
+  },
+  {
+   "t": 178.46,
+   "e": 181.6,
+   "text": "Come tanti anni fa",
+   "hort": "4/4"
+  },
+  {
+   "t": 181.6,
+   "e": 186.1,
+   "text": "Oh-oh-oh, vado via",
+   "hort": "2/3"
+  },
+  {
+   "t": 186.32,
+   "e": 189.88,
+   "text": "Ma non tutto cambia qui",
+   "hort": "5/5"
+  },
+  {
+   "t": 190.4,
+   "e": 193.66,
+   "text": "C'è una luce nella notte",
+   "hort": "5/5"
+  },
+  {
+   "t": 193.66,
+   "e": 196.74,
+   "text": "Che resta dentro me",
+   "hort": "4/4"
+  },
+  {
+   "t": 196.74,
+   "e": 200.34,
+   "text": "Oh-oh-oh, canta forte",
+   "hort": "2/3"
+  },
+  {
+   "t": 200.34,
+   "e": 203.84,
+   "text": "Tutta la strada insieme a me",
+   "hort": "6/6"
+  },
+  {
+   "t": 203.84,
+   "e": 207.72,
+   "text": "Anche se siamo lontani",
+   "hort": "4/4"
+  },
+  {
+   "t": 207.72,
+   "e": 210.94,
+   "text": "Io ricordo ancora te",
+   "hort": "4/4"
+  },
+  {
+   "t": 210.94,
+   "e": 217.22,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  },
+  {
+   "t": 217.22,
+   "e": 220.26,
+   "text": "Strade nella notte",
+   "hort": "3/3"
+  },
+  {
+   "t": 220.26,
+   "e": 220.88,
+   "text": "Oh-oh-oh",
+   "hort": "0/1"
+  }
+ ]
+}
