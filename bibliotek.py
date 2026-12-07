@@ -14,7 +14,8 @@
           omslag.jpg       omslaget (spotify.py hämtar det)
           bakgrund.svg/png albumets videobakgrund (bild.py)
           <låt>/
-            lat.json       titel, spotifylänk, längd, ljudfil i drive/, stilrad
+            lat.json       titel, spotifylänk, längd, ljudfil i drive/, stilrad,
+                           mp3 (filens namn i R2, skrivs av ladda-upp)
             text.txt       låttexten, en sjungen rad per rad
             tider.json     tider per ord (karaoke.py) – det spelaren läser
             karaoke/       <id>.lrc .ord.lrc .srt .ass .js
@@ -23,18 +24,23 @@
 
 Mappnamnen är id:n (utan å, ä, ö). Låt-id:n är unika i hela biblioteket,
 så skripten tar bara låtens id. Ljudet ligger kvar i drive/; lat.json pekar dit.
+Spelaren spelar mp3-filer som ladda-upp gör av ljudet och lägger i R2, där
+appens server (apps-backend) lämnar ut dem.
 
     python3 bibliotek.py                    trädet med status per låt
     python3 bibliotek.py --ids [ID …]       id:n (alla, eller kontrollera de givna)
     python3 bibliotek.py ny ALBUM ID --titel "…" --ljud drive/…wav --text fil.txt
+    python3 bibliotek.py ladda-upp [ID …]   gör mp3 och lägg dem i R2 (--torr, --bara-lokalt)
 """
 from __future__ import annotations
 
 import argparse
 import json
 import re
+import hashlib
 import shutil
 import struct
+import subprocess
 import sys
 import unicodedata
 from pathlib import Path
@@ -42,6 +48,8 @@ from pathlib import Path
 RIGG = Path(__file__).resolve().parent
 BIBLIOTEK = RIGG / 'bibliotek'
 BILDSTILAR = ('foto', 'gouache', 'riso')   # i den ordning en låts bild letas
+MP3_MAPP = RIGG / 'ut' / 'mp3'               # mp3-filerna som ladda-upp gör (inte i git)
+R2_PLATS = 'the-driver-voice-cache/cantabile/music'  # hink/mapp i R2, se apps-backend
 
 
 def las(p: Path) -> dict:
@@ -118,7 +126,8 @@ class Lat:
     spotify = property(lambda s: s.data.get('spotify'))
     langd = property(lambda s: s.data.get('langd'))
     stil = property(lambda s: s.data.get('stil', ''))
-    ljud = property(lambda s: RIGG / s.data['ljud'])
+    ljud = property(lambda s: RIGG / s.data['ljud'] if s.data.get('ljud') else None)
+    mp3 = property(lambda s: s.data.get('mp3'))   # '<id>-<hash8>.mp3' i R2
     text = property(lambda s: s.mapp / 'text.txt')
     tider = property(lambda s: s.mapp / 'tider.json')
     karaoke = property(lambda s: s.mapp / 'karaoke')
@@ -216,9 +225,10 @@ def visa():
             sp = 'spotify' if al.spotify else 'ej på spotify'
             print(f'  {al.titel}  [{al.id}, {sp}, {len(al.data.get("latar", []))} låtar]')
             for l in al.latar:
-                status = [s for s, ok in (('tider', l.tider.exists()), ('spotify', bool(l.spotify)),
+                status = [s for s, ok in (('tider', l.tider.exists()), ('mp3', bool(l.mp3)),
+                                          ('spotify', bool(l.spotify)),
                                           ('förslag', (l.granskning / 'forslag.txt').exists())) if ok]
-                saknas = '' if l.ljud.exists() else '  LJUDFILEN SAKNAS'
+                saknas = '' if l.ljud and l.ljud.exists() else '  LJUDFILEN SAKNAS'
                 print(f'    {l.nr:2}. {l.titel:<36} {l.id:<34} {", ".join(status)}{saknas}')
 
 
@@ -242,7 +252,64 @@ def ny(album_id, lid, titel, ljud, text):
     print(f'{mapp.relative_to(RIGG)} skapad. Kör ./kor-alla.sh {lid}')
 
 
+def gor_mp3(l: Lat) -> Path:
+    """Gör låtens ljud till mp3 i ut/mp3/<id>-<hash8>.mp3 och returnerar filen.
+
+    Fast bithastighet (CBR): med VBR kan webbläsaren hamna fel när man spolar,
+    och då ligger texten ur takt efter hoppet. Namnet byts när innehållet byts,
+    så att ingen webbläsare spelar en gammal version ur sin cache."""
+    MP3_MAPP.mkdir(parents=True, exist_ok=True)
+    tmp = MP3_MAPP / f'{l.id}.tmp.mp3'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(l.ljud), '-vn', '-map_metadata', '-1',
+                    '-codec:a', 'libmp3lame', '-b:a', '192k', '-ar', '44100', str(tmp)], check=True)
+    h = hashlib.sha256(tmp.read_bytes()).hexdigest()[:8]
+    fil = MP3_MAPP / f'{l.id}-{h}.mp3'
+    tmp.replace(fil)
+    return fil
+
+
+def ladda_upp(ids, torr=False, bara_lokalt=False):
+    """Gör mp3 av låtarnas ljud, lägger dem i R2 och skriver namnet i lat.json.
+    Utan id: alla låtar som har en ljudfil men ingen mp3 än."""
+    latar = valj(ids) if ids else [l for l in alla_latar() if not l.mp3]
+    if not latar:
+        return print('Alla låtar har redan en mp3. Ange id:n för att göra om några.')
+    if not torr and not shutil.which('ffmpeg'):
+        sys.exit('ffmpeg behövs (brew install ffmpeg / apt install ffmpeg)')
+    if not torr and not bara_lokalt and not shutil.which('npx'):
+        sys.exit('npx (Node.js) behövs för wrangler')
+    for l in latar:
+        if not l.ljud or not l.ljud.is_file():
+            print(f'{l.id}: ljudfilen saknas ({l.data.get("ljud")}), hoppar över')
+            continue
+        if torr:
+            print(f'{l.id}: {l.ljud.relative_to(RIGG)} -> mp3 -> R2 {R2_PLATS}/{l.id}-<hash>.mp3')
+            continue
+        fil = gor_mp3(l)
+        if bara_lokalt:
+            print(f'{l.id}: {fil.relative_to(RIGG)} (bara lokalt, inte uppladdad)')
+            continue
+        if fil.name == l.mp3:
+            print(f'{l.id}: {fil.name} är oförändrad och redan uppladdad')
+            continue
+        print(f'{l.id}: laddar upp {fil.name} …')
+        subprocess.run(['npx', '--yes', 'wrangler', 'r2', 'object', 'put', f'{R2_PLATS}/{fil.name}',
+                        '--file', str(fil), '--content-type', 'audio/mpeg', '--remote'], check=True)
+        l.data['mp3'] = fil.name
+        l.spara()
+        print(f'{l.id}: klar, mp3 i {l.mapp.relative_to(RIGG)}/lat.json')
+
+
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == 'ladda-upp':
+        p = argparse.ArgumentParser(prog='bibliotek.py ladda-upp',
+                                    description='Gör mp3 av låtarnas ljud och lägg dem i R2, där spelaren hämtar dem.')
+        p.add_argument('ids', nargs='*', metavar='ID', help='låtarna (utan: alla som saknar mp3)')
+        p.add_argument('--torr', action='store_true', help='visa vad som skulle göras, gör inget')
+        p.add_argument('--bara-lokalt', action='store_true',
+                       help='gör bara mp3-filerna i ut/mp3/ (spelas av spelare.py), ladda inte upp')
+        a = p.parse_args(sys.argv[2:])
+        return ladda_upp(a.ids, a.torr, a.bara_lokalt)
     if len(sys.argv) > 1 and sys.argv[1] == 'ny':
         p = argparse.ArgumentParser(prog='bibliotek.py ny', description='Lägg till en låt i ett album.')
         p.add_argument('album'); p.add_argument('id', nargs='?')
