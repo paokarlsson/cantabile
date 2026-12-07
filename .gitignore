@@ -16,3 +16,6 @@ __pycache__/
 *.pyc
 _site/
 ut/
+
+# wranglers lokala cache (kontouppgifter)
+.wrangler/
