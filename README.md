@@ -13,7 +13,7 @@ En låt går igenom fem steg. Varje steg har ett eget avsnitt nedan.
 | 2. Tider | – | `./kor-alla.sh ID` | `tider.json`, `karaoke/`, `granskning/` |
 | 3. Bild | skriver `scen.json` | `uv run bildsnurra.py` | `bild.jpg` och `bild.prompt.txt` |
 | 4. Spotify | klistrar in albumlänken | `python3 spotify.py …` | länkar, längder och `omslag.jpg` |
-| 5. Spela | – | `python3 spelare.py` | karaoke på http://localhost:8765 |
+| 5. Spela | – | `python3 spelare.py` | karaoke på http://127.0.0.1:8765 |
 
 ## Var ligger vad
 
@@ -186,7 +186,7 @@ hela `<iframe>`-koden. Alla fyra albumen är kopplade.
 ## 5. Spelaren
 
 ```sh
-python3 spelare.py             # öppna http://localhost:8765
+python3 spelare.py             # öppna http://127.0.0.1:8765
 ```
 
 Karaoke i webbläsaren. Texten följer sången ord för ord, i fyra visningar
@@ -202,11 +202,57 @@ Låtlistan visar låtbilderna som en bildremsa, och välkomstskärmen tonar
 mellan dem. Där bilderna visas stora står en diskret "AI-genererad bild"
 nere till höger. Spelaren går vidare till nästa låt i albumet av sig själv.
 
-Ljudet kommer bara från Spotify, via den inbäddade spelaren; låtar utan
-spotifylänk visas inte. Spotify spelar hela låtar bara för den som är
-inloggad på open.spotify.com i samma webbläsare; annars blir det ett
-smakprov på 30 sekunder, och då står det på skärmen. Servern lämnar bara ut
-`bibliotek/` och spelarens egna filer, aldrig ljudet i `drive/`.
+Ljudet kommer bara från Spotify; låtar utan spotifylänk visas inte. Det
+finns två källor:
+
+* **Webbspelaren** (den inbäddade spelaren): spelar hela låtar bara för den
+  som är inloggad på open.spotify.com i samma webbläsare; annars blir det ett
+  smakprov på 30 sekunder, och då står det på skärmen. Den ser aldrig
+  inloggningen i Spotify-appen, och på mobilen blir det oftast smakprov även
+  inloggad (Safari spärrar inloggningen i inbäddningar).
+* **Spotify-appen**: spelaren styr Spotify-appen – på mobilen, datorn eller en
+  högtalare – via Spotifys Web API, och texten följer positionen appen
+  rapporterar. Det är så det fungerar på mobilen. Kräver Premium.
+
+Servern lämnar bara ut `bibliotek/` och spelarens egna filer, aldrig ljudet i
+`drive/`.
+
+### Spotify-appen
+
+Knappen med mobilen nere (eller "Spela i Spotify-appen" när det blir
+smakprov) byter till appen. Första gången loggar du in hos Spotify; sedan
+minns webbläsaren det. Trycker du spela startar låten i appen, med albumet
+som sammanhang, så appen går själv vidare till nästa låt och spelaren följer
+med. Väljer du en annan av låtarna i appen byter spelaren också. Finns ingen
+aktiv Spotify väljs mobilen (på mobilen) eller datorn; hittas ingen alls,
+öppna Spotify-appen en gång och tryck spela igen. Ligger texten fel kan den
+flyttas med synkknappen (se nedan) – synken sparas för sig för appen och
+webbspelaren, eftersom appens position kommer via Spotifys servrar.
+
+Det behövs en egen app hos Spotify, en gång:
+
+1. Gå till [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard)
+   och skapa en app. Välj **Web API**.
+2. Under **Redirect URIs**, lägg till spelarens adresser exakt, med `/` på slutet:
+   `https://<användare>.github.io/<repo>/` och, för att köra lokalt,
+   `http://127.0.0.1:8765/`. Spotify godtar inte `localhost`.
+3. Under **User Management**, lägg till Spotify-kontot som ska använda den
+   (i utvecklingsläget högst fem konton; appens ägare måste ha Premium).
+4. Skriv in appens **Client ID** i `KLIENT_ID` överst i
+   `spelare/spotify-appen.js` och pusha. Client ID är inte hemligt. Det går
+   också att klistra in det i spelaren när den frågar; då sparas det bara i
+   den webbläsaren.
+
+Inloggningen är Authorization Code med PKCE och sker helt i webbläsaren –
+ingen server, ingen hemlighet. Spelaren ber bara om att få läsa och styra
+uppspelningen (`user-read-playback-state`, `user-modify-playback-state`).
+
+Ligger texten inte i takt flyttar synkknappen uppe (klockan) den: ±0,1 och
+±0,5 s, plus om texten kommer efter sången och minus om den kommer före.
+Det fungerar likadant med `[` och `]` på tangentbordet.
+
+På mobilen hålls skärmen tänd medan låten spelar, och ett tryck visar
+knapparna igen när de har tonats bort.
 
 Tangenter: mellanslag spela/pausa, ←/→ 5 s, N/P nästa/föregående,
 L låtlistan, V Platta/Puls/Bild/Bara bild, F helskärm, `[` och `]` flyttar texten 0,1 s
@@ -225,6 +271,7 @@ python3 spelare.py --bygg _site   # samma bygge lokalt
 Bygget tar med spelaren, en färdig `bibliotek.json` och bara filerna den
 pekar på: tider, omslag och låtbilder. Inga texter, prompter, inget arbete
 och inget ljud. Sidan är offentlig; ljudet kommer fortfarande från Spotify.
+För Spotify-appen ska sajtens adress stå under Redirect URIs (se ovan).
 
 ## Git
 
