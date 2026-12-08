@@ -250,7 +250,7 @@ Välkomstskärmen säger att musiken och bilderna är AI-genererade, och att
 inställningarna (visning, synk och var man var) bara sparas i webbläsaren.
 Appens server ser IP-adressen när ljudet hämtas men sparar den inte.
 
-Ligger texten inte i takt flyttar synkknappen uppe (klockan) den: ±0,1 och
+Ligger texten inte i takt flyttar «Synka texten» längst ner i låtlistan den: ±0,1 och
 ±0,5 s, plus om texten kommer efter sången och minus om den kommer före.
 Det fungerar likadant med `[` och `]` på tangentbordet. Med eget ljud
 behövs den sällan; LAME lägger in ungefär 25 ms tystnad i början av mp3:n,

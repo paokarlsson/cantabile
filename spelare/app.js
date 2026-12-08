@@ -501,8 +501,9 @@ function visaToast(text) {
 // Plus visar texten tidigare.
 const synkText = v => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(1).replace('.', ',')} s`;
 function visaSynk() {
-  $('#synk-varde').textContent = synkText(synkNu());
+  $('#synk-varde').textContent = $('#synk-lista').textContent = synkText(synkNu());
 }
+visaSynk();
 function justeraSynk(d) {
   const v = S.synk = Math.round((synkNu() + d) * 10) / 10;
   if ($('#synk-ruta').hidden) visaToast(`Synk: ${synkText(v)}${v > 0 ? ' – texten tidigare' : v < 0 ? ' – texten senare' : ''}`);
@@ -511,10 +512,10 @@ function justeraSynk(d) {
 }
 function visaSynkRuta(pa) {
   $('#synk-ruta').hidden = !pa;
-  $('#knapp-synk').classList.toggle('vald', pa);
   if (pa) visaSynk();
 }
-$('#knapp-synk').addEventListener('click', () => visaSynkRuta($('#synk-ruta').hidden));
+// Knappen ligger i låtlistan; listan stängs så att texten syns medan man synkar.
+$('#knapp-synk').addEventListener('click', () => { visaLatar(false); visaSynkRuta(true); });
 $('#synk-stang').addEventListener('click', () => visaSynkRuta(false));
 $('#synk-ruta').addEventListener('click', e => {
   const b = e.target.closest('[data-synk]');
