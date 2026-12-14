@@ -21,8 +21,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # base_path: var sajten ligger (/cantabile, eller tom med egen domän), för 404.html
+      - id: pages
+        uses: actions/configure-pages@v5
       # bara standardbiblioteket behövs; ljudet (drive/) finns inte i repot och behövs inte
-      - run: python3 spelare.py --bygg _site
+      - run: python3 spelare.py --bygg _site --bas "${{ steps.pages.outputs.base_path }}/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

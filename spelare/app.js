@@ -12,6 +12,16 @@ const tid = s => (isFinite(s) && s >= 0 ? `${Math.floor(s / 60)}:${String(Math.f
 const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
+// Adresserna: <bas>/<artist>/<låt>?vy=puls&t=1:23. Basen är index.html:s mapp,
+// eller <base> i 404.html när GitHub Pages svarar på en låts adress (där finns
+// ingen fil, så Pages skickar 404.html, som är spelaren igen).
+const BAS = new URL('.', document.baseURI).pathname;
+// pushState byter adressen; utan <base> skulle de relativa sökvägarna
+// (bibliotek/…, ljud/…) då räknas från låtens adress i stället för från basen.
+if (!document.querySelector('base')) document.head.prepend(Object.assign(document.createElement('base'), { href: BAS }));
+const VYER = ['platta', 'puls', 'bild', 'ren'];
+const STANDARDVY = 'bild';
+
 let lagrat = {};
 try { lagrat = JSON.parse(localStorage.getItem('karaoke') || '{}'); } catch {}
 // Det som Spotify-inloggningen sparade (med nycklar) behövs inte längre.
@@ -21,7 +31,8 @@ const S = {
   latar: [],                       // alla låtar i ordning, med .album
   lat: null,
   R: [],                           // raderna: {t, e, w: [[start, slut, ord], …]}
-  variant: ['platta', 'puls', 'bild', 'ren'].includes(lagrat.variant) ? lagrat.variant : 'bild', // Bild är standard
+  variant: VYER.includes(lagrat.variant) ? lagrat.variant : STANDARDVY,
+  variantFranLank: false,          // ?vy= gäller besöket men sparas inte
   // s; plus = texten tidigare. Synken från Spotify-tiden (synk, kalla) gällde
   // Spotifys fördröjning och tas inte med.
   synk: typeof lagrat.ljudsynk === 'number' ? lagrat.ljudsynk : 0,
@@ -30,7 +41,7 @@ const S = {
 function spara() {
   try {
     localStorage.setItem('karaoke', JSON.stringify({
-      variant: S.variant, ljudsynk: S.synk,
+      variant: S.variantFranLank ? lagrat.variant : S.variant, ljudsynk: S.synk,
       senaste: S.lat ? { id: S.lat.id, t: ljud.tid() } : null,
     }));
   } catch {}
@@ -85,7 +96,7 @@ const ljud = {
   ville: false,                    // spela så fort det går (efter ett fel lokalt)
   ladda(lat, { starta, t = 0 }) {
     this.lat = lat;
-    const src = new URL(adress(lat), location.href).href;
+    const src = new URL(adress(lat), document.baseURI).href;
     if (this.el.src !== src) {
       this.el.src = src;
       this.vantandeHopp = t;
@@ -106,7 +117,7 @@ const ljud = {
     if (!d || el.currentTime / d < 0.8 || !this.lat) return;
     const lista = this.lat.album.latar, n = lista[lista.indexOf(this.lat) + 1];
     if (!n) return;
-    const src = new URL(adress(n), location.href).href;
+    const src = new URL(adress(n), document.baseURI).href;
     if (this.forladd.src !== src) this.forladd.src = src;
   },
   tid() { return this.vantandeHopp || this.el.currentTime || 0; },
@@ -133,7 +144,7 @@ function mediaInfo(lat) {
   const bild = lat.album.omslag || lat.bild;
   media.metadata = new MediaMetadata({
     title: lat.titel, artist: lat.album.artist, album: lat.album.titel,
-    artwork: bild ? [{ src: new URL(bild, location.href).href, sizes: '640x640', type: 'image/jpeg' }] : [],
+    artwork: bild ? [{ src: new URL(bild, document.baseURI).href, sizes: '640x640', type: 'image/jpeg' }] : [],
   });
 }
 let senastPosition = 0;
@@ -373,11 +384,13 @@ const hamtaData = lat => {
   return dataCache.get(lat.id);
 };
 
-async function valjLat(id, { starta = true, t = 0 } = {}) {
+// adress: 'push' (ett nytt steg i historiken), 'replace' eller false (redan rätt)
+async function valjLat(id, { starta = true, t = 0, adress = 'push' } = {}) {
   const lat = S.latar.find(l => l.id === id);
   if (!lat) return;
   const ny = S.lat !== lat;
   S.lat = lat;
+  if (adress) skrivAdress(lat, adress);
   // Ljudet sätts igång direkt, medan trycket fortfarande räknas: iPhone
   // låter bara en sida spela om play() anropas i själva användargesten.
   const spelning = ljud.ladda(lat, { starta, t });
@@ -421,7 +434,7 @@ function nasta({ auto = false } = {}) {
   if (!S.lat) return;
   const lista = S.lat.album.latar;
   const i = lista.indexOf(S.lat);
-  if (i + 1 < lista.length) valjLat(lista[i + 1].id);
+  if (i + 1 < lista.length) valjLat(lista[i + 1].id, { adress: auto ? 'replace' : 'push' });
   else if (!auto) valjLat(lista[0].id, { starta: false });
 }
 function foregaende() {
@@ -431,6 +444,46 @@ function foregaende() {
   const i = lista.indexOf(S.lat);
   valjLat(lista[Math.max(0, i - 1)].id);
 }
+
+/* =====================================================================
+   Adressen
+   ===================================================================== */
+
+// Låtens id ur sökvägen (det sista ledet; id:n är unika i hela biblioteket),
+// eller ur ?lat= som gamla länkar har.
+function latIAdressen() {
+  const vag = location.pathname.startsWith(BAS) ? location.pathname.slice(BAS.length) : '';
+  const delar = vag.split('/').filter(Boolean);
+  return delar.length ? decodeURIComponent(delar.at(-1)) : new URLSearchParams(location.search).get('lat');
+}
+// ?t=83, ?t=1:23 eller ?t=1:23.5 -> sekunder
+function sekunder(s) {
+  const m = (s || '').match(/^(?:(\d+):)?(\d+(?:\.\d+)?)$/);
+  return m ? (+m[1] || 0) * 60 + +m[2] : 0;
+}
+// Vyn står bara med när den inte är standard; tiden skrivs aldrig (den ändras hela tiden).
+function adressFor(lat) {
+  const vy = S.variant !== STANDARDVY ? `?vy=${S.variant}` : '';
+  return lat ? `${BAS}${encodeURIComponent(lat.album.artistId)}/${encodeURIComponent(lat.id)}${vy}` : `${BAS}${vy}`;
+}
+function skrivAdress(lat, satt = 'push') {
+  const a = adressFor(lat);
+  if (a === location.pathname + location.search) return;
+  history[satt === 'push' ? 'pushState' : 'replaceState'](null, '', a);
+}
+function bytVariant(v) {
+  S.variant = v;
+  S.variantFranLank = false;
+  byggRulle();
+  spara();
+  skrivAdress(document.body.classList.contains('startsida') ? null : S.lat, 'replace');
+}
+// Tillbaka- och framåtknapparna: låten i adressen, eller startsidan.
+addEventListener('popstate', () => {
+  const id = latIAdressen();
+  if (S.latar.some(l => l.id === id)) valjLat(id, { starta: ljud.spelar(), adress: 'replace' }); // replace: vyn som gäller nu
+  else { ljud.stoppa(); visaStartsida(); }
+});
 
 /* =====================================================================
    Gränssnitt
@@ -548,7 +601,7 @@ $('#latar-lista').addEventListener('click', e => {
 });
 $('#variant').addEventListener('click', e => {
   const b = e.target.closest('button');
-  if (b) { S.variant = b.dataset.v; byggRulle(); spara(); }
+  if (b) bytVariant(b.dataset.v);
 });
 $('#nasta').addEventListener('click', () => nasta());
 $('#spela').addEventListener('click', () => ljud.vaxla());
@@ -575,7 +628,7 @@ addEventListener('keydown', e => {
   else if (k === 'ArrowLeft' && ak) ak.hoppa(ak.tid() - 5);
   else if (k === 'n' || k === 'N') nasta();
   else if (k === 'p' || k === 'P') foregaende();
-  else if (k === 'v' || k === 'V') { const v = Object.keys(VARIANTER); S.variant = v[(v.indexOf(S.variant) + 1) % v.length]; byggRulle(); spara(); }
+  else if (k === 'v' || k === 'V') bytVariant(VYER[(VYER.indexOf(S.variant) + 1) % VYER.length]);
   else if (k === 'l' || k === 'L') visaLatar(!document.body.classList.contains('visa-latar'));
   else if (k === 'Escape') { visaLatar(false); visaSynkRuta(false); }
   else if (k === 'f' || k === 'F') helskarm();
@@ -601,7 +654,10 @@ function slinga() {
 /* ---------- välkomstbildspelet ---------- */
 // Låtarnas bilder i albumens ordning tonar över i varandra bakom rubriken,
 // så länge välkomstskärmen syns. Nästa bild laddas klart innan den tonas in.
+let bildspelIgang = false;
 function bildspel() {
+  if (bildspelIgang) return;
+  bildspelIgang = true;
   const bilder = S.latar.map(l => l.bild).filter(Boolean);
   if (!bilder.length) return;
   const rot = $('#bildspel');
@@ -644,20 +700,29 @@ $('#start-album').addEventListener('click', e => {
 /* ---------- start ---------- */
 // artister -> album -> låtar (servern skickar bara låtar som har en mp3 och tider)
 const { artister } = await (await fetch('bibliotek.json')).json();
-S.album = artister.flatMap(ar => ar.album.map(al => ({ ...al, artist: ar.namn })));
+S.album = artister.flatMap(ar => ar.album.map(al => ({ ...al, artist: ar.namn, artistId: ar.id })));
 for (const a of S.album) for (const l of a.latar) { l.album = a; S.latar.push(l); }
 $('#start-artist').textContent = artister.map(ar => ar.namn).join(' · ') || 'Karaoke';
 renderaLatar();
 uiSpela();
 byggRulle();
 const param = new URLSearchParams(location.search);
-const fran = param.get('lat') || lagrat.senaste?.id;
+if (VYER.includes(param.get('vy')) && param.get('vy') !== S.variant) {
+  S.variant = param.get('vy');
+  S.variantFranLank = true;
+  byggRulle();
+}
 const finns = id => id && S.latar.some(l => l.id === id);
+const iAdressen = latIAdressen();
+// En låt i adressen spelas. Utan: startsidan första gången (ingen låt sparad)
+// och med ?start; annars fortsätter spelaren där man var. Pausad tills man
+// trycker spela, eftersom webbläsaren inte låter sidan spela utan ett tryck.
+const fran = finns(iAdressen) ? iAdressen : !param.has('start') && finns(lagrat.senaste?.id) ? lagrat.senaste.id : null;
 requestAnimationFrame(slinga);
-// Startsidan visas första gången (ingen låt sparad) och med ?start; annars
-// fortsätter spelaren där man var, pausad tills man trycker spela.
-if (!param.has('start') && finns(fran)) {
-  await valjLat(fran, { starta: false, t: fran === lagrat.senaste?.id ? lagrat.senaste.t || 0 : 0 });
+if (fran) {
+  const t = param.has('t') ? sekunder(param.get('t')) : fran === lagrat.senaste?.id ? lagrat.senaste.t || 0 : 0;
+  await valjLat(fran, { starta: false, t, adress: 'replace' });
 } else {
+  skrivAdress(null, 'replace'); // en okänd låt eller ?start: adressen blir startsidans
   visaStartsida();
 }

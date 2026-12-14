@@ -3,7 +3,7 @@
 
     python3 spelare.py            # http://127.0.0.1:8765
     python3 spelare.py --port 9000
-    python3 spelare.py --bygg _site   # statisk sajt, t.ex. för GitHub Pages
+    python3 spelare.py --bygg _site --bas /cantabile/   # statisk sajt, t.ex. för GitHub Pages
 
 Ljudet är låtarnas egna mp3-filer: `bibliotek.py ladda-upp` gör dem och
 lägger dem i R2, där appens server (apps-backend) lämnar ut dem. Spelaren
@@ -15,7 +15,13 @@ spelarens egna filer, aldrig ljudet i drive/. Lokalt byggs inget; kör om
 kor-alla.sh och ladda om sidan så syns de nya tiderna.
 
 Alla sökvägar är relativa (bibliotek.json, bibliotek/…), så samma sida
-fungerar både här och under en undermapp som användare.github.io/karaoke-rigg/.
+fungerar både här och under en undermapp som användare.github.io/cantabile/.
+
+Varje låt har en egen adress, /<artist>/<låt>?vy=puls&t=1:23, som spelaren
+själv håller i (history.pushState). Någon fil finns inte där, så servern
+svarar med spelaren och en <base href> till sajtens rot, så att de relativa
+sökvägarna pekar rätt. Här gör servern det; på GitHub Pages gör 404.html det
+(--bas talar om var sajten ligger).
 --bygg skriver ut spelaren, en färdig bibliotek.json och bara de filer den
 pekar på (tider, omslag, låtbilder) – inga texter, inget arbete, inget ljud;
 ljudet hämtas från servern.
@@ -58,6 +64,11 @@ def lokal_mp3(l) -> str | None:
         return l.mp3
     filer = sorted(MP3_MAPP.glob(f"{l.id}-????????.mp3"), key=lambda p: p.stat().st_mtime)
     return filer[-1].name if filer else None
+
+
+def med_bas(html: str, bas: str) -> str:
+    """index.html med <base href=bas>, för adresser som inte är filer (låtarnas)."""
+    return html.replace("<head>", f'<head>\n<base href="{bas}">', 1)
 
 
 def katalog(lokal: bool = False) -> dict:
@@ -139,7 +150,18 @@ class Hanterare(SimpleHTTPRequestHandler):
         if p.is_dir():
             p = p / "index.html"
         if not p.is_file():
-            return self.send_error(404)
+            if "." in vag.rsplit("/", 1)[-1]:
+                return self.send_error(404)
+            # en låts adress, /<artist>/<låt>: spelaren, som läser låten ur adressen
+            kropp = med_bas((WEBB / "index.html").read_text(encoding="utf-8"), "/").encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(kropp)))
+            self.send_header("Cache-Control", "no-cache")
+            self.end_headers()
+            if not huvud:
+                self.wfile.write(kropp)
+            return
         self._skicka_fil(p, huvud)
 
     def _skicka_fil(self, p: Path, huvud: bool):
@@ -186,8 +208,9 @@ class Hanterare(SimpleHTTPRequestHandler):
             pass  # webbläsaren avbröt (vanligt när man spolar)
 
 
-def bygg(ut: Path):
-    """Skriver spelaren som statisk sajt i ut/."""
+def bygg(ut: Path, bas: str = "/"):
+    """Skriver spelaren som statisk sajt i ut/. bas är sajtens sökväg på
+    servern (/cantabile/ på GitHub Pages), för 404.html."""
     if ut.exists():
         if any(ut.iterdir()) and not (ut / "bibliotek.json").exists():
             sys.exit(f"{ut} finns och ser inte ut som en byggd sajt; välj en annan mapp")
@@ -196,6 +219,10 @@ def bygg(ut: Path):
     for f in WEBB.iterdir():
         if f.is_file():
             shutil.copy2(f, ut / f.name)
+    # GitHub Pages svarar med 404.html där det inte finns någon fil, alltså på
+    # låtarnas adresser; den är spelaren, med <base> så att allt hittas.
+    html = (WEBB / "index.html").read_text(encoding="utf-8")
+    (ut / "404.html").write_text(med_bas(html, bas), encoding="utf-8")
     kat = katalog()
     (ut / "bibliotek.json").write_text(json.dumps(kat, ensure_ascii=False), encoding="utf-8")
     (ut / ".nojekyll").touch()  # GitHub Pages: servera filerna som de är
@@ -225,12 +252,15 @@ def bygg(ut: Path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--bygg", type=Path, metavar="MAPP", help="skriv en statisk sajt hit i stället för att starta servern")
+    ap.add_argument("--bas", default="/", metavar="SÖKVÄG",
+                    help="med --bygg: var sajten ligger på servern, t.ex. /cantabile/ (standard /)")
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--host", default="127.0.0.1", help="0.0.0.0 för att nå spelaren från andra enheter")
     ap.add_argument("--tyst", action="store_true", help="logga inte varje förfrågan")
     a = ap.parse_args()
     if a.bygg:
-        return bygg(a.bygg.resolve())
+        bas = "/" + a.bas.strip("/") + "/" if a.bas.strip("/") else "/"
+        return bygg(a.bygg.resolve(), bas)
     mimetypes.add_type("text/javascript", ".js")
     mimetypes.add_type("text/plain", ".md")  # visa granska.md i webbläsaren
     srv = ThreadingHTTPServer((a.host, a.port), Hanterare)

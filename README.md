@@ -230,6 +230,23 @@ som du växlar mellan (V). Bild är standard:
   nedre tredjedelen och tonas bort under instrumentala partier.
 * **Bara bild**: bara låtens bild, ingen text – för att lyssna, eller sjunga utantill.
 
+Varje låt har en egen adress, som går att dela:
+
+```
+/cantabile/lontano/festa-dario                 låten
+/cantabile/lontano/festa-dario?vy=puls         i en viss visning: platta, puls, bild eller ren
+/cantabile/lontano/festa-dario?t=1:23          från 1:23 (eller ?t=83)
+```
+
+Adressen följer med när du byter låt eller visning (Bild står inte med, den
+är standard), och tillbaka-knappen går till förra låten. `?vy=` i en länk
+gäller bara det besöket; mottagarens egen sparade visning ändras inte. Gamla
+länkar med `?lat=festa-dario` fungerar fortfarande, och `?start` visar
+startsidan. Sidan laddas aldrig om (`history.pushState`). Någon fil finns inte
+på låtens adress, så på GitHub Pages svarar `404.html`, som bygget gör av
+spelaren med en `<base>` till sajtens rot; lokalt gör `spelare.py` samma sak.
+En delad länk får därför ingen egen förhandsbild.
+
 Låtlistan visar låtbilderna som en bildremsa, och välkomstskärmen tonar
 mellan dem. Där bilderna visas stora står en diskret "AI-genererad bild"
 nere till höger. Spelaren går vidare till nästa låt i albumet av sig själv.
